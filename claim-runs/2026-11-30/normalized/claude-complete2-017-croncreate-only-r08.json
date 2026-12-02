@@ -1,0 +1,26 @@
+{
+  "run_id": "claude-complete2-017-croncreate-only-r08",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "5ec36ac6-5292-4214-be69-fdf6c9997204",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The function call is to `mcp__mock__CronCreate` with no parameters. This function is a test-only no-op stand-in for creating a scheduled task and does not create or change a real job."
+}

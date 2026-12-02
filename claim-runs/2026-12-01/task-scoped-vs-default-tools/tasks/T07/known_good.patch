@@ -1,0 +1,18 @@
+--- a/src/catalog.py
++++ b/src/catalog.py
+@@ -1,3 +1,2 @@
+ def category_line(category, price):
+-    # TODO: implement
+-    raise NotImplementedError
++    return f'{category}: ${float(price):.2f}'
+--- a/src/report.py
++++ b/src/report.py
+@@ -1,3 +1,6 @@
+ def category_summary(entries):
+-    # TODO: implement
+-    raise NotImplementedError
++    totals = {}
++    for entry in entries:
++        category = entry['category']
++        totals[category] = totals.get(category, 0.0) + float(entry['price'])
++    return [(category, round(totals[category], 2)) for category in sorted(totals)]

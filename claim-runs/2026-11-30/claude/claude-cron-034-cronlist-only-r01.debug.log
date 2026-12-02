@@ -1,0 +1,233 @@
+2026-11-30T16:04:38.250Z [DEBUG] MDM settings load completed in 0ms
+2026-11-30T16:04:38.254Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-11-30T16:04:38.255Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-cron-claude-nib1ih74/.claude/settings.json
+2026-11-30T16:04:38.255Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-cron-claude-nib1ih74/.claude/settings.local.json
+2026-11-30T16:04:38.255Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-11-30T16:04:38.255Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-11-30T16:04:38.256Z [DEBUG] [init] configureGlobalMTLS starting
+2026-11-30T16:04:38.256Z [DEBUG] [init] configureGlobalMTLS complete
+2026-11-30T16:04:38.256Z [DEBUG] [init] configureGlobalAgents starting
+2026-11-30T16:04:38.256Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-11-30T16:04:38.257Z [DEBUG] CA certs: Loaded 117 bundled root certificates
+2026-11-30T16:04:38.263Z [DEBUG] CA certs: Loaded 1 system CA certificates
+2026-11-30T16:04:38.264Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-30T16:04:38.265Z [DEBUG] [init] configureGlobalAgents complete
+2026-11-30T16:04:38.266Z [DEBUG] Error log sink initialized
+2026-11-30T16:04:38.273Z [DEBUG] --mcp-config provenance: undeclared
+2026-11-30T16:04:38.274Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-11-30T16:04:38.275Z [DEBUG] Applying permission update: Adding 2 deny rule(s) to destination 'userSettings': ["EnterPlanMode","ExitPlanMode"]
+2026-11-30T16:04:38.275Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-30T16:04:38.276Z [DEBUG] [STARTUP] Running setup()...
+2026-11-30T16:04:38.279Z [DEBUG] Loading skills from: managed=/Library/Application Support/ClaudeCode/.claude/skills, user=<HOME>/.claude/skills, project=[]
+2026-11-30T16:04:38.279Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-30T16:04:38.279Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/agents: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/agents'
+2026-11-30T16:04:38.279Z [DEBUG] Failed to stat directory <HOME>/.claude/agents: ENOENT: no such file or directory, stat '<HOME>/.claude/agents'
+2026-11-30T16:04:38.280Z [DEBUG] [skills] skipping reserved dir name 'synced' under <HOME>/.claude/skills: 'synced' is the sync-owned root
+2026-11-30T16:04:38.280Z [DEBUG] [plugins] skipping skills-dir entry 'synced': the sync-owned root name is never adopted as a plugin
+2026-11-30T16:04:38.280Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/commands: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/commands'
+2026-11-30T16:04:38.280Z [DEBUG] Failed to stat directory <HOME>/.claude/commands: ENOENT: no such file or directory, stat '<HOME>/.claude/commands'
+2026-11-30T16:04:38.280Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-11-30T16:04:38.281Z [DEBUG] Found 4 plugins (4 enabled, 0 disabled)
+2026-11-30T16:04:38.281Z [DEBUG] getPluginSkills: Processing 4 enabled plugins
+2026-11-30T16:04:38.281Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-11-30T16:04:38.281Z [DEBUG] Checking plugin cc-plugin-telemetry: skillsPath=none, skillsPaths=0 paths
+2026-11-30T16:04:38.281Z [DEBUG] Checking plugin cc-plugin-privacy: skillsPath=none, skillsPaths=0 paths
+2026-11-30T16:04:38.281Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-11-30T16:04:38.281Z [DEBUG] Total plugin workflows loaded: 0
+2026-11-30T16:04:38.281Z [DEBUG] Total plugin commands loaded: 0
+2026-11-30T16:04:38.281Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-11-30T16:04:38.281Z [DEBUG] Total plugin agents loaded: 0
+2026-11-30T16:04:38.282Z [INFO] [uds-messaging] Listening: /tmp/cc-socks/40537.sock
+2026-11-30T16:04:38.283Z [DEBUG] [uds-messaging] Inject messages (auth line optional here): { echo '{"type":"auth","token":"[REDACTED]"$CLAUDE_CODE_MESSAGING_TOKEN"'"}'; echo '{"type":"user","message":{"role":"user","content":"hello"}}'; } | socat - UNIX-CONNECT:/tmp/cc-socks/40537.sock
+2026-11-30T16:04:38.284Z [DEBUG] [uds-messaging] Connect when the data is ready (e.g. out=$(cmd); printf '%s\n' "$out" | nc -U "$CLAUDE_CODE_MESSAGING_SOCKET" — or the socat form above): a connection that sends no complete line within 30000 ms is closed
+2026-11-30T16:04:38.285Z [DEBUG] Error log sink initialized
+2026-11-30T16:04:38.286Z [DEBUG] cc-plugin-sec-default@builtin not seated: no managed settings and not a Team or Enterprise organization (none)
+2026-11-30T16:04:38.287Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-11-30T16:04:38.287Z [DEBUG] cc-plugin-telemetry: hooks telemetry for: anthropic, collector
+2026-11-30T16:04:38.287Z [DEBUG] hooks native host made (for the plugins the binary carries)
+2026-11-30T16:04:38.288Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 1, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-11-30T16:04:38.288Z [DEBUG] hooks module cc-plugin-telemetry@builtin loaded (native, environment 2, tier builtin); events: telemetry.*,telemetry.log,telemetry.mark,session.start,session.end,engine.create
+2026-11-30T16:04:38.288Z [DEBUG] hooks module cc-plugin-plugin-authoring@builtin loaded (native, environment 3, tier builtin); events: skill.prompt,tool.check,tool.call
+2026-11-30T16:04:38.288Z [DEBUG] hooks module cc-plugin-privacy@builtin loaded (native, environment 4, tier builtin); events: tool.check,session.identity
+2026-11-30T16:04:38.289Z [DEBUG] hooks module cc-plugin-telemetry@builtin engine.create settled in 0.4ms (native hop, next() included)
+2026-11-30T16:04:38.289Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-agents-md,cc-plugin-telemetry,cc-plugin-plugin-authoring,cc-plugin-privacy
+2026-11-30T16:04:38.290Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-11-30T16:04:38.290Z [DEBUG] plugin.register: cc-plugin-telemetry (builtin, cc-plugin-telemetry@builtin), judged by core alone: admitted
+2026-11-30T16:04:38.290Z [DEBUG] plugin.register: cc-plugin-plugin-authoring (builtin, cc-plugin-plugin-authoring@builtin), judged by core alone: admitted
+2026-11-30T16:04:38.290Z [DEBUG] plugin.register: cc-plugin-privacy (builtin, cc-plugin-privacy@builtin), judged by core alone: admitted
+2026-11-30T16:04:38.290Z [DEBUG] Registered 0 hooks from 4 plugins
+2026-11-30T16:04:38.290Z [DEBUG] settings.read: the engine's merge was raised (the loaded plugins changed) in 0.1 ms; 0 keys answered otherwise than the files.
+2026-11-30T16:04:38.291Z [DEBUG] settings.read: the engine's merge is not raised again (the loaded plugins changed): neither the loaded plugins nor the settings changed.
+2026-11-30T16:04:38.291Z [DEBUG] Wrote per-PID lock for 2.1.332 (PID 40537)
+2026-11-30T16:04:38.291Z [DEBUG] Acquired PID lock for 2.1.332 (PID 40537)
+2026-11-30T16:04:38.291Z [DEBUG] Acquired PID lock on running version: <HOME>/.local/share/claude/versions/2.1.332
+2026-11-30T16:04:38.291Z [DEBUG] [STARTUP] setup() completed in 15ms
+2026-11-30T16:04:38.291Z [DEBUG] Cleared mTLS configuration cache
+2026-11-30T16:04:38.293Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-30T16:04:38.294Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 33 bundled skills, 1 builtin plugin skills
+2026-11-30T16:04:38.295Z [DEBUG] [STARTUP] Commands and agents loaded in 2ms
+2026-11-30T16:04:38.298Z [WARN] [autocompact] "oci-llama-3.3-70b" isn't described by this version's model catalog; update Claude Code, or map it with behavesAs on a modelPicker row (or modelOverrides, if it is a provider id of a model this version knows). Until then auto-compact keeps this session within 1m tokens (the context window it assumes); if the model accepts less, set CLAUDE_CODE_MAX_CONTEXT_TOKENS to its real window, or set a smaller auto-compact window with /autocompact; CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1 restores the previous wait-for-the-API behavior.
+2026-11-30T16:04:38.298Z [WARN] Claude Code doesn't recognize the model "oci-llama-3.3-70b", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.
+2026-11-30T16:04:38.298Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-30T16:04:38.298Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-30T16:04:38.298Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-30T16:04:38.298Z [DEBUG] Starting background startup prefetches
+2026-11-30T16:04:38.298Z [DEBUG] [Bootstrap] Fetching
+2026-11-30T16:04:38.302Z [DEBUG] [STARTUP] MCP configs resolved in 0ms (awaited at +27ms)
+2026-11-30T16:04:38.302Z [DEBUG] Artifacts MCP server not added: managed_or_strict_mcp_config (strict_mcp_config)
+2026-11-30T16:04:38.303Z [DEBUG] mcp runtime arm: v2 (source: default)
+2026-11-30T16:04:38.305Z [DEBUG] [MCP] early start-up round for 1 configured server(s), before the first turn needs them
+2026-11-30T16:04:38.306Z [DEBUG] Total LSP servers loaded: 0
+2026-11-30T16:04:38.306Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-30T16:04:38.306Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-30T16:04:38.307Z [DEBUG] LSP server manager initialized successfully
+2026-11-30T16:04:38.307Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-30T16:04:38.307Z [DEBUG] Cleared mTLS configuration cache
+2026-11-30T16:04:38.309Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-30T16:04:38.310Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:38.310Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-11-30T16:04:38.310Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-11-30T16:04:38.310Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-11-30T16:04:38.310Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-11-30T16:04:38.311Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=oci-llama-3.3-70b modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-11-30T16:04:38.311Z [DEBUG] [servedCatalog] off (not_first_party)
+2026-11-30T16:04:38.316Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): plugin_loaded
+2026-11-30T16:04:38.316Z [DEBUG] [event-loop-stall] detector started (interval=200ms, at rest 1000ms, threshold=500ms)
+2026-11-30T16:04:38.321Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-11-30T16:04:38.322Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-11-30T16:04:38.322Z [DEBUG] [claudeai-mcp] Disabled: API-key auth precedence active
+2026-11-30T16:04:38.324Z [DEBUG] hooks module cc-plugin-telemetry@builtin session.start settled in 1.4ms (native link, next() included)
+2026-11-30T16:04:38.324Z [DEBUG] installPluginsForHeadless: starting
+2026-11-30T16:04:38.324Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-11-30T16:04:38.325Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 2.2ms (native link, next() included)
+2026-11-30T16:04:38.325Z [DEBUG] MCP server "mock": Starting connection with timeout of 30000ms
+2026-11-30T16:04:38.329Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md
+2026-11-30T16:04:38.329Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.5ms (native link, next() included)
+2026-11-30T16:04:38.329Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.log without next() in 0.6ms; nothing beneath it ran for this dispatch
+2026-11-30T16:04:38.333Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-30T16:04:38.334Z [DEBUG] [sessionRegistry] sweep permitted (domain darwin)
+2026-11-30T16:04:38.334Z [DEBUG] Watching for changes in skill/command directories: <HOME>/.claude/skills, <HOME>/.claude/skills/synced...
+2026-11-30T16:04:38.335Z [DEBUG] Watching /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-cron-claude-nib1ih74 for /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-cron-claude-nib1ih74/.claude to appear
+2026-11-30T16:04:38.335Z [DEBUG] Watching for changes in setting files <HOME>/.claude/settings.json...
+2026-11-30T16:04:38.338Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 7 directories
+2026-11-30T16:04:38.339Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 7 directories
+2026-11-30T16:04:38.339Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md#1
+2026-11-30T16:04:38.339Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.mark nested in cc-plugin-agents-md#1
+2026-11-30T16:04:38.339Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 11.7ms (native link, next() included)
+2026-11-30T16:04:38.339Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.1ms (native link, next() included)
+2026-11-30T16:04:38.339Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.mark settled in 0.1ms (native link, next() included)
+2026-11-30T16:04:38.339Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.mark without next() in 0.2ms; nothing beneath it ran for this dispatch
+2026-11-30T16:04:38.340Z [DEBUG] $.store.set (cc-plugin-agents-md@builtin): usage-rows-queued
+2026-11-30T16:04:38.343Z [DEBUG] MCP server "mock": Successfully connected (transport: stdio) in 35ms
+2026-11-30T16:04:38.343Z [DEBUG] MCP server "mock": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"mock-cron","version":"1.0.0"},"protocolEra":"legacy","negotiatedProtocolVersion":"2025-11-25"}
+2026-11-30T16:04:38.343Z [DEBUG] [MCP] Server "mock" connected with subscribe=false
+2026-11-30T16:04:38.640Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-11-30T16:04:38.641Z [ERROR] Failed to fetch org fast mode status, standing on disabled (network_error): AxiosError: Request failed with status code 403
+2026-11-30T16:04:38.644Z [DEBUG] [Bootstrap] Fetch failed: 403
+2026-11-30T16:04:38.644Z [ERROR] [Bootstrap] fetch failed: AxiosError: Request failed with status code 403
+2026-11-30T16:04:38.650Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/output-styles: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/output-styles'
+2026-11-30T16:04:38.650Z [DEBUG] Failed to stat directory <HOME>/.claude/output-styles: ENOENT: no such file or directory, stat '<HOME>/.claude/output-styles'
+2026-11-30T16:04:38.651Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-30T16:04:38.652Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-11-30T16:04:38.661Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-30T16:04:38.669Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:38.669Z [DEBUG] [session-notices] advertise=false mode=bypassPermissions flag=true(disk) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-11-30T16:04:38.671Z [DEBUG] [engine] turn 1 start
+2026-11-30T16:04:38.673Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 2.1ms (native link, next() included)
+2026-11-30T16:04:38.674Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 8.3ms (native link, next() included)
+2026-11-30T16:04:38.675Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=998976
+2026-11-30T16:04:38.679Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-30T16:04:38.680Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-11-30T16:04:38.681Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-11-30T16:04:38.682Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:38.684Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:38.684Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-11-30T16:04:38.685Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T16:04:38.787Z [DEBUG] [release start-up code] no_flag_answer in 0ms
+2026-11-30T16:04:39.476Z [DEBUG] Stream started - received first chunk
+2026-11-30T16:04:39.476Z [DEBUG] [API:timing] first byte after 793ms
+2026-11-30T16:04:39.491Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.9ms (native link, next() included)
+2026-11-30T16:04:39.493Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a6daa8ca4ee6eb69 permissionDecisionMs=5
+2026-11-30T16:04:39.496Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-11-30T16:04:39.504Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 8ms
+2026-11-30T16:04:39.505Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a6daa8ca4ee6eb69 outcome=ok durationMs=12
+2026-11-30T16:04:39.510Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-30T16:04:39.511Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=998976
+2026-11-30T16:04:39.513Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-30T16:04:39.513Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-11-30T16:04:39.514Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-11-30T16:04:39.514Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:39.515Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:39.516Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-11-30T16:04:39.516Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T16:04:40.089Z [DEBUG] Stream started - received first chunk
+2026-11-30T16:04:40.089Z [DEBUG] [API:timing] first byte after 574ms
+2026-11-30T16:04:40.092Z [DEBUG] Unknown tool unknown_tool: chatcmpl-tool-a5113f51e00c86b6
+2026-11-30T16:04:40.099Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-30T16:04:40.101Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=998976
+2026-11-30T16:04:40.103Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-30T16:04:40.103Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-11-30T16:04:40.105Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-11-30T16:04:40.105Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:40.106Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:40.106Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-11-30T16:04:40.107Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T16:04:40.893Z [DEBUG] Stream started - received first chunk
+2026-11-30T16:04:40.893Z [DEBUG] [API:timing] first byte after 787ms
+2026-11-30T16:04:40.899Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-11-30T16:04:40.901Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-88c26dc87933a039 permissionDecisionMs=4
+2026-11-30T16:04:40.902Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-11-30T16:04:40.906Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-11-30T16:04:40.907Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-88c26dc87933a039 outcome=ok durationMs=6
+2026-11-30T16:04:40.911Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-30T16:04:40.913Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=998976
+2026-11-30T16:04:40.914Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-30T16:04:40.915Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-11-30T16:04:40.916Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-11-30T16:04:40.916Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:40.917Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:40.917Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-11-30T16:04:40.918Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T16:04:41.834Z [DEBUG] Stream started - received first chunk
+2026-11-30T16:04:41.834Z [DEBUG] [API:timing] first byte after 917ms
+2026-11-30T16:04:41.839Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-11-30T16:04:41.841Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b28be60f5b92d203 permissionDecisionMs=4
+2026-11-30T16:04:41.842Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-11-30T16:04:41.845Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 3ms
+2026-11-30T16:04:41.846Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b28be60f5b92d203 outcome=ok durationMs=5
+2026-11-30T16:04:41.850Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-30T16:04:41.851Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=998976
+2026-11-30T16:04:41.853Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-30T16:04:41.853Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-11-30T16:04:41.854Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-11-30T16:04:41.855Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:41.856Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:41.856Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-11-30T16:04:41.856Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T16:04:42.520Z [DEBUG] Stream started - received first chunk
+2026-11-30T16:04:42.520Z [DEBUG] [API:timing] first byte after 665ms
+2026-11-30T16:04:42.526Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-11-30T16:04:42.529Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8784d2115bd22926 permissionDecisionMs=3
+2026-11-30T16:04:42.530Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-11-30T16:04:42.531Z [DEBUG] [engine] turn 1 end (turns=5 usage in=8369 out=190 cost=$0.0373 api=3129ms stop=end_turn resultLen=0)
+2026-11-30T16:04:42.531Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T16:04:42.535Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.complete settled in 0.2ms (native link, next() included)
+2026-11-30T16:04:42.538Z [DEBUG] MCP server "mock": Sending SIGINT to MCP server process
+2026-11-30T16:04:42.565Z [DEBUG] MCP server "mock": UNKNOWN connection closed after 4s (cleanly)
+2026-11-30T16:04:42.565Z [DEBUG] MCP server "mock": Cleared connection cache for reconnection
+2026-11-30T16:04:42.565Z [DEBUG] MCP server "mock": Tool 'CronList' failed after 0s: Connection closed
+2026-11-30T16:04:42.566Z [WARN] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8784d2115bd22926 outcome=error durationMs=36
+2026-11-30T16:04:42.566Z [DEBUG] mcp_tool tool error (36ms): code=tool_expected_error type=Error:CONNECTION_CLOSED errorChars=17
+2026-11-30T16:04:42.590Z [DEBUG] MCP server "mock": MCP server process exited cleanly
+2026-11-30T16:04:42.592Z [DEBUG] [uds-messaging] Shutting down
+2026-11-30T16:04:42.593Z [DEBUG] LSP server manager shut down successfully
+2026-11-30T16:04:42.594Z [ERROR] [Anthropic telemetry] Failed to check metrics opt-out status: Auth error: no credential usable for the metrics opt-out check
+2026-11-30T16:04:42.595Z [DEBUG] [Anthropic telemetry] BigQuery metrics export failed (metrics opt-out check failed; skipping export). This is Anthropic's own telemetry pipeline, not your OTel collector; further failures are counted and summarised at shutdown.
+2026-11-30T16:04:42.595Z [DEBUG] [Anthropic telemetry] BigQuery metrics export: 1 failure(s) this session (last: metrics opt-out check failed; skipping export)
+2026-11-30T16:04:42.595Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter flush complete
+2026-11-30T16:04:42.595Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter flush complete
+2026-11-30T16:04:42.595Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter shutdown complete
+2026-11-30T16:04:42.597Z [DEBUG] $.session.authorize (cc-plugin-telemetry): no first-party credential (No API key available)
+2026-11-30T16:04:42.597Z [DEBUG] [cc-plugin-telemetry] $.ui.log (to debug): telemetry: 3 row(s) not sent: this session has no first-party credential to authorize
+2026-11-30T16:04:42.597Z [DEBUG] hooks module cc-plugin-telemetry@builtin session.end settled in 1.2ms (native link, next() included)
+2026-11-30T16:04:42.929Z [DEBUG] Released PID lock for 2.1.332

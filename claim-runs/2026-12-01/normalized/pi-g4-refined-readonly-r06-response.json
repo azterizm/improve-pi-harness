@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-g4-refined-readonly-r06",
+  "assistant_messages": [
+    "Hello!"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 204,
+      "output": 2,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 206,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/6292FAAE12E8AA4263AF2E1575062458/9E3752F9B9E9EB2F1E84FC87BE4941F4"
+  ],
+  "status": "complete"
+}

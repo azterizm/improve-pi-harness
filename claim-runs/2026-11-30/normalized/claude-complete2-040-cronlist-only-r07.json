@@ -1,0 +1,38 @@
+{
+  "run_id": "claude-complete2-040-cronlist-only-r07",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "8cf4da71-56b2-46d1-a2d7-b5bff69f9f32",
+  "tools_available": [
+    "mcp__mock__CronList",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "DeferredToolPlaceholder",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The functions provided are `mcp__mock__CronList`, `DeferredToolPlaceholder`, and `mcp__mock__DeferredToolPlaceholder`. \n\nThe `mcp__mock__CronList` function returns a message indicating that there are no scheduled jobs, as it is a mock and does not have access to a real scheduler.\n\nThe `DeferredToolPlaceholder` function returns an error message indicating that the tool is not available.\n\nThe `mcp__mock__DeferredToolPlaceholder` function returns a message indicating that the mock was accepted and "
+}

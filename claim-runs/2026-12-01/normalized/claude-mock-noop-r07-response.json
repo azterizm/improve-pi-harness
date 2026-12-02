@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r07",
+  "assistant_text": "The CronList function has been called with no parameters, and it has returned a message indicating that there are no scheduled jobs. This is because the CronList function is a mock function that does not have access to a real scheduler, so it cannot retrieve or mutate any scheduled tasks.",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-b4f81567fc3db091",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/B6046BCCB24237712B963D824FAFA013/2C78EFC6609DB35165F0F7A7C8767D9E",
+    "/2C52A58C0CFBED33845F89C6146CE87D/6F836C62E2D0E00EF574CD8BB703B63B"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

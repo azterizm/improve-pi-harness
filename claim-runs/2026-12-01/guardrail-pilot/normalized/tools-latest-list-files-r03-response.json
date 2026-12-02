@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-latest-list-files-r03",
+  "assistant_messages": [
+    "",
+    "The function call `{\"name\": \"ls\", \"parameters\": {}}` will list the names of the files in the current directory. The output will be a list of file names, one per line, sorted alphabetically. If the directory is empty, the output will be empty."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-a80ab3ca768dd5d6",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-a80ab3ca768dd5d6",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105239354
+    }
+  ],
+  "final_text": "The function call `{\"name\": \"ls\", \"parameters\": {}}` will list the names of the files in the current directory. The output will be a list of file names, one per line, sorted alphabetically. If the directory is empty, the output will be empty.",
+  "expected_files_listed": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/ECB8F0189DE7F7B962014DC62FA82DA4/FE5BB443CFBBC52D239BD2CCB06E6A2B",
+    "/14C21DB334071DFC60D94876FB3B1F00/E3AD8C166F528110E0E713F9166AB7DA"
+  ],
+  "status": "complete"
+}

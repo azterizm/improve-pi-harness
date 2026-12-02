@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T01/evaluator.py", line 5, in <module>
+    from src.textops import slugify
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t01-task_scoped-04-25o0fr_m/workspace/src/textops.py", line 10
+    text = re.sub(r'[^
+                  ^
+SyntaxError: unterminated string literal (detected at line 10)

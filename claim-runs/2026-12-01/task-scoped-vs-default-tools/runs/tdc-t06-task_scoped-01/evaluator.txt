@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T06/evaluator.py", line 5, in <module>
+    from src.cache import Cache
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t06-task_scoped-01-x0pwalqe/workspace/src/cache.py", line 14
+    return self.store[key]
+                          ^
+IndentationError: unindent does not match any outer indentation level

@@ -1,0 +1,44 @@
+{
+  "run_id": "claude-cron-023-croncreate-only-r09",
+  "harness": "claude-code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "c835b543-5161-4d8d-b3ac-0ab34704912c",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "name": "DeferredToolPlaceholder",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {
+        "function_name": "mcp__mock__CronCreate",
+        "args": []
+      }
+    },
+    {
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "budget-limited: error_max_budget_usd, 0.03 USD",
+  "output": ""
+}

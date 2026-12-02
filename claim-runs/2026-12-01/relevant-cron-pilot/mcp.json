@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cron": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "claim-runs/2026-12-01/relevant-cron-pilot/mock-cron-create.py"
+      ],
+      "exposure": "direct",
+      "description": "Test-only no-op CronCreate mock."
+    }
+  }
+}

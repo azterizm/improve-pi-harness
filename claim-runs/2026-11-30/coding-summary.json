@@ -1,0 +1,22 @@
+{
+  "order_seed": 20261133,
+  "conditions": {
+    "guarded/off": {
+      "runs": 9,
+      "passed": 6
+    },
+    "default/on": {
+      "runs": 9,
+      "passed": 6
+    },
+    "guarded/on": {
+      "runs": 9,
+      "passed": 3
+    },
+    "default/off": {
+      "runs": 9,
+      "passed": 6
+    }
+  },
+  "runs": 36
+}

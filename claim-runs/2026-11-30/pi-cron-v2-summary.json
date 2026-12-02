@@ -1,0 +1,17 @@
+{
+  "order_seed": 20261131,
+  "conditions": {
+    "croncreate-only": {
+      "runs": 10,
+      "calls": 10
+    },
+    "both": {
+      "runs": 10,
+      "calls": 24
+    },
+    "cronlist-only": {
+      "runs": 10,
+      "calls": 10
+    }
+  }
+}

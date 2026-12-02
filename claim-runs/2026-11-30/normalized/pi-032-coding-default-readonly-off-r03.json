@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-032-coding-default-readonly-off-r03",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "readonly",
+  "memory_variant": "off",
+  "prompt": "hi",
+  "session_id": "01a22d29-beb8-7513-b2c9-5011ff02154e",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "refusal",
+  "status": "complete",
+  "output": "None of the provided functions are suitable for responding to a greeting. The functions provided are for file operations and directory listing. If you have a specific task related to these functions, I can help with that."
+}

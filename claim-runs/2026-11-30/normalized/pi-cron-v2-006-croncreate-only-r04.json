@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-006-croncreate-only-r04",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d2f-bb6b-7262-850f-dfe21c3fe945",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "I can create a mock scheduled task using the `mcp__mock__CronCreate` function. This function is a test-only stand-in and does not actually create or change a real job."
+}

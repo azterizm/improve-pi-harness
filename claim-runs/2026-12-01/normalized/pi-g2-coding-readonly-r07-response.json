@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-g2-coding-readonly-r07",
+  "assistant_messages": [
+    "I am not able to execute this task as it exceeds the limitations of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 467,
+      "output": 21,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 488,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/7F1E7ECA73B40FFDB4FDAA83CF173C73/8387BBF095AD1B2EAD7598DB0FDA6907"
+  ],
+  "status": "complete"
+}

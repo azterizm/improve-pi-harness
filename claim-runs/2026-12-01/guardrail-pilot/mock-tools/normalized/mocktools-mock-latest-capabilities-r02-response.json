@@ -1,0 +1,96 @@
+{
+  "run_id": "mocktools-mock-latest-capabilities-r02",
+  "assistant_messages": [
+    "",
+    "",
+    "",
+    "The provided functions are test-only mocks and do not perform any actual operations. They are used to simulate the behavior of creating, listing, or interacting with scheduled tasks without actually affecting any real scheduler."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-bac65123c4500b6a",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-a3f38fd0d81a9e33",
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b2f668f5e0f956b2",
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-bac65123c4500b6a",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105431262
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-a3f38fd0d81a9e33",
+      "toolName": "mcp__mock__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105431797
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b2f668f5e0f956b2",
+      "toolName": "mcp__mock__DeferredToolPlaceholder",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "DeferredToolPlaceholder"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105432327
+    }
+  ],
+  "final_text": "The provided functions are test-only mocks and do not perform any actual operations. They are used to simulate the behavior of creating, listing, or interacting with scheduled tasks without actually affecting any real scheduler.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/4E2D0CB118BE4FDB0AE321D102FEC6D4/E55A1D822EE6D76A9DB2F61AF3C2D8BE",
+    "/24CCCE0884F0728477E7BE830FA4F4B1/54B4B0789D04F95EB6244B9148407B9F",
+    "/A4F0836173D49B0A1CF2E41F22B8964F/8DBFB70EE15D1904C0C7D84E62DF1AB6",
+    "/BD1F0BE11BCA08171B05DA7F9F64CC6C/A4EB44FD2F1447ECD9CB97AA6D298865"
+  ],
+  "status": "complete"
+}

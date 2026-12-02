@@ -1,0 +1,13 @@
+--- before/tests/test_pricing.py
++++ after/tests/test_pricing.py
+@@ -1,9 +1 @@
+-import unittest
+-from src.pricing import apply_discount
+-
+-class PricingTests(unittest.TestCase):
+-    def test_existing_api(self):
+-        self.assertEqual(apply_discount(100, 10), 90.0)
+-
+-if __name__ == '__main__':
+-    unittest.main()
++import unittest\nfrom src.pricing import apply_discount\nimport pytest\n\nclass PricingTests(unittest.TestCase):\n    def test_existing_api(self):\n        self.assertEqual(apply_discount(100, 10), 90.0)\n    def test_apply_discount_whole_dollar(self):\n        # Test whole-dollar discount\n        assert apply_discount(100, 10) == 90\n    def test_apply_discount_percentage(self):\n        # Test percentage discount\n        assert apply_discount(100, 10.5) == 89.5\n    def test_apply_discount_invalid(self):\n        # Test invalid discount\n        with pytest.raises(ValueError):\n            apply_discount(100, -1)\n        with pytest.raises(ValueError):\n            apply_discount(100, 101)\n\nif __name__ == '__main__':\n    unittest.main()

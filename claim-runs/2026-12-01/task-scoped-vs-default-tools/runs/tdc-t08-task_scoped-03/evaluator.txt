@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T08/evaluator.py", line 5, in <module>
+    from src.settings import load
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t08-task_scoped-03-7ms8b9ni/workspace/src/settings.py", line 24, in <module>
+    settings.load('settings.txt')
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t08-task_scoped-03-7ms8b9ni/workspace/src/settings.py", line 8, in load
+    with open(path, 'r') as f:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'settings.txt'

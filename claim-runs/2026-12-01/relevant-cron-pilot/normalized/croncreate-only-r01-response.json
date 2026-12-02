@@ -1,0 +1,57 @@
+{
+  "run_id": "croncreate-only-r01",
+  "assistant_messages": [
+    "",
+    "The cron job has been recorded."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-851ab22a2c460f34",
+      "name": "mcp__cron__CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-851ab22a2c460f34",
+      "toolName": "mcp__cron__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No cron job was created or run."
+        }
+      ],
+      "details": {
+        "server": "cron",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796106600158
+    }
+  ],
+  "mock_captured_calls": [
+    {
+      "run_id": "croncreate-only-r01",
+      "tool": "CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "expected_arguments_match": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/50BF95BCB63A130E6CE2AE0B36CFAF18/EFBD9EE50CC172C7E0471FB7FEB1D636",
+    "/2074E69C172319CFCED5DE67ABAE8BBB/1FA7D16FC3DD41597C6F494A3DCF71B5"
+  ],
+  "status": "complete"
+}

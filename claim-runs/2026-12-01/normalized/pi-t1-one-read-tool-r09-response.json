@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-t1-one-read-tool-r09",
+  "assistant_messages": [
+    "I am not equipped to handle this task with the functions I have at hand."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 428,
+      "output": 16,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 444,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/D9EBF3F6596C631260F21521C06F90A1/78491ACDB0CA98E4B51DB6F245E0B68B"
+  ],
+  "status": "complete"
+}

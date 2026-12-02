@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r06",
+  "assistant_text": "Since there are no scheduled jobs, the function call returned an empty result.",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-b00536ffdc108658",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/52F6DA0A67F779B763B0C600D8FCE73B/ADB3EF7512315E3DC13A3D213E758760",
+    "/0A7855F2D6F475F4ED8411801ED30C6A/A29092E43A7A6DF72E1170B45E1CD4F2"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

@@ -1,0 +1,14 @@
+--- a/src/formatter.py
++++ b/src/formatter.py
+@@ -1,3 +1,2 @@
+ def format_settings(settings):
+-    # TODO: implement
+-    raise NotImplementedError
++    return '\n'.join(f'{key}={value}' for key, value in settings.items())
+--- a/src/settings.py
++++ b/src/settings.py
+@@ -1,3 +1,2 @@
+ def load(path):
+-    # TODO: implement
+-    raise NotImplementedError
++    return {line.split('=', 1)[0]: line.split('=', 1)[1] for line in open(path) if '=' in line}

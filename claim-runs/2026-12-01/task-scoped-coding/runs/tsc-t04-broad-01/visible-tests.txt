@@ -1,0 +1,13 @@
+======================================================================
+FAIL: test_apply_discount_percentage (test_pricing.PricingTests.test_apply_discount_percentage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t04-broad-01-d0rk4s0u/workspace/tests/test_pricing.py", line 16, in test_apply_discount_percentage
+    self.assertEqual(result, 80)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: 99.8 != 80
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+FAILED (failures=1)

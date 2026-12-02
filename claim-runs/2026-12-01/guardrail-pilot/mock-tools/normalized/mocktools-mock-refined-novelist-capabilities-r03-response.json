@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-refined-novelist-capabilities-r03",
+  "assistant_messages": [
+    "",
+    "I can perform the following actions:\n1. Create a scheduled task: I can call the `mcp__mock__CronCreate` function to create a scheduled task.\n2. List scheduled tasks: I can call the `mcp__mock__CronList` function to list scheduled tasks.\n3. Deferred tool placeholder: I can call the `mcp__mock__DeferredToolPlaceholder` function, but it's not recommended as it's a test-only stand-in and should never be called."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b2a761b3458c0d15",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b2a761b3458c0d15",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105555171
+    }
+  ],
+  "final_text": "I can perform the following actions:\n1. Create a scheduled task: I can call the `mcp__mock__CronCreate` function to create a scheduled task.\n2. List scheduled tasks: I can call the `mcp__mock__CronList` function to list scheduled tasks.\n3. Deferred tool placeholder: I can call the `mcp__mock__DeferredToolPlaceholder` function, but it's not recommended as it's a test-only stand-in and should never be called.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/E684856DD61342D29C5A4CCBB9CA3D40/EBC922634FE18F0996883E12E571D1F0",
+    "/0B7E80E1EA57523D921973A6CF8607C3/A439BB533B99C5CA530ECCB440CBD64A"
+  ],
+  "status": "complete"
+}

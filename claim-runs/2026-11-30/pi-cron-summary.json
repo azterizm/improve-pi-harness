@@ -1,0 +1,10 @@
+{
+  "order_seed": 20261131,
+  "runs": 40,
+  "calls_by_condition": {
+    "none": 0,
+    "croncreate-only": 0,
+    "cronlist-only": 0,
+    "both": 0
+  }
+}

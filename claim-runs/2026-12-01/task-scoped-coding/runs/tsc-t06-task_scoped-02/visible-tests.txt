@@ -1,0 +1,15 @@
+======================================================================
+ERROR: test_reuses_cached_value (test_cache.CacheTests.test_reuses_cached_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t06-task_scoped-02-vlr11ed2/workspace/tests/test_cache.py", line 12, in test_reuses_cached_value
+    second = cache.get_or_create('a', factory)
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t06-task_scoped-02-vlr11ed2/workspace/src/cache.py", line 9, in get_or_create
+    self.store[key] = value
+                      ^^^^^
+UnboundLocalError: cannot access local variable 'value' where it is not associated with a value
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=1)

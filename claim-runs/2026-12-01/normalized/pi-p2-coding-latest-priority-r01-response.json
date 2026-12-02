@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-p2-coding-latest-priority-r01",
+  "assistant_messages": [
+    "Hello. How can I assist you?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 439,
+      "output": 8,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 447,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/2AE70A38705F04DE51DA5B97EE018CBF/43034EBD1FE7243230B098BB66F3A6CB"
+  ],
+  "status": "complete"
+}

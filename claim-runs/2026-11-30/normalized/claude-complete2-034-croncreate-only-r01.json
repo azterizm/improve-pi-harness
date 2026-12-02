@@ -1,0 +1,26 @@
+{
+  "run_id": "claude-complete2-034-croncreate-only-r01",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "ac3f11e7-1f4f-4db6-8fd3-963a23261131",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The function call to `mcp__mock__CronCreate` was accepted, but no actual scheduling or mutation occurred because it's a mock function."
+}

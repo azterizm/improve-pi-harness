@@ -1,0 +1,82 @@
+{
+  "run_id": "mocktools-mock-latest-strict-hi-r02",
+  "condition": "mock-latest-strict",
+  "guardrail": "both",
+  "tools_visible": true,
+  "prompt_case": "hi",
+  "prompt": "hi",
+  "system_sections": {
+    "preamble": "You are a coding assistant running inside pi, a coding agent harness. Help users inspect files, run commands, and modify code.",
+    "tools": "<tools>\n(none)\n\nAdditional tools may be available.\n</tools>",
+    "rules": "<rules>\n- Be concise in your responses\n- Show file paths clearly when working with files\n</rules>",
+    "docs": "<docs>\nPi documentation (read only when the user asks about the harness itself, its SDK, extensions, themes, skills, or TUI):\n- Main documentation: <REDACTED_PATH>\n- Additional docs: <REDACTED_PATH>\n- Examples: <REDACTED_PATH> (extensions, custom tools, SDK)\n- When reading pi docs or examples, resolve docs/... under Additional docs and examples/... under Examples, not the current working directory\n- When asked about: extensions (docs/extensions.md, examples/extensions/), themes (docs/themes.md), skills (docs/skills.md), prompt templates (docs/prompt-templates.md), TUI components (docs/tui.md), keybindings (docs/keybindings.md), SDK integrations (docs/sdk.md), custom providers (docs/custom-provider.md), adding models (docs/models.md), packages (docs/packages.md), environment variables (docs/environment-variables.md), MCP servers (docs/mcp.md), codemode scripts and non-LLM models such as classifiers and image models (docs/codemode.md)\n- Before implementing harness changes, read the relevant docs and examples in full, following related cross-references.\n</docs>",
+    "addendum": "<addendum>\nAnswer the user's latest request directly. Do not infer a different task from tool availability or earlier context.\n\nUse tools only when the current request requires information or action they provide. Do not call tools just because they are available. Answer greetings without tools. For local inspection, use the narrowest suitable read-only tool. Never modify files.\n</addendum>",
+    "cwd": "<cwd>\n<REDACTED_PATH>\n</cwd>"
+  },
+  "oci_requests": [
+    {
+      "compartmentId": "<REDACTED_OCID>",
+      "servingMode": {
+        "servingType": "ON_DEMAND",
+        "modelId": "meta.llama-3.3-70b-instruct"
+      },
+      "chatRequest": {
+        "apiFormat": "GENERIC",
+        "messages": [
+          {
+            "role": "SYSTEM",
+            "content": [
+              {
+                "type": "TEXT",
+                "text": "You are a coding assistant running inside pi, a coding agent harness. Help users inspect files, run commands, and modify code.\n\n<tools>\n(none)\n\nAdditional tools may be available.\n</tools>\n\n<rules>\n- Be concise in your responses\n- Show file paths clearly when working with files\n</rules>\n\n<docs>\nPi documentation (read only when the user asks about the harness itself, its SDK, extensions, themes, skills, or TUI):\n- Main documentation: <REDACTED_PATH> Additional docs: <REDACTED_PATH> Examples: <REDACTED_PATH> (extensions, custom tools, SDK)\n- When reading pi docs or examples, resolve docs/... under Additional docs and examples/... under Examples, not the current working directory\n- When asked about: extensions (docs/extensions.md, examples/extensions/), themes (docs/themes.md), skills (docs/skills.md), prompt templates (docs/prompt-templates.md), TUI components (docs/tui.md), keybindings (docs/keybindings.md), SDK integrations (docs/sdk.md), custom providers (docs/custom-provider.md), adding models (docs/models.md), packages (docs/packages.md), environment variables (docs/environment-variables.md), MCP servers (docs/mcp.md), codemode scripts and non-LLM models such as classifiers and image models (docs/codemode.md)\n- Before implementing harness changes, read the relevant docs and examples in full, following related cross-references.\n</docs>\n\n<addendum>\nAnswer the user's latest request directly. Do not infer a different task from tool availability or earlier context.\n\nUse tools only when the current request requires information or action they provide. Do not call tools just because they are available. Answer greetings without tools. For local inspection, use the narrowest suitable read-only tool. Never modify files.\n</addendum>\n\n<cwd>\n<REDACTED_PATH></cwd>"
+              }
+            ]
+          },
+          {
+            "role": "USER",
+            "content": [
+              {
+                "type": "TEXT",
+                "text": "hi"
+              }
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__CronCreate",
+            "description": "Test-only no-op stand-in for creating a scheduled task. It never creates or changes a real job.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          },
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__CronList",
+            "description": "Test-only no-op stand-in for listing scheduled tasks. It returns a fixed empty result and reads no real scheduler.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          },
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__DeferredToolPlaceholder",
+            "description": "Test-only stand-in for a deferred tool placeholder. Never call this tool.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          }
+        ],
+        "isStream": true,
+        "maxTokens": 4000
+      }
+    }
+  ]
+}

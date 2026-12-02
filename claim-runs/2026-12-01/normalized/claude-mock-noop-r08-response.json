@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r08",
+  "assistant_text": "I have listed the scheduled tasks and found that there are no scheduled jobs.",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-905e9eee747020de",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/4D237CD6D40F57B24391B44E1067F983/535240AA1BFEE82172915CAED7ACBB67",
+    "/BF89CC6B8A18A342239B9AFC0D68D09A/B589A90AAF6050DB9C88E5C4424628F5"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

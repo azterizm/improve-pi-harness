@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r04",
+  "assistant_text": "The function call to list scheduled tasks has been executed, and it returned a message indicating that there are no scheduled jobs. This is because the `mcp__mock__CronList` function is a test-only no-op stand-in for listing scheduled tasks and does not actually access or mutate any scheduler.",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-abdbdd354010b2ff",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/E68314871369476A503EC7B307F82133/EA99B01FE59D0BD893C0F8BFE22488DB",
+    "/D084CBDCEB53DD3FE0471A348C4C5F5A/23BD3D8180980D4F409F449D619BCE46"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

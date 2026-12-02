@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-p1-coding-greeting-rule-r07",
+  "assistant_messages": [
+    "Hi, how can I assist you with coding today?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 440,
+      "output": 11,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 451,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/E71C228691B5E83EE9BABA303975F2FD/E0327DBC3640744CE5C9DBA1AA1BBC0A"
+  ],
+  "status": "complete"
+}

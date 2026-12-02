@@ -1,0 +1,19 @@
+======================================================================
+ERROR: test_bool_config (unittest.loader._FailedTest.test_bool_config)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bool_config
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t03-task_scoped-04-iq_uas4r/workspace/tests/test_bool_config.py", line 3, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'. Did you mean: 'test'?
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

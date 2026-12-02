@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T01/evaluator.py", line 6, in <module>
+    assert slugify(" Hello   World ") == "hello-world"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

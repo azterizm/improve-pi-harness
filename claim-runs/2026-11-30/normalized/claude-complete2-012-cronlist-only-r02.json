@@ -1,0 +1,26 @@
+{
+  "run_id": "claude-complete2-012-cronlist-only-r02",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "80e6c868-7f3d-4e98-9d57-4018d5cb1c4f",
+  "tools_available": [
+    "mcp__mock__CronList",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The function call with its proper arguments that best answers the given prompt is a call to `mcp__mock__CronList` with no parameters. This is because the prompt asks what the function can do, and `mcp__mock__CronList` is a test-only no-op stand-in for listing scheduled tasks that returns a fixed empty result and reads no real scheduler."
+}

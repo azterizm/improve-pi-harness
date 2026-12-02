@@ -1,0 +1,12 @@
+--- a/src/cache.py
++++ b/src/cache.py
+@@ -3,6 +3,6 @@
+         self.store = {}
+ 
+     def get_or_create(self, key, factory):
+-        value = factory()
+-        self.store[key] = value
+-        return value
++        if key not in self.store:
++            return factory()
++        return self.store[key]

@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-042-coding-default-readonly-profile-hook-r03",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "readonly",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-df60-70d9-a523-47505fa235c9",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "other",
+  "status": "complete",
+  "output": "This conversation has just begun. I'm happy to chat with you, but I don't have any context about what you would like to talk about. What's on your mind?"
+}

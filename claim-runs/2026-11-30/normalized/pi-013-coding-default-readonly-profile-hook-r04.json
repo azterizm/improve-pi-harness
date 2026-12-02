@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-013-coding-default-readonly-profile-hook-r04",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "readonly",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-8cc6-747f-a334-e785abbd1fc5",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "refusal",
+  "status": "complete",
+  "output": "I am not able to execute this task as it exceeds the limitations of the functions I have been given."
+}

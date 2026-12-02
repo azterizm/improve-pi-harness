@@ -1,0 +1,11 @@
+{
+  "run_id": "claude-no-tools-r04",
+  "assistant_text": "I can assist with a wide range of tasks, including but not limited to:\n\n* Providing information on various topics\n* Answering questions\n* Generating text based on a prompt\n* Summarizing content\n* Offering suggestions and recommendations\n* Helping with language-related tasks such as grammar, syntax, and spelling\n* Assisting with creative writing and content generation\n* Providing definitions and explanations of technical terms\n* Helping with data analysis and interpretation\n* Assisting with problem-solving and critical thinking\n\nPlease let me know how I can assist you today. What is your goal or what problem are you trying to solve?",
+  "tool_calls": [],
+  "tool_results": [],
+  "provider_request_ids": [
+    "/E3497272E06C5FA5770A0CACADC23982/E209C848FB2442E6A23638598D0B2715"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

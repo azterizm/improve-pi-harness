@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-coding/tasks/T04/evaluator.py", line 8, in <module>
+    assert "101" in text and "-1" in text
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

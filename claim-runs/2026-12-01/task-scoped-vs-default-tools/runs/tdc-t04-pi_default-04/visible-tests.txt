@@ -1,0 +1,13 @@
+======================================================================
+FAIL: test_apply_discount_percentage (test_pricing.PricingTests.test_apply_discount_percentage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-pi_default-04-974cetoo/workspace/tests/test_pricing.py", line 19, in test_apply_discount_percentage
+    assert result == 80
+           ^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+FAILED (failures=1)

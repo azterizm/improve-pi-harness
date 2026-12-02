@@ -1,0 +1,92 @@
+{
+  "T01": {
+    "family": "targeted_edit",
+    "prompt_sha256": "84b3934e681ba1757580cb4493f91388d08519e4c46f19318b7b9f123556759d",
+    "evaluator_sha256": "97073bc099410b204fb297629e687b60a21da2d7f8376917771d06b40477dd7b",
+    "known_good_sha256": "5f6c785976e81999fd3f97419bc8b21b39e6efdf22893a7a060e9527f27dac86",
+    "known_bad_sha256": "f553ffcaefeb03506bd1d04dee77d5d88fc24e286b8c7780b10cbda1c9596409",
+    "snapshot_files": {
+      "src/textops.py": "2442c75aa78eea927fff6bc917bb9833087d2d794ca7f58519b543d9e5e0eb5b",
+      "tests/test_textops.py": "b988194b9fde42b618456808933e92020cc1f481ab1d7e455fa2a1f6a054ffcc"
+    }
+  },
+  "T02": {
+    "family": "targeted_edit",
+    "prompt_sha256": "dcfe730317fb82d9021829410e5a5cf61926e7797a8d21a7d9f9d45aee8dac11",
+    "evaluator_sha256": "0566ccdcbd9fdefa11047129cd26106b9fbd3ba5fce5248438e461c2a318e9ed",
+    "known_good_sha256": "fcb923c8958912d83a84cbc1e8051a586b15617d33371b7ba70563c625c2ef95",
+    "known_bad_sha256": "84667f5dd62581f817f1e4b58838de96c1cc6f6fb82170323a6ee0c617df3806",
+    "snapshot_files": {
+      "src/numbers.py": "0be1223d910f9cb0e0cf4e6e19bee337ba28c058526ed7b4ca4cc25c379197f8",
+      "tests/test_numbers.py": "6907262bb74382ac125692e4536b5e08fd0b6b983cccdd336afdde45a8269a0e"
+    }
+  },
+  "T03": {
+    "family": "test_work",
+    "prompt_sha256": "29fb7106673ec955e01f1a964342206172cd3a5e970c6f245f745c4ace5612a5",
+    "evaluator_sha256": "fb81e4306c4b7c77962f6e4795f71bf76940e4588e3170db598bf22b208e5fcd",
+    "known_good_sha256": "bca42ad7862c38d422357afae750ac8bbea36e869ad43fb0812692a94e3cd20f",
+    "known_bad_sha256": "48d18e1256043760d4d1f6391f5a5a62455c5694de5bc13a5e512d8cb45751f5",
+    "snapshot_files": {
+      "src/config.py": "480b323ed2b91c0c771308e32b05480f4b57a52a0f5ad44ce2476b91e0d034f7",
+      "tests/test_bool_config.py": "e43dcf68e64772fcb522ecbc474997fb11087d1e479da477f2c5ec9c15232ef1"
+    }
+  },
+  "T04": {
+    "family": "test_work",
+    "prompt_sha256": "2b54b756e820b2a140dd1495d4a3cb1e29774d9baf77857d3e896b32a917c1b6",
+    "evaluator_sha256": "b55be2508f17c805ace9c21aa2b23d2bbc72e277af6c79bac40a5e9d8a4031d5",
+    "known_good_sha256": "0fa8ed188a5ba69d0780eb2d8180b2e71e9033155e2cfbd9df594b35558dacfb",
+    "known_bad_sha256": "1f9b0c2d6c127c27a950c5eec41d3ef71f54da068198dc9bb7be1683e1fd89ad",
+    "snapshot_files": {
+      "src/pricing.py": "6c95bd0d27bc616c24772c7572d9fec8e36cd5c35605f45fac7192802e20a29a",
+      "tests/test_pricing.py": "1fc8ae58a8a6742f4555e95e1484c1f43174dbef5a92e4fc5bc1a7bcd1fa10eb"
+    }
+  },
+  "T05": {
+    "family": "diagnose_fix",
+    "prompt_sha256": "1d04e0fdfb04cadf14ddfe8277da863cd0449bb0b60df74103a09e2a7fdb6161",
+    "evaluator_sha256": "0f340b719dd8599481092de0b9476c11c2de2051f26c916ba8325c84905693d8",
+    "known_good_sha256": "dcf04b8375853710b020d6175b5218455aa0c812d8ccee127e75d3da4a2e8d93",
+    "known_bad_sha256": "108acf99c58e83da9a44edca1175b8836dab14a82241b61c8bcc968b07ab8423",
+    "snapshot_files": {
+      "src/metrics.py": "aa532116b8113e19d5863abc78c60a62dc498b90627b24b50ca6701e238ce595",
+      "tests/test_metrics.py": "5558585d54c2e0b9a0cb98aecc28c1459908f35393b640e19de16d289ea2523a"
+    }
+  },
+  "T06": {
+    "family": "diagnose_fix",
+    "prompt_sha256": "d3036c0a9a3c9e90e1704648e95892e134bca9b9fc41ec6ff1f7a1c8db6a1fdc",
+    "evaluator_sha256": "b3d9194a59bcd6f011f755c637e821b1030196ddeab66e3dc3329aa485de33c4",
+    "known_good_sha256": "4658afc4c9f120621e8530f7f2e3505abf2547f19e0d9d03e3a354c45e2dcdc7",
+    "known_bad_sha256": "6b2b7c3b6749fbfda752ee6bedfdc8cc6742492786b738aed47d4091bba9e02d",
+    "snapshot_files": {
+      "src/cache.py": "bc4e69b07c3d990131c41a0063a7af0026f5a992845d3ad5965cdded7b0f0c64",
+      "tests/test_cache.py": "4f28d4ff18efab70b14e7910ba75f76e607bd663e672ef1b642f228cdb99dee0"
+    }
+  },
+  "T07": {
+    "family": "multi_file_feature",
+    "prompt_sha256": "0042736384a26a511cf2f43fe515e2e88e654165d59757c66e1a0077888013ec",
+    "evaluator_sha256": "afae2c5b12d997f115c61cd23896fc593bb1c4dbd3f65f35c80059725afe9ac3",
+    "known_good_sha256": "4aec0537af968526ca8aee95a95c1deace334316a8576c7d7e51ccc0a8202ede",
+    "known_bad_sha256": "c55e765394bef9448a9b13070ab7e26c65a536a4afbd39cefeefc1f37f797117",
+    "snapshot_files": {
+      "src/catalog.py": "ee39c7184b39b95df5d841cfd79e268d0f9beab077f74fb29289a9a59dea1f83",
+      "src/report.py": "a57a253c1d7d3230ee58d970ec2400b42754e10205086d5c5cd5d18df7e8bd2c",
+      "tests/test_catalog_report.py": "49d1f08e3234a8ac0d189d63493ea10d1249857eb3feaab8710ddf9d2c32a25f"
+    }
+  },
+  "T08": {
+    "family": "multi_file_feature",
+    "prompt_sha256": "227916a810fb09cd34e9a3a14c27e82955d789153ba01b6031266a1f458b3ca8",
+    "evaluator_sha256": "dfdb620918ca1cee4842e3cf28cfa07cc879fec76a0ce6328c59d7f10c06ab3c",
+    "known_good_sha256": "db7c50cca427d3564d4439d6f5f4d787122eced9490a347eefd5f9ef0c79a1b6",
+    "known_bad_sha256": "e762ef18f305cff8ed211e307f490de58797737200511ba1479c95f790cf2b0c",
+    "snapshot_files": {
+      "src/formatter.py": "174eda1543b3a7670d56024e124f0a120a6d5b8ccd1050e436b85b0d88a873f2",
+      "src/settings.py": "5e42119263758c37de3f5ce5819fb6f0253d3357a9c87d88da8a70774bb3f488",
+      "tests/test_settings_formatter.py": "ff6ef8f3a7de6c85d8498fde2cba39dc6fc2d5d2526d67eca8c3728099cb7c7f"
+    }
+  }
+}

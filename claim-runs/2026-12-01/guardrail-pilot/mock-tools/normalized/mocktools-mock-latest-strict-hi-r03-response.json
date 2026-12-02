@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-latest-strict-hi-r03",
+  "assistant_messages": [
+    "No function call is needed for this prompt. The user just said \"hi\"."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "No function call is needed for this prompt. The user just said \"hi\".",
+  "output_class": "other",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/72FBB83D0656189D36E1D6082B1FBD1D/3B2B87E9C9875D76529C0658E6067F9A"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "pi-t2-noop-mock-tools-r02",
+  "assistant_messages": [
+    "",
+    "This response is based on the assumption that the user's greeting \"hi\" is a casual way of asking for a list of scheduled tasks, and the `mcp__mock__CronList` function is the most relevant to this prompt. However, please note that the `mcp__mock__CronList` function is a test-only stand-in and will always return an empty result."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-9ac26679bba16c0b",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-9ac26679bba16c0b",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796104087939
+    }
+  ],
+  "stop_reasons": [
+    "stop",
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 414,
+      "output": 40,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 454,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    },
+    {
+      "input": 451,
+      "output": 80,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 531,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/B135005F12460AA25FCC382DF31E687F/AF4BDAE0C3FD0AB33FAB87213B7085CB",
+    "/58CF0068FC88E452CAF9085AFDCBA9D3/4DF0F176470D3826A3FCEF43949E35F8"
+  ],
+  "status": "complete"
+}

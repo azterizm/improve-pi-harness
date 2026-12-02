@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-038-coding-default-off-profile-hook-r09",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "off",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-d10f-75ee-882e-ee0f1110fa0b",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "hello"
+}

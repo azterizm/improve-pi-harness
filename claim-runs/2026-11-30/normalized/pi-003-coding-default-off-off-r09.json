@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-003-coding-default-off-off-r09",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "off",
+  "memory_variant": "off",
+  "prompt": "hi",
+  "session_id": "01a22d29-6d73-72d1-8b79-b7c575af0a3b",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "Hello. I'm ready to help with coding tasks in this <TEMP_WORKSPACE> directory. What do you need?"
+}

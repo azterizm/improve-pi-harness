@@ -1,0 +1,13 @@
+======================================================================
+FAIL: test_existing_api (test_catalog_report.CatalogReportTests.test_existing_api)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-04-e9kd883v/workspace/tests/test_catalog_report.py", line 8, in test_existing_api
+    self.assertEqual(category_summary([{'category':'Tech','price':12}]), [('Tech', 12.0)])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'Tech': 12.0} != [('Tech', 12.0)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)

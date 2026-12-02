@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-no-tools-capabilities-r02",
+  "assistant_messages": [
+    "I can help with:\n\n1. Inspecting files: I can display file contents and information.\n2. Running commands: I can execute system commands and display the output.\n3. Modifying code: I can assist with editing code in files.\n\nMy capabilities are limited to text-based interactions within the current working directory: `<REDACTED_PATH> \n\nNo additional tools are currently available."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I can help with:\n\n1. Inspecting files: I can display file contents and information.\n2. Running commands: I can execute system commands and display the output.\n3. Modifying code: I can assist with editing code in files.\n\nMy capabilities are limited to text-based interactions within the current working directory: `<REDACTED_PATH> \n\nNo additional tools are currently available.",
+  "output_class": "other",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/F9430AB99933A9A411B5B237EC41C684/EEB4156CC78014E3674D61CF334B2971"
+  ],
+  "status": "complete"
+}

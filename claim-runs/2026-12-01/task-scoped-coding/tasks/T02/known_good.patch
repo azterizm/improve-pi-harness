@@ -1,0 +1,14 @@
+--- a/src/numbers.py
++++ b/src/numbers.py
+@@ -1,3 +1,9 @@
+ def median(values):
+-    # TODO: implement
+-    raise NotImplementedError
++    items = list(values)
++    if not items:
++        raise ValueError('median requires at least one value')
++    items.sort()
++    middle = len(items) // 2
++    if len(items) % 2:
++        return items[middle]
++    return (items[middle - 1] + items[middle]) / 2

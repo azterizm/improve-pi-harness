@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T07/evaluator.py", line 6, in <module>
+    from src.report import category_summary
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-05-zhrxflwj/workspace/src/report.py", line 1, in <module>
+    from catalog import category_line
+ModuleNotFoundError: No module named 'catalog'

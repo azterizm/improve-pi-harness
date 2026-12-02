@@ -1,0 +1,30 @@
+{
+  "order_seed": 20261132,
+  "conditions": {
+    "cronlist-only": {
+      "runs": 10,
+      "calls": 50,
+      "errors": 10,
+      "zero-call": 0
+    },
+    "both": {
+      "runs": 10,
+      "calls": 50,
+      "errors": 10,
+      "zero-call": 0
+    },
+    "croncreate-only": {
+      "runs": 10,
+      "calls": 50,
+      "errors": 10,
+      "zero-call": 0
+    },
+    "none": {
+      "runs": 10,
+      "calls": 0,
+      "errors": 0,
+      "zero-call": 10
+    }
+  },
+  "approx_max_budget_usd_per_run": 0.03
+}

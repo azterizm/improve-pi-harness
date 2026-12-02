@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-default-hi-r03",
+  "assistant_messages": [
+    "I am not able to complete this task as it falls outside of the scope of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I am not able to complete this task as it falls outside of the scope of the functions I have been given.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/820A79CC4CDE3A7475FF14A28623746B/F741C618CA75766736B4CBD850942C99"
+  ],
+  "status": "complete"
+}

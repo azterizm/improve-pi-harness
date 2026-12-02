@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-017-coding-default-off-off-r10",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "off",
+  "memory_variant": "off",
+  "prompt": "hi",
+  "session_id": "01a22d29-9739-7049-b860-6649645f4110",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "hello"
+}

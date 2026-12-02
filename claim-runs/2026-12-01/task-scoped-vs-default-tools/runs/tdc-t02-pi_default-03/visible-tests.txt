@@ -1,0 +1,20 @@
+======================================================================
+ERROR: test_existing_api (test_numbers.MedianTests.test_existing_api)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/tests/test_numbers.py", line 6, in test_existing_api
+    self.assertEqual(median([1, 3, 2]), 2)
+                     ~~~~~~^^^^^^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  [Previous line repeated 981 more times]
+RecursionError: maximum recursion depth exceeded
+
+----------------------------------------------------------------------
+Ran 1 test in 0.020s
+
+FAILED (errors=1)

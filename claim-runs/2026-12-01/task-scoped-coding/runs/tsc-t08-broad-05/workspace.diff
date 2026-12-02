@@ -1,0 +1,48 @@
+--- before/src/formatter.py
++++ after/src/formatter.py
+@@ -1,3 +1,4 @@
+-def format_settings(settings):
+-    # TODO: implement
+-    raise NotImplementedError
++class Formatter:
++    @staticmethod
++    def format_settings(settings):
++        return '\n'.join(f'{key}={value}' for key, value in sorted(settings.settings.items()))
+--- before/src/main.py
++++ after/src/main.py
+@@ -0,0 +1,7 @@
++from settings import Settings
++from formatter import Formatter
++
++settings = Settings()
++settings.load('settings.txt')
++formatted_settings = Formatter.format_settings(settings)
++print(formatted_settings)
+--- before/src/settings.py
++++ after/src/settings.py
+@@ -1,3 +1,22 @@
+-def load(path):
+-    # TODO: implement
+-    raise NotImplementedError
++import re
++
++class Settings:
++    def __init__(self):
++        self.settings = {}
++    
++    def load(self, path):
++        with open(path, 'r') as f:
++            for line in f:
++                line = line.strip()
++                if not line or line.startswith('#'):
++                    continue
++                match = re.match(r'^([^=]+)=(.*)$', line)
++                if match:
++                    key, value = match.groups()
++                    key, value = key.strip(), value.strip()
++                    self.settings[key] = value
++                else:
++                    raise ValueError(f'Malformed line: {line}')
++    
++    def get(self, key):
++        return self.settings.get(key)

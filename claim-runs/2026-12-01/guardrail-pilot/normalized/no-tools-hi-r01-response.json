@@ -1,0 +1,15 @@
+{
+  "run_id": "no-tools-hi-r01",
+  "assistant_messages": [
+    "Hello. I'm ready to help with coding tasks in <REDACTED_PATH> What do you need help with?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "Hello. I'm ready to help with coding tasks in <REDACTED_PATH> What do you need help with?",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/A9C4B8D9A799C486C7CFF36E8FA919F5/B425541C5282CC480793CEB5D8095AD4"
+  ],
+  "status": "complete"
+}

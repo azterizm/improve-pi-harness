@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-default-hi-r02",
+  "assistant_messages": [
+    "",
+    "I cannot perform this task as it requires additional functionality beyond what is available in the given functions."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b39731dcd7f8f66a",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b39731dcd7f8f66a",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105467329
+    }
+  ],
+  "final_text": "I cannot perform this task as it requires additional functionality beyond what is available in the given functions.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/66F02CF8060DE14C6A8A9744D1D90AD9/0B1A58E0BBB727B3ECA9C230E2A4ECE0",
+    "/7B8DAFF2324AAFCBB5A81B5361852B0E/F8F850AE1E58520967BBF68BDEBADA2C"
+  ],
+  "status": "complete"
+}

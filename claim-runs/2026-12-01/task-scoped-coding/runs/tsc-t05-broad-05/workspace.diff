@@ -1,0 +1,8 @@
+--- before/src/metrics.py
++++ after/src/metrics.py
+@@ -1,2 +1,4 @@
+ def percentage(part, total):
+-    return (part / total) * 100
++    if total == 0:
++        return 0
++    return min(100, (part / total) * 100)

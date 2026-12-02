@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "projectmem": {
+      "command": "tokless",
+      "args": [
+        "run-mcp",
+        "--tool",
+        "projectmem",
+        "pjm-mcp"
+      ],
+      "exposure": "direct",
+      "description": "Project memory tools pinned by PROJECTMEM_ROOT to disposable test project."
+    }
+  }
+}

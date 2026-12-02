@@ -1,0 +1,14 @@
+--- before/src/catalog.py
++++ after/src/catalog.py
+@@ -1,3 +1,4 @@
+ def category_line(category, price):
+     # TODO: implement
+     raise NotImplementedError
++def category_line(category, price):\n    return f'{category}: '
+--- before/src/report.py
++++ after/src/report.py
+@@ -1,3 +1,4 @@
+ def category_summary(entries):
+     # TODO: implement
+     raise NotImplementedError
++def category_summary(entries):\n    totals = {}\n    for entry in entries:\n        category = entry['category']\n        price = entry['price']\n        if category in totals:\n            totals[category] += price\n        else:\n            totals[category] = price\n    sorted_categories = sorted(totals.keys())\n    output = ''\n    for category in sorted_categories:\n        output += category_line(category, totals[category]) + '\n'\n    return output

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T02/evaluator.py", line 12, in <module>
+    median([])
+    ~~~~~~^^^^
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-task_scoped-02-ldryfq55/workspace/src/numbers.py", line 7, in median
+    return (sorted_values[n // 2 - 1] + sorted_values[n // 2]) / 2
+            ~~~~~~~~~~~~~^^^^^^^^^^^^
+IndexError: list index out of range

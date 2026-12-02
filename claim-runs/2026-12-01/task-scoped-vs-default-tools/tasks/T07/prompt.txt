@@ -1,0 +1,1 @@
+Implement a small bookstore feature across src/catalog.py and src/report.py. Add category_line(category, price) to catalog and category_summary(entries) to report. Entries are dictionaries with category and price. Return category totals rounded to 2 decimals, with categories sorted alphabetically and no mutation of input entries.

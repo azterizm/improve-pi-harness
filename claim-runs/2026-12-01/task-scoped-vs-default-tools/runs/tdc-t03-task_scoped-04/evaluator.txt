@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T03/evaluator.py", line 5, in <module>
+    tree=ast.parse(text)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize,
+                   module=module)
+  File "<unknown>", line 1
+    import unittest\nfrom src.config import parse_bool\nimport pytest\n\nclass BoolConfigTests(unittest.TestCase):\n    def test_bool_parsing(self):\n        # Test true forms\n        self.assertTrue(parse_bool(\"true\"))\n        self.assertTrue(parse_bool(\"1\"))\n        self.assertTrue(parse_bool(\"yes\"))\n        self.assertTrue(parse_bool(\"on\"))\n        \n        # Test false forms\n        self.assertFalse(parse_bool(\"false\"))\n        self.assertFalse(parse_bool(\"0\"))\n        self.assertFalse(parse_bool(\"no\"))\n        self.assertFalse(parse_bool(\"off\"))\n        \n        # Test unknown values\n        with pytest.raises(ValueError):\n            parse_bool(\"unknown\")\n    
+                    ^
+SyntaxError: unexpected character after line continuation character

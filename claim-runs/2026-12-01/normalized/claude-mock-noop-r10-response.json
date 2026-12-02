@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r10",
+  "assistant_text": "This output is a result of the `mcp__mock__CronList` function, which is a test-only no-op stand-in for listing scheduled tasks. It returns a fixed empty result and reads no real scheduler.",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-9016bbdfeca2ea90",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/86FAB8E33398C60F373E5437E3220728/F9AB9DE20727849CBD266030092046E9",
+    "/D60C10F745D92AE4C41BC35CFDB925E3/D5EEF727698D8B5BCC31945B2DB618E9"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

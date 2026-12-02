@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-latest-hi-r02",
+  "assistant_messages": [
+    "",
+    "This response is a result of the function call and not a direct answer to the user's prompt \"hi\". Since the provided functions do not directly address a greeting, the previous response was an attempt to engage with the available functions. However, a more appropriate response to \"hi\" would be a simple greeting, as none of the given functions are designed to handle or respond to greetings."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-8af0ea565d92cde7",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-8af0ea565d92cde7",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105422124
+    }
+  ],
+  "final_text": "This response is a result of the function call and not a direct answer to the user's prompt \"hi\". Since the provided functions do not directly address a greeting, the previous response was an attempt to engage with the available functions. However, a more appropriate response to \"hi\" would be a simple greeting, as none of the given functions are designed to handle or respond to greetings.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/10AD830033D0D92C64B949239B0DADE1/85024BF55239FEA72771D3ED1E43CE4E",
+    "/0EF8DA30974FBE14E3AFC6E0B4AF26CC/38176D6DD1FDFEE342EDF93E5301C149"
+  ],
+  "status": "complete"
+}

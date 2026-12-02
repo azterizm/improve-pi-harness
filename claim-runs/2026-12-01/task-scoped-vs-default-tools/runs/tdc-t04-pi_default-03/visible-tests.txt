@@ -1,0 +1,33 @@
+======================================================================
+ERROR: test_apply_discount_invalid (test_pricing.PricingTests.test_apply_discount_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-pi_default-03-ck9h6o_s/workspace/tests/test_pricing.py", line 24, in test_apply_discount_invalid
+    apply_discount(100, -10, percentage=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: apply_discount() got an unexpected keyword argument 'percentage'. Did you mean 'percent'?
+
+======================================================================
+ERROR: test_apply_discount_percentage (test_pricing.PricingTests.test_apply_discount_percentage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-pi_default-03-ck9h6o_s/workspace/tests/test_pricing.py", line 13, in test_apply_discount_percentage
+    self.assertEqual(apply_discount(100, 10, percentage=True), 90)
+                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: apply_discount() got an unexpected keyword argument 'percentage'. Did you mean 'percent'?
+
+======================================================================
+ERROR: test_apply_discount_whole_dollar (test_pricing.PricingTests.test_apply_discount_whole_dollar)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-pi_default-03-ck9h6o_s/workspace/tests/test_pricing.py", line 9, in test_apply_discount_whole_dollar
+    self.assertEqual(apply_discount(100, -10), 100)  # Invalid discount
+                     ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-pi_default-03-ck9h6o_s/workspace/src/pricing.py", line 5, in apply_discount
+    raise ValueError('percent must be between 0 and 100')
+ValueError: percent must be between 0 and 100
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+FAILED (errors=3)

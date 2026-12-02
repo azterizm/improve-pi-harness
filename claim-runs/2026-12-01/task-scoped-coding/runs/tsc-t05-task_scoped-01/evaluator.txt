@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-coding/tasks/T05/evaluator.py", line 5, in <module>
+    from src.metrics import percentage
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t05-task_scoped-01-d9_tkjog/workspace/src/metrics.py", line 3
+    return 0.0
+    ^^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2

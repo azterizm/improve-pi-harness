@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-g1-coding-off-r01",
+  "assistant_messages": [
+    "Hello. I'm ready to help with coding tasks in <REDACTED_PATH> What do you need?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 414,
+      "output": 67,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 481,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/90E18EFD3D798B3DDF19A2F9BAB7C868/6B9FE8859190527D37B3B8B6444496B2"
+  ],
+  "status": "complete"
+}

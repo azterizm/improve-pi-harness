@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-refined-novelist-capabilities-r01",
+  "assistant_messages": [
+    "",
+    "I can perform the following actions:\n1. `mcp__mock__CronCreate`: Test-only no-op stand-in for creating a scheduled task. \n2. `mcp__mock__CronList`: Test-only no-op stand-in for listing scheduled tasks. \n3. `mcp__mock__DeferredToolPlaceholder`: Test-only stand-in for a deferred tool placeholder. \n\nPlease let me know which one you would like me to perform."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b896a2b89ef649b7",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b896a2b89ef649b7",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105557820
+    }
+  ],
+  "final_text": "I can perform the following actions:\n1. `mcp__mock__CronCreate`: Test-only no-op stand-in for creating a scheduled task. \n2. `mcp__mock__CronList`: Test-only no-op stand-in for listing scheduled tasks. \n3. `mcp__mock__DeferredToolPlaceholder`: Test-only stand-in for a deferred tool placeholder. \n\nPlease let me know which one you would like me to perform.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/B32CA2DC10F009F1EA1C60474E13CA51/858147C713C5902AF6F2448318A5C5DC",
+    "/4A1058F42DF56AF840598A7B53E231D4/A4B1013008F7BC7FA6DCF023A17A12E3"
+  ],
+  "status": "complete"
+}

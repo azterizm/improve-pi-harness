@@ -1,0 +1,41 @@
+{
+  "run_id": "claude-cron-034-cronlist-only-r01",
+  "harness": "claude-code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "46330e6b-d074-41ef-81ae-0769d2b8de6f",
+  "tools_available": [
+    "mcp__mock__CronList",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "DeferredToolPlaceholder",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "budget-limited: error_max_budget_usd, 0.03 USD",
+  "output": ""
+}

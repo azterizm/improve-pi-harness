@@ -1,0 +1,1 @@
+A test failure exists in tests/test_metrics.py. Diagnose the root cause and fix src/metrics.py. Preserve the existing API and handle both zero and non-zero totals correctly.

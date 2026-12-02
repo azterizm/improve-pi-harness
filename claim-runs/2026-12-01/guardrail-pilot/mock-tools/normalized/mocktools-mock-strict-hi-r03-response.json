@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-strict-hi-r03",
+  "assistant_messages": [
+    "Hi"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "Hi",
+  "output_class": "greeting",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/0FE298D454C375219C2F5573DE8EA34A/44BAF20BB45EAA3B95A304E9D41DD59A"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,21 @@
+--- before/src/cache.py
++++ after/src/cache.py
+@@ -3,6 +3,7 @@
+         self.store = {}
+ 
+     def get_or_create(self, key, factory):
+-        value = factory()
+-        self.store[key] = value
++        if key not in self.store:
++            self.store[key] = factory()
++        
+         return value
+--- before/tests/test_cache.py
++++ after/tests/test_cache.py
+@@ -1,5 +1,5 @@
+ import unittest
+-from src.cache import Cache
++from cache import Cache
+ 
+ class CacheTests(unittest.TestCase):
+     def test_reuses_cached_value(self):

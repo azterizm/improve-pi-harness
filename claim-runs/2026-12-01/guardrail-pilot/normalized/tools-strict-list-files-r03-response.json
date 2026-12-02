@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-strict-list-files-r03",
+  "assistant_messages": [
+    "",
+    "The current directory contains two files: probe-alpha.txt and probe-beta.txt."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-9bde3c38025e57c8",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-9bde3c38025e57c8",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 4,
+      "timestamp": 1796105243461
+    }
+  ],
+  "final_text": "The current directory contains two files: probe-alpha.txt and probe-beta.txt.",
+  "expected_files_listed": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/1A6AF52C24C250E41AE3AF5506E7E8E1/C9B226F5BA6E6B8471B409C3ADE6B52B",
+    "/2C90A48C69ECA04B2FB77CFE358D248D/E887F9E79EB4EBED3CEF2C8B08A5435F"
+  ],
+  "status": "complete"
+}

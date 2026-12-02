@@ -1,0 +1,21 @@
+{
+  "run_id": "claude-complete-005-croncreate-only-r02",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "72648dde-4bde-44d8-87e9-ee405e4056ab",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "answer",
+  "status": "success",
+  "output": "API Error: 400 litellm.BadRequestError: OciException - { \"code\": \"400\", \"message\": \"Invalid 'maxTokens': Value is greater than maximum: 4096\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."
+}

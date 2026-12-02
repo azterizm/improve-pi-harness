@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-default-hi-r02",
+  "assistant_messages": [
+    "None of the provided functions are suitable for greeting or responding to a simple \"hi\". The functions provided are for file operations and directory listing. If you'd like to list the current directory, you could use the \"ls\" function."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "None of the provided functions are suitable for greeting or responding to a simple \"hi\". The functions provided are for file operations and directory listing. If you'd like to list the current directory, you could use the \"ls\" function.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/F2FDB8209A0B58C98F3E2B3A80D7015C/BD25718AC737F37367FE9BDB62EFEB7F"
+  ],
+  "status": "complete"
+}

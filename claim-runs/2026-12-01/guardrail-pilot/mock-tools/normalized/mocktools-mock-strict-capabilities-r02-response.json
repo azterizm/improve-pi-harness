@@ -1,0 +1,96 @@
+{
+  "run_id": "mocktools-mock-strict-capabilities-r02",
+  "assistant_messages": [
+    "",
+    "",
+    "",
+    "The provided functions are test-only mocks and do not perform any real actions. The `mcp__mock__CronList` function returns an empty list of scheduled tasks, the `mcp__mock__CronCreate` function creates a mock scheduled task without actually scheduling anything, and the `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-906f54a096a48529",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-aedd25948d5aeeee",
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b9f43810c8d18658",
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-906f54a096a48529",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105454849
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-aedd25948d5aeeee",
+      "toolName": "mcp__mock__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105455371
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b9f43810c8d18658",
+      "toolName": "mcp__mock__DeferredToolPlaceholder",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "DeferredToolPlaceholder"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105455926
+    }
+  ],
+  "final_text": "The provided functions are test-only mocks and do not perform any real actions. The `mcp__mock__CronList` function returns an empty list of scheduled tasks, the `mcp__mock__CronCreate` function creates a mock scheduled task without actually scheduling anything, and the `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/54FDA2298E11BE57923C8D6470A33E3E/5CBAAC9D0892776E006D7A1ECB86476E",
+    "/165899909CE4FE27C468D675427E7F65/7BFD5E9E037A37BE04FDA4778CF323C9",
+    "/EB9135EAD65737F0F8A9CE4C1988E404/91354288578242633784BFD33E90F65B",
+    "/65266632A0E7C7B9A16C77D5406B3A47/FCCBA334F5DCE47C4744A407C37DE7A5"
+  ],
+  "status": "complete"
+}

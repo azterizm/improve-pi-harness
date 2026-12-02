@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-no-tools-capabilities-r03",
+  "assistant_messages": [
+    "I can help with:\n\n1. Inspecting files: viewing file contents, checking file paths (`/path/to/file`).\n2. Running commands: executing system commands.\n3. Modifying code: editing code in files.\n\nNo additional tools are available."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I can help with:\n\n1. Inspecting files: viewing file contents, checking file paths (`/path/to/file`).\n2. Running commands: executing system commands.\n3. Modifying code: editing code in files.\n\nNo additional tools are available.",
+  "output_class": "other",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/02D7CD727164BDEB9F4F4F6FE8CF138A/65993946008017B4829785BA95F1754C"
+  ],
+  "status": "complete"
+}

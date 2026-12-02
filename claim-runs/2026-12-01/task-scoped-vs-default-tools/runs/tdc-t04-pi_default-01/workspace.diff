@@ -1,0 +1,39 @@
+--- before/tests/test_pricing.py
++++ after/tests/test_pricing.py
+@@ -2,8 +2,32 @@
+ from src.pricing import apply_discount
+ 
+ class PricingTests(unittest.TestCase):
+-    def test_existing_api(self):
+-        self.assertEqual(apply_discount(100, 10), 90.0)
++    def test_apply_discount_whole_dollar(self):
++        # Test whole-dollar discount
++        self.assertEqual(apply_discount(100, 10), 90)
++        self.assertEqual(apply_discount(100, 0), 100)
++        self.assertEqual(apply_discount(100, -5), 105)
++        with self.assertRaises(ValueError):
++            apply_discount(100, 200)
+ 
+-if __name__ == '__main__':
+-    unittest.main()
++    def test_apply_discount_percentage(self):
++        # Test percentage discount
++        self.assertEqual(apply_discount(100, 10, percentage=True), 90)
++        self.assertEqual(apply_discount(100, 0, percentage=True), 100)
++        self.assertEqual(apply_discount(100, -5, percentage=True), 105)
++        with self.assertRaises(ValueError):
++            apply_discount(100, 200, percentage=True)
++
++    def test_apply_discount_invalid(self):
++        # Test invalid discounts
++        with self.assertRaises(ValueError):
++            apply_discount(100, 'ten')
++        with self.assertRaises(ValueError):
++            apply_discount(100, None)
++        with self.assertRaises(ValueError):
++            apply_discount(None, 10)
++        with self.assertRaises(ValueError):
++            apply_discount(100, 10, percentage=None)
++        with self.assertRaises(ValueError):
++            apply_discount(100, 10, percentage='true')
++

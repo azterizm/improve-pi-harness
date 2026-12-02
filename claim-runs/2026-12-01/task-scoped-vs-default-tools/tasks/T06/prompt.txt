@@ -1,0 +1,1 @@
+A test failure exists in tests/test_cache.py. Diagnose and fix src/cache.py. Cache entries must be reused, while a missing key must still call the factory exactly once.

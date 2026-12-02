@@ -1,0 +1,1 @@
+In src/textops.py, implement slugify(text). It must return lowercase ASCII-ish text using letters, digits, and hyphens only; collapse whitespace and hyphen runs; and trim edge hyphens. Preserve non-ASCII letters? No. Replace each non-ASCII character with a hyphen before collapsing. Keep existing public names unchanged.

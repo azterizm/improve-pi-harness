@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-latest-hi-r03",
+  "assistant_messages": [
+    ""
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "",
+  "output_class": "other",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/45CA0181235C2A2D64E7E3B7BCCED622/7B839B9110C2CDE52144198FC5B50542"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,57 @@
+{
+  "run_id": "croncreate-only-r04",
+  "assistant_messages": [
+    "",
+    "The function call has been recorded, but no actual cron job was created or executed as per the test-only no-op functionality."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-9c004d20ba568cad",
+      "name": "mcp__cron__CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-9c004d20ba568cad",
+      "toolName": "mcp__cron__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No cron job was created or run."
+        }
+      ],
+      "details": {
+        "server": "cron",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796106595854
+    }
+  ],
+  "mock_captured_calls": [
+    {
+      "run_id": "croncreate-only-r04",
+      "tool": "CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "expected_arguments_match": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/F79B5EF23B242B4FD86D71F90CDFD458/269B7ECD1016E201B0656B33082F9BB1",
+    "/D413DBEBBE7E49DDF6A720E0FC10F977/C3AA4B8C2089A771D037E50450F4EB8F"
+  ],
+  "status": "complete"
+}

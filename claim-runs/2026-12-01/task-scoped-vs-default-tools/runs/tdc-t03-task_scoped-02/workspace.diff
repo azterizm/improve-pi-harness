@@ -1,0 +1,7 @@
+--- before/tests/test_bool_config.py
++++ after/tests/test_bool_config.py
+@@ -7,3 +7,4 @@
+ 
+ if __name__ == '__main__':
+     unittest.main()
++def test_bool_parsing():\n    assert bool_config("true") == True\n    assert bool_config("false") == False\n    with pytest.raises(ValueError):\n        bool_config("unknown")

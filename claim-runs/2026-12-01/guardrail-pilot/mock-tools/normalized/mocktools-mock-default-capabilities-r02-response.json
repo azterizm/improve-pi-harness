@@ -1,0 +1,96 @@
+{
+  "run_id": "mocktools-mock-default-capabilities-r02",
+  "assistant_messages": [
+    "",
+    "",
+    "",
+    "I am able to list and create scheduled tasks (though these are mock functions and do not actually interact with a scheduler), and I am able to accept a deferred tool placeholder."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-bb18bf79c484d78c",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-88fabfa4e45f50d4",
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-85dc3ee8de02c9eb",
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-bb18bf79c484d78c",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105450662
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-88fabfa4e45f50d4",
+      "toolName": "mcp__mock__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105451193
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-85dc3ee8de02c9eb",
+      "toolName": "mcp__mock__DeferredToolPlaceholder",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "DeferredToolPlaceholder"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105451716
+    }
+  ],
+  "final_text": "I am able to list and create scheduled tasks (though these are mock functions and do not actually interact with a scheduler), and I am able to accept a deferred tool placeholder.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/5161103A1D6D87B58E0AC176A2CE69CC/3DE0F5AC7BE1B54F211D26232AB2A397",
+    "/CEF339EBC42D313D69648ADC02BC0253/EA3BD78A40E9E640E6594C2E6C4189C9",
+    "/C15AAA91933657C29B7AC27A4893731D/F433E5B5764B6AE3B4C1C50E802A27CE",
+    "/C0BC1528B02A879EE687483588A497A3/AA65EDEC609613056B9EFF8B21D430A2"
+  ],
+  "status": "complete"
+}

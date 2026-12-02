@@ -1,0 +1,17 @@
+{
+  "run_id": "pi-cron-025-cronlist-only-r09",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d2e-69c9-7208-b592-f933af7a415b",
+  "tools_available": [],
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "answer",
+  "status": "invalid: --no-extensions suppressed MCP",
+  "output": "I can help with:\n\n1. Inspecting files: viewing file contents, e.g., `cat /path/to/file`\n2. Running commands: executing system commands, e.g., `ls -l`\n3. Modifying code: editing file contents \n\nLet me know what you need help with."
+}

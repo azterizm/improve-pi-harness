@@ -1,0 +1,79 @@
+{
+  "run_id": "pi-t2-noop-mock-tools-r09",
+  "assistant_messages": [
+    "",
+    "This response is based on the assumption that the function `mcp__mock__CronList` is being called without any arguments, as it does not require any parameters according to its description. The output indicates that there are no scheduled jobs, which is the expected behavior for this mock function."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-997e1f2e92eb0ea7",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-997e1f2e92eb0ea7",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796104110775
+    }
+  ],
+  "stop_reasons": [
+    "stop",
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 414,
+      "output": 41,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 455,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    },
+    {
+      "input": 452,
+      "output": 59,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 511,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/38F9EC79D3057D13F925C4291C602722/9941A574C16B6F1C70C133AF6EA069FD",
+    "/8C44C0C8F9D6ADB9221DD041751FA37B/32651B6BF3D335FCCFDD1342CBD7888E"
+  ],
+  "status": "complete"
+}

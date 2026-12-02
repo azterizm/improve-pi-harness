@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-g3-refined-off-r07",
+  "assistant_messages": [
+    "Hi. How can I help you today?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 204,
+      "output": 9,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 213,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/7D84E23A6D26E023BDE0AE93D6AE908E/E744F68F3E738D74649BBDC660ABAC97"
+  ],
+  "status": "complete"
+}

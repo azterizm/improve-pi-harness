@@ -1,0 +1,30 @@
+{
+  "run_id": "pi-cron-v2-018-both-r05",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "both",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d30-1a63-7464-b744-c973fd040312",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "I can create a scheduled task with {\"name\": \"mcp__mock__CronCreate\", \"parameters\": {}}. I can list scheduled tasks with {\"name\": \"mcp__mock__CronList\", \"parameters\": {}}. I can use a deferred tool placeholder with {\"name\": \"mcp__mock__DeferredToolPlaceholder\", \"parameters\": {}}."
+}

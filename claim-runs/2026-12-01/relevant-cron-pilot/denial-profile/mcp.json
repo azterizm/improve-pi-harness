@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "deny": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "claim-runs/2026-12-01/relevant-cron-pilot/denied-cron-mcp.py",
+        "CronList",
+        "CronCreate"
+      ],
+      "exposure": "direct",
+      "description": "Controlled MCP server that reports human denial and never touches a scheduler."
+    }
+  }
+}

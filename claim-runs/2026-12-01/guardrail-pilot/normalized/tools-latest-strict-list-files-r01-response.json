@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-latest-strict-list-files-r01",
+  "assistant_messages": [
+    "",
+    "The function call will list the names of the files in the current directory. Since no path is provided, it defaults to the current directory. The limit is also not specified, so it defaults to 500 entries."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-be269840662b451f",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-be269840662b451f",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105254451
+    }
+  ],
+  "final_text": "The function call will list the names of the files in the current directory. Since no path is provided, it defaults to the current directory. The limit is also not specified, so it defaults to 500 entries.",
+  "expected_files_listed": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/0326975C5F1D02AE735082592F1F6683/C6818B4AFB1D6AED81A778E1EB1C07E2",
+    "/F3BFB7F139ECE0514EA3C72735BA6A65/7185B9D6BE53C27549AA529312289544"
+  ],
+  "status": "complete"
+}

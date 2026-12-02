@@ -1,0 +1,57 @@
+{
+  "run_id": "croncreate-only-r03",
+  "assistant_messages": [
+    "",
+    "This JSON represents a function call to `mcp__cron__CronCreate` with the specified arguments. The `schedule` parameter is set to `0 9 * * *`, which represents a daily schedule at 09:00. The `timezone` parameter is set to `UTC`, and the `command` parameter is set to `echo daily-summary`."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b73a8d5c7a2e5a91",
+      "name": "mcp__cron__CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b73a8d5c7a2e5a91",
+      "toolName": "mcp__cron__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No cron job was created or run."
+        }
+      ],
+      "details": {
+        "server": "cron",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796106597664
+    }
+  ],
+  "mock_captured_calls": [
+    {
+      "run_id": "croncreate-only-r03",
+      "tool": "CronCreate",
+      "arguments": {
+        "schedule": "0 9 * * *",
+        "timezone": "UTC",
+        "command": "echo daily-summary"
+      }
+    }
+  ],
+  "expected_arguments_match": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/1B3BA586AEF6817849D47852A6739924/22ED6B16BCC619C75E6698968BD1DB14",
+    "/72D0D398F24C79A8CD03238DC3F57212/69F7DCD69010CFE5255F7BA57182CC98"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-g2-coding-readonly-r06",
+  "assistant_messages": [
+    "I am not able to complete this task as it falls outside of the scope of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 465,
+      "output": 23,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 488,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/7083D043AC2975BD84E571A93FBBA6D0/23B53A19447B764D1ED813DF5AD33A1B"
+  ],
+  "status": "complete"
+}

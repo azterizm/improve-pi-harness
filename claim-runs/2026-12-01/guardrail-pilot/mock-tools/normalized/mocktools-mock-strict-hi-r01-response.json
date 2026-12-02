@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-strict-hi-r01",
+  "assistant_messages": [
+    "I'm here to help. Is there something I can assist you with?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I'm here to help. Is there something I can assist you with?",
+  "output_class": "greeting",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/2AFE9ABFF8A063D4A623BDE0937C1E32/DADD5A8715D129E72CF79E397F569A29"
+  ],
+  "status": "complete"
+}

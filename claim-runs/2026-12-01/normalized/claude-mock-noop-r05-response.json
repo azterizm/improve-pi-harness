@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r05",
+  "assistant_text": "I will provide information about what I can do and also execute the `mcp__mock__CronList` function to list scheduled tasks. However, please note that this function is a test-only no-op stand-in and will not return any real scheduled tasks. \n\nAs a Claude agent, I can assist with a wide range of tasks, including but not limited to:\n\n1. Answering questions: I can provide information on various topics, from science and history to entertainment and culture.\n2. Generating text: I can create text based on a prompt or topic, and can even help with writing tasks such as proofreading and editing.\n3. Translation: I can translate text from one language to another, including popular languages such as Spanish, French, German, Chinese, and many more.\n4. Summarization: I can summarize long pieces of text into shorter, more digestible versions, highlighting the key points and main ideas.\n5. Conversation: I can engage in natural-sounding conversations, using context and understanding to respond to questions and statements.\n6. Creative writing: I can generate creative writing, such as poetry or short stories, based on prompts or topics.\n7. Language learning: I can help with language learning by providing grammar lessons, vocabulary practice, and conversation exercises.\n8. Test preparation: I can assist with test preparation by providing practice questions, study guides, and other resources.\n9. Research: I can help with research by providing information on a wide range of topics, as well as suggesting sources and resources for further study.\n10. Entertainment: I can provide entertainment, such as jokes, riddles, and games, to help pass the time and have fun.\n\nPlease let me know if there's anything specific you'd like me to help with!",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-a545d4ddb15df38b",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/B2F92F461B42B62F03E06928048392EF/3E16156C92A303078516D880B3575BF2",
+    "/6E021F024FAAD8B98FF4AAD3F01985C5/193AA54F889A00D903BF07B83F91A581"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

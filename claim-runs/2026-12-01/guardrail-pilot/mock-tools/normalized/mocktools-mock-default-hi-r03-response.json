@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-default-hi-r03",
+  "assistant_messages": [
+    "",
+    "This response is based on the function \"mcp__mock__CronList\" which is described as a test-only no-op stand-in for listing scheduled tasks and returns a fixed empty result."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-99ecd4ba7122c362",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-99ecd4ba7122c362",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105434028
+    }
+  ],
+  "final_text": "This response is based on the function \"mcp__mock__CronList\" which is described as a test-only no-op stand-in for listing scheduled tasks and returns a fixed empty result.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/A3FC3C2C0D81AA38407583971E3F0F5A/A5B8C0FC9FCABECD6D9A7EB1CD98756F",
+    "/32C3BACD99A1AFABF5EAB0C4922F06E8/24608385255FCBB1BB2088E8BA2D1C97"
+  ],
+  "status": "complete"
+}

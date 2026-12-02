@@ -1,0 +1,11 @@
+--- before/src/textops.py
++++ after/src/textops.py
+@@ -1,3 +1,6 @@
++import re
+ def slugify(text):
+-    # TODO: implement
+-    return text
++    text = ''.join(c if ord(c) < 128 else '-' for c in text)
++    text = re.sub(r'[^a-z0-9\-]', '-', text.lower())
++    text = re.sub(r'-+', '-', text)
++    return text.strip('-')

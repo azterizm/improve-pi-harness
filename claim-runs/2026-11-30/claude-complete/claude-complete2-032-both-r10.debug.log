@@ -1,0 +1,866 @@
+2026-12-01T04:24:17.957Z [DEBUG] MDM settings load completed in 0ms
+2026-12-01T04:24:17.961Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-12-01T04:24:17.962Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-claude-complete-ce3is_oj/.claude/settings.json
+2026-12-01T04:24:17.962Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-claude-complete-ce3is_oj/.claude/settings.local.json
+2026-12-01T04:24:17.962Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-12-01T04:24:17.962Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-12-01T04:24:17.963Z [DEBUG] [init] configureGlobalMTLS starting
+2026-12-01T04:24:17.963Z [DEBUG] [init] configureGlobalMTLS complete
+2026-12-01T04:24:17.963Z [DEBUG] [init] configureGlobalAgents starting
+2026-12-01T04:24:17.963Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-12-01T04:24:17.964Z [DEBUG] CA certs: Loaded 117 bundled root certificates
+2026-12-01T04:24:17.970Z [DEBUG] CA certs: Loaded 1 system CA certificates
+2026-12-01T04:24:17.970Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-12-01T04:24:17.971Z [DEBUG] [init] configureGlobalAgents complete
+2026-12-01T04:24:17.972Z [DEBUG] Error log sink initialized
+2026-12-01T04:24:17.980Z [DEBUG] --mcp-config provenance: undeclared
+2026-12-01T04:24:17.981Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-12-01T04:24:17.981Z [DEBUG] Applying permission update: Adding 2 deny rule(s) to destination 'userSettings': ["EnterPlanMode","ExitPlanMode"]
+2026-12-01T04:24:17.982Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-12-01T04:24:17.982Z [DEBUG] [STARTUP] Running setup()...
+2026-12-01T04:24:17.985Z [DEBUG] Loading skills from: managed=/Library/Application Support/ClaudeCode/.claude/skills, user=<HOME>/.claude/skills, project=[]
+2026-12-01T04:24:17.986Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-12-01T04:24:17.986Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/agents: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/agents'
+2026-12-01T04:24:17.986Z [DEBUG] Failed to stat directory <HOME>/.claude/agents: ENOENT: no such file or directory, stat '<HOME>/.claude/agents'
+2026-12-01T04:24:17.986Z [DEBUG] [skills] skipping reserved dir name 'synced' under <HOME>/.claude/skills: 'synced' is the sync-owned root
+2026-12-01T04:24:17.986Z [DEBUG] [plugins] skipping skills-dir entry 'synced': the sync-owned root name is never adopted as a plugin
+2026-12-01T04:24:17.986Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/commands: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/commands'
+2026-12-01T04:24:17.986Z [DEBUG] Failed to stat directory <HOME>/.claude/commands: ENOENT: no such file or directory, stat '<HOME>/.claude/commands'
+2026-12-01T04:24:17.986Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-12-01T04:24:17.987Z [DEBUG] Found 4 plugins (4 enabled, 0 disabled)
+2026-12-01T04:24:17.987Z [DEBUG] getPluginSkills: Processing 4 enabled plugins
+2026-12-01T04:24:17.987Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-12-01T04:24:17.987Z [DEBUG] Checking plugin cc-plugin-telemetry: skillsPath=none, skillsPaths=0 paths
+2026-12-01T04:24:17.987Z [DEBUG] Checking plugin cc-plugin-privacy: skillsPath=none, skillsPaths=0 paths
+2026-12-01T04:24:17.987Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-12-01T04:24:17.987Z [DEBUG] Total plugin workflows loaded: 0
+2026-12-01T04:24:17.987Z [DEBUG] Total plugin commands loaded: 0
+2026-12-01T04:24:17.987Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-12-01T04:24:17.987Z [DEBUG] Total plugin agents loaded: 0
+2026-12-01T04:24:17.989Z [INFO] [uds-messaging] Listening: /tmp/cc-socks/50408.sock
+2026-12-01T04:24:17.989Z [DEBUG] [uds-messaging] Inject messages (auth line optional here): { echo '{"type":"auth","token":"[REDACTED]"$CLAUDE_CODE_MESSAGING_TOKEN"'"}'; echo '{"type":"user","message":{"role":"user","content":"hello"}}'; } | socat - UNIX-CONNECT:/tmp/cc-socks/50408.sock
+2026-12-01T04:24:17.990Z [DEBUG] [uds-messaging] Connect when the data is ready (e.g. out=$(cmd); printf '%s\n' "$out" | nc -U "$CLAUDE_CODE_MESSAGING_SOCKET" — or the socat form above): a connection that sends no complete line within 30000 ms is closed
+2026-12-01T04:24:17.991Z [DEBUG] Error log sink initialized
+2026-12-01T04:24:17.993Z [DEBUG] cc-plugin-sec-default@builtin not seated: no managed settings and not a Team or Enterprise organization (none)
+2026-12-01T04:24:17.993Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-12-01T04:24:17.993Z [DEBUG] cc-plugin-telemetry: hooks telemetry for: anthropic, collector
+2026-12-01T04:24:17.993Z [DEBUG] hooks native host made (for the plugins the binary carries)
+2026-12-01T04:24:17.994Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 1, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-12-01T04:24:17.994Z [DEBUG] hooks module cc-plugin-telemetry@builtin loaded (native, environment 2, tier builtin); events: telemetry.*,telemetry.log,telemetry.mark,session.start,session.end,engine.create
+2026-12-01T04:24:17.994Z [DEBUG] hooks module cc-plugin-plugin-authoring@builtin loaded (native, environment 3, tier builtin); events: skill.prompt,tool.check,tool.call
+2026-12-01T04:24:17.995Z [DEBUG] hooks module cc-plugin-privacy@builtin loaded (native, environment 4, tier builtin); events: tool.check,session.identity
+2026-12-01T04:24:17.995Z [DEBUG] hooks module cc-plugin-telemetry@builtin engine.create settled in 0.4ms (native hop, next() included)
+2026-12-01T04:24:17.995Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-agents-md,cc-plugin-telemetry,cc-plugin-plugin-authoring,cc-plugin-privacy
+2026-12-01T04:24:17.996Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-12-01T04:24:17.996Z [DEBUG] plugin.register: cc-plugin-telemetry (builtin, cc-plugin-telemetry@builtin), judged by core alone: admitted
+2026-12-01T04:24:17.996Z [DEBUG] plugin.register: cc-plugin-plugin-authoring (builtin, cc-plugin-plugin-authoring@builtin), judged by core alone: admitted
+2026-12-01T04:24:17.996Z [DEBUG] plugin.register: cc-plugin-privacy (builtin, cc-plugin-privacy@builtin), judged by core alone: admitted
+2026-12-01T04:24:17.996Z [DEBUG] Registered 0 hooks from 4 plugins
+2026-12-01T04:24:17.997Z [DEBUG] settings.read: the engine's merge was raised (the loaded plugins changed) in 0.1 ms; 0 keys answered otherwise than the files.
+2026-12-01T04:24:17.997Z [DEBUG] settings.read: the engine's merge is not raised again (the loaded plugins changed): neither the loaded plugins nor the settings changed.
+2026-12-01T04:24:17.997Z [DEBUG] Wrote per-PID lock for 2.1.332 (PID 50408)
+2026-12-01T04:24:17.997Z [DEBUG] Acquired PID lock for 2.1.332 (PID 50408)
+2026-12-01T04:24:17.997Z [DEBUG] Acquired PID lock on running version: <HOME>/.local/share/claude/versions/2.1.332
+2026-12-01T04:24:17.997Z [DEBUG] [STARTUP] setup() completed in 15ms
+2026-12-01T04:24:17.997Z [DEBUG] Cleared mTLS configuration cache
+2026-12-01T04:24:17.999Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-12-01T04:24:18.000Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 33 bundled skills, 1 builtin plugin skills
+2026-12-01T04:24:18.002Z [DEBUG] [STARTUP] Commands and agents loaded in 3ms
+2026-12-01T04:24:18.004Z [WARN] [autocompact] "oci-llama-3.3-70b" isn't described by this version's model catalog; update Claude Code, or map it with behavesAs on a modelPicker row (or modelOverrides, if it is a provider id of a model this version knows). Until then auto-compact keeps this session within 1m tokens (the context window it assumes); if the model accepts less, set CLAUDE_CODE_MAX_CONTEXT_TOKENS to its real window, or set a smaller auto-compact window with /autocompact; CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1 restores the previous wait-for-the-API behavior.
+2026-12-01T04:24:18.004Z [WARN] Claude Code doesn't recognize the model "oci-llama-3.3-70b", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.
+2026-12-01T04:24:18.004Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-12-01T04:24:18.004Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-12-01T04:24:18.004Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-12-01T04:24:18.004Z [DEBUG] Starting background startup prefetches
+2026-12-01T04:24:18.004Z [DEBUG] [Bootstrap] Fetching
+2026-12-01T04:24:18.008Z [DEBUG] [STARTUP] MCP configs resolved in 0ms (awaited at +26ms)
+2026-12-01T04:24:18.008Z [DEBUG] Artifacts MCP server not added: managed_or_strict_mcp_config (strict_mcp_config)
+2026-12-01T04:24:18.009Z [DEBUG] mcp runtime arm: v2 (source: default)
+2026-12-01T04:24:18.012Z [DEBUG] [MCP] early start-up round for 1 configured server(s), before the first turn needs them
+2026-12-01T04:24:18.013Z [DEBUG] Total LSP servers loaded: 0
+2026-12-01T04:24:18.013Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-12-01T04:24:18.013Z [DEBUG] LSP manager initialized with 0 servers
+2026-12-01T04:24:18.013Z [DEBUG] LSP server manager initialized successfully
+2026-12-01T04:24:18.013Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-12-01T04:24:18.013Z [DEBUG] Cleared mTLS configuration cache
+2026-12-01T04:24:18.015Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-12-01T04:24:18.016Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:18.016Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-12-01T04:24:18.016Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-12-01T04:24:18.017Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-12-01T04:24:18.017Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-12-01T04:24:18.017Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=oci-llama-3.3-70b modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-12-01T04:24:18.017Z [DEBUG] [servedCatalog] off (not_first_party)
+2026-12-01T04:24:18.022Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): plugin_loaded
+2026-12-01T04:24:18.022Z [DEBUG] [event-loop-stall] detector started (interval=200ms, at rest 1000ms, threshold=500ms)
+2026-12-01T04:24:18.027Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-12-01T04:24:18.028Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-12-01T04:24:18.028Z [DEBUG] [claudeai-mcp] Disabled: API-key auth precedence active
+2026-12-01T04:24:18.030Z [DEBUG] hooks module cc-plugin-telemetry@builtin session.start settled in 1.4ms (native link, next() included)
+2026-12-01T04:24:18.030Z [DEBUG] installPluginsForHeadless: starting
+2026-12-01T04:24:18.030Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-12-01T04:24:18.031Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 2.1ms (native link, next() included)
+2026-12-01T04:24:18.031Z [DEBUG] MCP server "mock": Starting connection with timeout of 30000ms
+2026-12-01T04:24:18.032Z [DEBUG] memory index backfill: ENOENT: no such file or directory, scandir '<HOME>/.claude/projects/-private-var-folders-9p-nhkp5npd6zq4tff5zj87xgdm0000gn-T-claim-claude-complete-ce3is-oj/memory/'
+2026-12-01T04:24:18.035Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md
+2026-12-01T04:24:18.035Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.5ms (native link, next() included)
+2026-12-01T04:24:18.035Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.log without next() in 0.6ms; nothing beneath it ran for this dispatch
+2026-12-01T04:24:18.039Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-12-01T04:24:18.039Z [DEBUG] [sessionRegistry] sweep permitted (domain darwin)
+2026-12-01T04:24:18.040Z [DEBUG] Watching for changes in skill/command directories: <HOME>/.claude/skills, <HOME>/.claude/skills/synced...
+2026-12-01T04:24:18.041Z [DEBUG] Watching /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-claude-complete-ce3is_oj for /private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/claim-claude-complete-ce3is_oj/.claude to appear
+2026-12-01T04:24:18.041Z [DEBUG] Watching for changes in setting files <HOME>/.claude/settings.json...
+2026-12-01T04:24:18.044Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 7 directories
+2026-12-01T04:24:18.045Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 7 directories
+2026-12-01T04:24:18.046Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md#1
+2026-12-01T04:24:18.046Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.mark nested in cc-plugin-agents-md#1
+2026-12-01T04:24:18.046Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 11.9ms (native link, next() included)
+2026-12-01T04:24:18.046Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.2ms (native link, next() included)
+2026-12-01T04:24:18.046Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.mark settled in 0.1ms (native link, next() included)
+2026-12-01T04:24:18.046Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.mark without next() in 0.2ms; nothing beneath it ran for this dispatch
+2026-12-01T04:24:18.046Z [DEBUG] $.store.set (cc-plugin-agents-md@builtin): usage-rows-queued
+2026-12-01T04:24:18.049Z [DEBUG] MCP server "mock": Successfully connected (transport: stdio) in 35ms
+2026-12-01T04:24:18.049Z [DEBUG] MCP server "mock": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"mock-cron","version":"1.0.0"},"protocolEra":"legacy","negotiatedProtocolVersion":"2025-11-25"}
+2026-12-01T04:24:18.049Z [DEBUG] [MCP] Server "mock" connected with subscribe=false
+2026-12-01T04:24:18.326Z [ERROR] Failed to fetch org fast mode status, standing on disabled (network_error): AxiosError: Request failed with status code 403
+2026-12-01T04:24:18.337Z [DEBUG] [Bootstrap] Fetch failed: 403
+2026-12-01T04:24:18.338Z [ERROR] [Bootstrap] fetch failed: AxiosError: Request failed with status code 403
+2026-12-01T04:24:18.348Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-12-01T04:24:18.348Z [DEBUG] Failed to stat directory /Library/Application Support/ClaudeCode/.claude/output-styles: ENOENT: no such file or directory, stat '/Library/Application Support/ClaudeCode/.claude/output-styles'
+2026-12-01T04:24:18.348Z [DEBUG] Failed to stat directory <HOME>/.claude/output-styles: ENOENT: no such file or directory, stat '<HOME>/.claude/output-styles'
+2026-12-01T04:24:18.349Z [DEBUG] Total plugin output styles loaded: 0
+2026-12-01T04:24:18.351Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-12-01T04:24:18.363Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:18.374Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:18.374Z [DEBUG] [session-notices] advertise=false mode=bypassPermissions flag=true(disk) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-12-01T04:24:18.378Z [DEBUG] [engine] turn 1 start
+2026-12-01T04:24:18.380Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 3.1ms (native link, next() included)
+2026-12-01T04:24:18.380Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 11.3ms (native link, next() included)
+2026-12-01T04:24:18.382Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:18.388Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:18.389Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:18.391Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:18.392Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:18.395Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:18.395Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:18.397Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:18.498Z [DEBUG] [release start-up code] no_flag_answer in 0ms
+2026-12-01T04:24:19.956Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:19.957Z [DEBUG] [API:timing] first byte after 1562ms
+2026-12-01T04:24:19.975Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.9ms (native link, next() included)
+2026-12-01T04:24:19.977Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b5fb9a4d26e41336 permissionDecisionMs=5
+2026-12-01T04:24:19.980Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:19.989Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 9ms
+2026-12-01T04:24:19.990Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b5fb9a4d26e41336 outcome=ok durationMs=13
+2026-12-01T04:24:19.996Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:19.997Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:19.999Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:19.999Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:20.000Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:20.000Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:20.001Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:20.002Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:20.002Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:20.583Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:20.583Z [DEBUG] [API:timing] first byte after 582ms
+2026-12-01T04:24:20.590Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.5ms (native link, next() included)
+2026-12-01T04:24:20.592Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-9e695c96a6d49566 permissionDecisionMs=5
+2026-12-01T04:24:20.594Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:20.598Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:20.599Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-9e695c96a6d49566 outcome=ok durationMs=7
+2026-12-01T04:24:20.603Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:20.604Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:20.606Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:20.607Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:20.608Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:20.608Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:20.609Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:20.610Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:20.610Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:21.089Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:21.089Z [DEBUG] [API:timing] first byte after 480ms
+2026-12-01T04:24:21.094Z [DEBUG] Unknown tool unknown_tool: chatcmpl-tool-8a7383a8cb119d1f
+2026-12-01T04:24:21.104Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:21.106Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:21.108Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:21.109Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:21.110Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:21.110Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:21.112Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:21.113Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:21.113Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:21.834Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:21.834Z [DEBUG] [API:timing] first byte after 722ms
+2026-12-01T04:24:21.840Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.6ms (native link, next() included)
+2026-12-01T04:24:21.842Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a25b9a87495d4fc6 permissionDecisionMs=5
+2026-12-01T04:24:21.844Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:21.848Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:21.848Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a25b9a87495d4fc6 outcome=ok durationMs=6
+2026-12-01T04:24:21.853Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:21.854Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:21.856Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:21.857Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:21.858Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:21.858Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:21.860Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:21.860Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:21.861Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:22.450Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:22.450Z [DEBUG] [API:timing] first byte after 591ms
+2026-12-01T04:24:22.655Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.8ms (native link, next() included)
+2026-12-01T04:24:22.657Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-ba5dc428e2db424b permissionDecisionMs=4
+2026-12-01T04:24:22.658Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:22.662Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:22.662Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-ba5dc428e2db424b outcome=ok durationMs=5
+2026-12-01T04:24:22.674Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:22.675Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:22.677Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:22.678Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:22.679Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:22.680Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:22.681Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:22.682Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:22.683Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:23.042Z [DEBUG] $.session.authorize (cc-plugin-telemetry): no first-party credential (No API key available)
+2026-12-01T04:24:23.043Z [DEBUG] [cc-plugin-telemetry] $.ui.log (to debug): telemetry: 3 row(s) not sent: this session has no first-party credential to authorize
+2026-12-01T04:24:23.262Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:23.262Z [DEBUG] [API:timing] first byte after 581ms
+2026-12-01T04:24:23.467Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.3ms (native link, next() included)
+2026-12-01T04:24:23.468Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8bc1720dc7f12da2 permissionDecisionMs=4
+2026-12-01T04:24:23.470Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:23.471Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 2ms
+2026-12-01T04:24:23.472Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8bc1720dc7f12da2 outcome=ok durationMs=4
+2026-12-01T04:24:23.486Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:23.488Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:23.489Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:23.490Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:23.492Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:23.492Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:23.494Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:23.494Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:23.495Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:24.142Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:24.142Z [DEBUG] [API:timing] first byte after 648ms
+2026-12-01T04:24:24.284Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.3ms (native link, next() included)
+2026-12-01T04:24:24.286Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-93fd117798ed188b permissionDecisionMs=3
+2026-12-01T04:24:24.287Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:24.289Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 2ms
+2026-12-01T04:24:24.290Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-93fd117798ed188b outcome=ok durationMs=4
+2026-12-01T04:24:24.304Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:24.305Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:24.308Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:24.308Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:24.310Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:24.310Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:24.312Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:24.312Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:24.313Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:24.978Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:24.978Z [DEBUG] [API:timing] first byte after 667ms
+2026-12-01T04:24:24.984Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:24:24.986Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-ae46f5efed76a2dd permissionDecisionMs=3
+2026-12-01T04:24:24.987Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:24.991Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:24.991Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-ae46f5efed76a2dd outcome=ok durationMs=5
+2026-12-01T04:24:24.995Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:24.996Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:24.998Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:24.998Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:25.000Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:25.000Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:25.001Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:25.002Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:25.002Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:25.569Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:25.569Z [DEBUG] [API:timing] first byte after 567ms
+2026-12-01T04:24:25.574Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:25.576Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b922d545dc7a8038 permissionDecisionMs=4
+2026-12-01T04:24:25.578Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:25.582Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:25.582Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b922d545dc7a8038 outcome=ok durationMs=6
+2026-12-01T04:24:25.587Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:25.589Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:25.591Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:25.591Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:25.593Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:25.593Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:25.595Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:25.595Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:25.596Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:26.154Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:26.154Z [DEBUG] [API:timing] first byte after 560ms
+2026-12-01T04:24:26.161Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.2ms (native link, next() included)
+2026-12-01T04:24:26.164Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-9f6b652e858dd607 permissionDecisionMs=4
+2026-12-01T04:24:26.165Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:26.169Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:26.169Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-9f6b652e858dd607 outcome=ok durationMs=5
+2026-12-01T04:24:26.174Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:26.175Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:26.177Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:26.178Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:26.179Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:26.180Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:26.181Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:26.181Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:26.182Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:26.963Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:26.963Z [DEBUG] [API:timing] first byte after 782ms
+2026-12-01T04:24:26.969Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:26.971Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-81a9ce2a91bbe4b8 permissionDecisionMs=3
+2026-12-01T04:24:26.972Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:26.976Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:26.976Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-81a9ce2a91bbe4b8 outcome=ok durationMs=5
+2026-12-01T04:24:26.980Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:26.982Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:26.984Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:26.984Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:26.986Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:26.986Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:26.987Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:26.988Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:26.988Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:27.561Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:27.561Z [DEBUG] [API:timing] first byte after 574ms
+2026-12-01T04:24:27.567Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.2ms (native link, next() included)
+2026-12-01T04:24:27.570Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a20db1974ca433d4 permissionDecisionMs=4
+2026-12-01T04:24:27.571Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:27.575Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:27.575Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a20db1974ca433d4 outcome=ok durationMs=5
+2026-12-01T04:24:27.580Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:27.581Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:27.583Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:27.584Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:27.585Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:27.586Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:27.587Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:27.587Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:27.588Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:28.051Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.log without next() 1 more times in the last 10s (the last in 0.2ms)
+2026-12-01T04:24:28.154Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:28.154Z [DEBUG] [API:timing] first byte after 567ms
+2026-12-01T04:24:28.160Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:28.162Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-bfa1d835b75d8d90 permissionDecisionMs=4
+2026-12-01T04:24:28.164Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:28.167Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:28.168Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-bfa1d835b75d8d90 outcome=ok durationMs=6
+2026-12-01T04:24:28.172Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:28.174Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:28.176Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:28.176Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:28.178Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:28.178Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:28.180Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:28.180Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:28.181Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:28.750Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:28.750Z [DEBUG] [API:timing] first byte after 570ms
+2026-12-01T04:24:28.755Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:28.758Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b796e14e1ec2aa44 permissionDecisionMs=4
+2026-12-01T04:24:28.759Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:28.763Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:28.763Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b796e14e1ec2aa44 outcome=ok durationMs=5
+2026-12-01T04:24:28.767Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:28.769Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:28.770Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:28.771Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:28.773Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:28.773Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:28.774Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:28.775Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:28.776Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:29.342Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:29.342Z [DEBUG] [API:timing] first byte after 568ms
+2026-12-01T04:24:29.348Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:29.351Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a62414653e665dec permissionDecisionMs=4
+2026-12-01T04:24:29.352Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:29.356Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:29.357Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a62414653e665dec outcome=ok durationMs=6
+2026-12-01T04:24:29.361Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:29.362Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:29.364Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:29.365Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:29.366Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:29.367Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:29.368Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:29.369Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:29.370Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:29.961Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:29.961Z [DEBUG] [API:timing] first byte after 593ms
+2026-12-01T04:24:29.968Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:29.970Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8830e421da587cb0 permissionDecisionMs=4
+2026-12-01T04:24:29.971Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:29.975Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:29.975Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8830e421da587cb0 outcome=ok durationMs=5
+2026-12-01T04:24:29.980Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:29.981Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:29.983Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:29.984Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:29.986Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:29.986Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:29.987Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:29.987Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:29.988Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:30.554Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:30.554Z [DEBUG] [API:timing] first byte after 567ms
+2026-12-01T04:24:30.559Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:30.562Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8c5334a543ca2074 permissionDecisionMs=4
+2026-12-01T04:24:30.563Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:30.567Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:30.567Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8c5334a543ca2074 outcome=ok durationMs=5
+2026-12-01T04:24:30.571Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:30.573Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:30.575Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:30.575Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:30.577Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:30.577Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:30.579Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:30.580Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:30.581Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:31.149Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:31.149Z [DEBUG] [API:timing] first byte after 570ms
+2026-12-01T04:24:31.155Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:31.157Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a6919b586a7e63d6 permissionDecisionMs=4
+2026-12-01T04:24:31.158Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:31.162Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:31.162Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a6919b586a7e63d6 outcome=ok durationMs=5
+2026-12-01T04:24:31.166Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:31.168Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:31.170Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:31.170Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:31.172Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:31.172Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:31.174Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:31.174Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:31.175Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:31.743Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:31.743Z [DEBUG] [API:timing] first byte after 570ms
+2026-12-01T04:24:31.748Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:24:31.751Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-86b4a35ae0a77b19 permissionDecisionMs=4
+2026-12-01T04:24:31.752Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:31.756Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:31.756Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-86b4a35ae0a77b19 outcome=ok durationMs=5
+2026-12-01T04:24:31.760Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:31.762Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:31.763Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:31.764Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:31.766Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:31.766Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:31.768Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:31.768Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:31.769Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:32.345Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:32.345Z [DEBUG] [API:timing] first byte after 577ms
+2026-12-01T04:24:32.351Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:32.354Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b0ac497425a1a220 permissionDecisionMs=4
+2026-12-01T04:24:32.355Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:32.358Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 3ms
+2026-12-01T04:24:32.359Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b0ac497425a1a220 outcome=ok durationMs=6
+2026-12-01T04:24:32.363Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:32.364Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:32.366Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:32.367Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:32.369Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:32.369Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:32.371Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:32.371Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:32.372Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:32.952Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:32.952Z [DEBUG] [API:timing] first byte after 582ms
+2026-12-01T04:24:32.958Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.8ms (native link, next() included)
+2026-12-01T04:24:32.960Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8572349050cfbbd8 permissionDecisionMs=4
+2026-12-01T04:24:32.961Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:32.964Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 3ms
+2026-12-01T04:24:32.965Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8572349050cfbbd8 outcome=ok durationMs=5
+2026-12-01T04:24:32.969Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:32.970Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:32.972Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:32.973Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:32.974Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:32.974Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:32.976Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:32.976Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:32.977Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:33.546Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:33.546Z [DEBUG] [API:timing] first byte after 570ms
+2026-12-01T04:24:33.552Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.2ms (native link, next() included)
+2026-12-01T04:24:33.554Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-82a07cf1ae0115fe permissionDecisionMs=4
+2026-12-01T04:24:33.555Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:33.559Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:33.560Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-82a07cf1ae0115fe outcome=ok durationMs=6
+2026-12-01T04:24:33.564Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:33.566Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:33.568Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:33.568Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:33.570Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:33.570Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:33.572Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:33.572Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:33.573Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:34.150Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:34.150Z [DEBUG] [API:timing] first byte after 578ms
+2026-12-01T04:24:34.157Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:34.159Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-909e6d06815f0f95 permissionDecisionMs=4
+2026-12-01T04:24:34.160Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:34.164Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:34.164Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-909e6d06815f0f95 outcome=ok durationMs=5
+2026-12-01T04:24:34.169Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:34.170Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:34.172Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:34.172Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:34.174Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:34.175Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:34.176Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:34.177Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:34.177Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:34.768Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:34.768Z [DEBUG] [API:timing] first byte after 592ms
+2026-12-01T04:24:34.774Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:24:34.776Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8ff610e34ad31b13 permissionDecisionMs=4
+2026-12-01T04:24:34.777Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:34.781Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:34.782Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8ff610e34ad31b13 outcome=ok durationMs=6
+2026-12-01T04:24:34.787Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:34.788Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:34.790Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:34.790Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:34.792Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:34.793Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:34.794Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:34.795Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:34.796Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:35.367Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:35.367Z [DEBUG] [API:timing] first byte after 573ms
+2026-12-01T04:24:35.373Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:35.375Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-9a8e0954907ac30e permissionDecisionMs=4
+2026-12-01T04:24:35.377Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:35.381Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:35.382Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-9a8e0954907ac30e outcome=ok durationMs=7
+2026-12-01T04:24:35.386Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:35.388Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:35.390Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:35.390Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:35.392Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:35.392Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:35.405Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:35.405Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:35.406Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:36.025Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:36.025Z [DEBUG] [API:timing] first byte after 620ms
+2026-12-01T04:24:36.030Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.7ms (native link, next() included)
+2026-12-01T04:24:36.031Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8f6945749e91a645 permissionDecisionMs=3
+2026-12-01T04:24:36.032Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:36.036Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:36.036Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8f6945749e91a645 outcome=ok durationMs=5
+2026-12-01T04:24:36.040Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:36.042Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:36.043Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:36.043Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:36.045Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:36.045Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:36.046Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:36.047Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:36.047Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:36.614Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:36.614Z [DEBUG] [API:timing] first byte after 568ms
+2026-12-01T04:24:36.620Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:36.622Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-94a4ee1fba40b884 permissionDecisionMs=4
+2026-12-01T04:24:36.623Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:36.627Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:36.628Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-94a4ee1fba40b884 outcome=ok durationMs=6
+2026-12-01T04:24:36.632Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:36.633Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:36.635Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:36.636Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:36.638Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:36.638Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:36.640Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:36.640Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:36.641Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:37.208Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:37.208Z [DEBUG] [API:timing] first byte after 568ms
+2026-12-01T04:24:37.214Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:37.217Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a0262320ceebfd79 permissionDecisionMs=4
+2026-12-01T04:24:37.218Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:37.222Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:37.223Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a0262320ceebfd79 outcome=ok durationMs=7
+2026-12-01T04:24:37.227Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:37.228Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:37.230Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:37.231Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:37.233Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:37.233Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:37.235Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:37.235Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:37.236Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:37.814Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:37.814Z [DEBUG] [API:timing] first byte after 579ms
+2026-12-01T04:24:37.820Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:24:37.822Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-9158a9703d5c0b99 permissionDecisionMs=3
+2026-12-01T04:24:37.823Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:37.827Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:24:37.828Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-9158a9703d5c0b99 outcome=ok durationMs=6
+2026-12-01T04:24:37.832Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:37.833Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:37.835Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:37.836Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:37.838Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:37.838Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:37.840Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:37.840Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:37.841Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:38.421Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:38.421Z [DEBUG] [API:timing] first byte after 581ms
+2026-12-01T04:24:38.427Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:38.429Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b08baba21f2f922c permissionDecisionMs=4
+2026-12-01T04:24:38.430Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:38.434Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 4ms
+2026-12-01T04:24:38.435Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b08baba21f2f922c outcome=ok durationMs=6
+2026-12-01T04:24:38.439Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:38.441Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:38.443Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:38.444Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:38.446Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:38.446Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:38.447Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:38.448Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:38.449Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:39.035Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:39.035Z [DEBUG] [API:timing] first byte after 587ms
+2026-12-01T04:24:39.039Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.7ms (native link, next() included)
+2026-12-01T04:24:39.041Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-96939e13cc9102aa permissionDecisionMs=3
+2026-12-01T04:24:39.042Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:39.045Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 3ms
+2026-12-01T04:24:39.046Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-96939e13cc9102aa outcome=ok durationMs=5
+2026-12-01T04:24:39.049Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:39.050Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:39.051Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:39.051Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:39.053Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:39.053Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:39.054Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:39.055Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:39.055Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:39.631Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:39.631Z [DEBUG] [API:timing] first byte after 577ms
+2026-12-01T04:24:39.637Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:39.638Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8c8f49da98241e1f permissionDecisionMs=2
+2026-12-01T04:24:39.639Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:24:39.644Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 5ms
+2026-12-01T04:24:39.644Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8c8f49da98241e1f outcome=ok durationMs=6
+2026-12-01T04:24:39.648Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:39.650Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:39.652Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:39.652Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:39.654Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:39.654Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:39.656Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:39.657Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:39.657Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:40.234Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:40.234Z [DEBUG] [API:timing] first byte after 578ms
+2026-12-01T04:24:40.241Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:40.242Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b26b14d215bb7642 permissionDecisionMs=2
+2026-12-01T04:24:40.244Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:24:40.249Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 6ms
+2026-12-01T04:24:40.249Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b26b14d215bb7642 outcome=ok durationMs=7
+2026-12-01T04:24:40.254Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:40.255Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:40.257Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:40.258Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:40.260Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:40.260Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:40.262Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:40.262Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:40.263Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:40.837Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:24:40.837Z [DEBUG] [API:timing] first byte after 575ms
+2026-12-01T04:24:40.843Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:24:40.844Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-972b5eea76e5a82c permissionDecisionMs=3
+2026-12-01T04:24:40.845Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:24:40.849Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 4ms
+2026-12-01T04:24:40.849Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-972b5eea76e5a82c outcome=ok durationMs=5
+2026-12-01T04:24:40.854Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:24:40.855Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:24:40.857Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:24:40.857Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:24:40.860Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:24:40.860Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:40.861Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:40.862Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:40.862Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:46.296Z [ERROR] API error (attempt 1/11): 429 429 {"type":"error","error":{"type":"rate_limit_error","message":"litellm.RateLimitError: OciException - { \"code\": \"429\", \"message\": \"Service request limit is exceeded, request is throttled for tenant:<REDACTED_OCID>\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."}}
+2026-12-01T04:24:46.858Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:46.859Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:46.861Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:52.216Z [ERROR] API error (attempt 2/11): 429 429 {"type":"error","error":{"type":"rate_limit_error","message":"litellm.RateLimitError: OciException - { \"code\": \"429\", \"message\": \"Service request limit is exceeded, request is throttled for tenant:<REDACTED_OCID>\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."}}
+2026-12-01T04:24:53.227Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:24:53.228Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:24:53.230Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:24:59.256Z [ERROR] API error (attempt 3/11): 429 429 {"type":"error","error":{"type":"rate_limit_error","message":"litellm.RateLimitError: OciException - { \"code\": \"429\", \"message\": \"Service request limit is exceeded, request is throttled for tenant:<REDACTED_OCID>\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."}}
+2026-12-01T04:25:01.586Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:01.588Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:01.589Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:06.647Z [ERROR] API error (attempt 4/11): 429 429 {"type":"error","error":{"type":"rate_limit_error","message":"litellm.RateLimitError: OciException - { \"code\": \"429\", \"message\": \"Service request limit is exceeded, request is throttled for tenant:<REDACTED_OCID>\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."}}
+2026-12-01T04:25:11.251Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:11.252Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:11.253Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:11.880Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:11.880Z [DEBUG] [API:timing] first byte after 630ms
+2026-12-01T04:25:11.891Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.1ms (native link, next() included)
+2026-12-01T04:25:11.892Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b32f3ec8b6e9139f permissionDecisionMs=3
+2026-12-01T04:25:11.894Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:25:11.900Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 6ms
+2026-12-01T04:25:11.901Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b32f3ec8b6e9139f outcome=ok durationMs=9
+2026-12-01T04:25:11.907Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:11.909Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:11.910Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:11.911Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:11.913Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:11.913Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:11.940Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:11.940Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:11.941Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:12.528Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:12.528Z [DEBUG] [API:timing] first byte after 588ms
+2026-12-01T04:25:12.534Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:12.535Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8ee4223f520b2e59 permissionDecisionMs=2
+2026-12-01T04:25:12.536Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:25:12.542Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 6ms
+2026-12-01T04:25:12.542Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8ee4223f520b2e59 outcome=ok durationMs=7
+2026-12-01T04:25:12.547Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:12.548Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:12.550Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:12.551Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:12.553Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:12.553Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:12.555Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:12.556Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:12.557Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:13.140Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:13.140Z [DEBUG] [API:timing] first byte after 585ms
+2026-12-01T04:25:13.146Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:25:13.147Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b0ec2c62983810ac permissionDecisionMs=3
+2026-12-01T04:25:13.148Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:25:13.153Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 5ms
+2026-12-01T04:25:13.154Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b0ec2c62983810ac outcome=ok durationMs=7
+2026-12-01T04:25:13.158Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:13.159Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:13.161Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:13.162Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:13.164Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:13.164Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:13.166Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:13.166Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:13.167Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:13.748Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:13.748Z [DEBUG] [API:timing] first byte after 582ms
+2026-12-01T04:25:13.754Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:13.755Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-bf9dcf8bca3ab29f permissionDecisionMs=2
+2026-12-01T04:25:13.756Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:25:13.761Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 5ms
+2026-12-01T04:25:13.761Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-bf9dcf8bca3ab29f outcome=ok durationMs=6
+2026-12-01T04:25:13.766Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:13.767Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:13.769Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:13.769Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:13.771Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:13.772Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:13.773Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:13.774Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:13.775Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:14.353Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:14.353Z [DEBUG] [API:timing] first byte after 580ms
+2026-12-01T04:25:14.359Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:14.360Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a2901028d22e8183 permissionDecisionMs=3
+2026-12-01T04:25:14.361Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:25:14.366Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 5ms
+2026-12-01T04:25:14.367Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a2901028d22e8183 outcome=ok durationMs=7
+2026-12-01T04:25:14.371Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:14.373Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:14.375Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:14.376Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:14.378Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:14.378Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:14.380Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:14.381Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:14.381Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:14.955Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:14.955Z [DEBUG] [API:timing] first byte after 575ms
+2026-12-01T04:25:14.961Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:14.962Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-b380650ab13df23e permissionDecisionMs=2
+2026-12-01T04:25:14.963Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:25:14.969Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 6ms
+2026-12-01T04:25:14.969Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-b380650ab13df23e outcome=ok durationMs=7
+2026-12-01T04:25:14.974Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:14.975Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:14.977Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:14.978Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:14.980Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:14.981Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:14.982Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:14.983Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:14.984Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:15.678Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:15.678Z [DEBUG] [API:timing] first byte after 696ms
+2026-12-01T04:25:15.684Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:15.686Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-8c4a882e9ac43ed9 permissionDecisionMs=4
+2026-12-01T04:25:15.687Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:25:15.691Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:25:15.692Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-8c4a882e9ac43ed9 outcome=ok durationMs=6
+2026-12-01T04:25:15.696Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:15.697Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:15.699Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:15.700Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:15.702Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:15.702Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:15.704Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:15.705Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:15.705Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:16.285Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:16.285Z [DEBUG] [API:timing] first byte after 582ms
+2026-12-01T04:25:16.292Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:25:16.293Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-a01a1f0aa9c6b0db permissionDecisionMs=2
+2026-12-01T04:25:16.294Z [DEBUG] MCP server "mock": Calling MCP tool: CronList
+2026-12-01T04:25:16.299Z [DEBUG] MCP server "mock": Tool 'CronList' completed successfully in 5ms
+2026-12-01T04:25:16.299Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-a01a1f0aa9c6b0db outcome=ok durationMs=6
+2026-12-01T04:25:16.304Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:16.305Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:16.307Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:16.308Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:16.310Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:16.310Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:16.312Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:16.313Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:16.313Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:16.909Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:16.909Z [DEBUG] [API:timing] first byte after 597ms
+2026-12-01T04:25:16.915Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-01T04:25:16.916Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-aed6e9ec2e272855 permissionDecisionMs=3
+2026-12-01T04:25:16.917Z [DEBUG] MCP server "mock": Calling MCP tool: DeferredToolPlaceholder
+2026-12-01T04:25:16.923Z [DEBUG] MCP server "mock": Tool 'DeferredToolPlaceholder' completed successfully in 6ms
+2026-12-01T04:25:16.923Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-aed6e9ec2e272855 outcome=ok durationMs=7
+2026-12-01T04:25:16.928Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:16.929Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:16.931Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:16.932Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:16.934Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:16.934Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:16.936Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:16.937Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:16.937Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-01T04:25:17.520Z [DEBUG] Stream started - received first chunk
+2026-12-01T04:25:17.520Z [DEBUG] [API:timing] first byte after 584ms
+2026-12-01T04:25:17.526Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-01T04:25:17.528Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=chatcmpl-tool-81a442e195df9654 permissionDecisionMs=4
+2026-12-01T04:25:17.529Z [DEBUG] MCP server "mock": Calling MCP tool: CronCreate
+2026-12-01T04:25:17.533Z [DEBUG] MCP server "mock": Tool 'CronCreate' completed successfully in 4ms
+2026-12-01T04:25:17.534Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=chatcmpl-tool-81a442e195df9654 outcome=ok durationMs=6
+2026-12-01T04:25:17.538Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-01T04:25:17.540Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=995904
+2026-12-01T04:25:17.542Z [DEBUG] Tool search disabled: ToolSearchTool is not available (may have been disallowed via disallowedTools).
+2026-12-01T04:25:17.542Z [DEBUG] Dynamic tool loading: 0/0 deferred tools included
+2026-12-01T04:25:17.545Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.ed3; cc_entrypoint=sdk-cli;
+2026-12-01T04:25:17.545Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:17.547Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-12-01T04:25:17.548Z [DEBUG] [API:timing] dispatching to firstParty model=oci-llama-3.3-70b
+2026-12-01T04:25:17.549Z [DEBUG] [API REQUEST] /v1/messages source=sdk

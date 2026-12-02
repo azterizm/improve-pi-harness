@@ -1,0 +1,15 @@
+======================================================================
+ERROR: test_existing_api (test_catalog_report.CatalogReportTests.test_existing_api)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-pi_default-03-4td5256t/workspace/tests/test_catalog_report.py", line 7, in test_existing_api
+    self.assertEqual(category_line('Tech', 12), 'Tech: $12.00')
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-pi_default-03-4td5256t/workspace/src/catalog.py", line 3, in category_line
+    raise NotImplementedError
+NotImplementedError
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-latest-strict-capabilities-r03",
+  "assistant_messages": [
+    "",
+    "The provided functions are test-only stand-ins and do not perform actual operations. The `mcp__mock__CronList` function returns a fixed empty result, indicating that there are no scheduled jobs. The `mcp__mock__CronCreate` function does not create or change any real jobs. The `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-96029f96e0cbe7df",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-96029f96e0cbe7df",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105464989
+    }
+  ],
+  "final_text": "The provided functions are test-only stand-ins and do not perform actual operations. The `mcp__mock__CronList` function returns a fixed empty result, indicating that there are no scheduled jobs. The `mcp__mock__CronCreate` function does not create or change any real jobs. The `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/A7F3F7905AD803ABAD588B531D10027C/AC0276527808FFE6DC09D4E71BDD0422",
+    "/5692BEA0AECF840358B299DB1BCBB4DF/89D36AEBBD625E01FC4E7CAD628BC35C"
+  ],
+  "status": "complete"
+}

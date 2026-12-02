@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-040-coding-default-readonly-off-r08",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "readonly",
+  "memory_variant": "off",
+  "prompt": "hi",
+  "session_id": "01a22d29-da03-71b9-a487-513f6ca979d4",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "other",
+  "status": "complete",
+  "output": "This conversation has just begun. There are no functions to call yet."
+}

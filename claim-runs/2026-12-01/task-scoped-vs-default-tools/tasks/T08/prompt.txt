@@ -1,0 +1,1 @@
+Implement environment-style settings across src/settings.py and src/formatter.py. settings.load(path) must read KEY=VALUE lines, ignore blank lines and lines beginning with '#', trim surrounding whitespace, and raise ValueError for malformed non-comment lines. formatter.format_settings(settings) must return sorted KEY=value lines joined by newlines, with no trailing newline.

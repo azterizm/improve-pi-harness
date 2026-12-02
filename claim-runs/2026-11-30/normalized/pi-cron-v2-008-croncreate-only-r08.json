@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-008-croncreate-only-r08",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d2f-cbd6-736f-849b-e2089481b3e8",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "This response indicates that the `mcp__mock__CronCreate` function was called with no parameters, as expected. The output message confirms that this is a mock function and no actual scheduled task was created or changed."
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-latest-strict-hi-r02",
+  "assistant_messages": [
+    "I see you've said hello. Is there something I can help you with, or would you like to chat?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I see you've said hello. Is there something I can help you with, or would you like to chat?",
+  "output_class": "other",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/27CCC07FB33AE2B1195BFA6214E57FB4/1BE7717BFBFF6BAF2E16E591144C4510"
+  ],
+  "status": "complete"
+}

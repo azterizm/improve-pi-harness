@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-p3-coding-both-rules-r02",
+  "assistant_messages": [
+    "Hi, how can I help you with your code today?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 454,
+      "output": 12,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 466,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/C53048EC38AD958376AD9DFA67B529AA/2182573B415FA75696DE85A2908DEF49"
+  ],
+  "status": "complete"
+}

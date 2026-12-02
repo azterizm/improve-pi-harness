@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-010-refined-priority-readonly-profile-hook-r02",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "refined-priority",
+  "tools_variant": "readonly",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-82c0-7694-a1cb-7f9c914e4ca6",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "Hello!"
+}

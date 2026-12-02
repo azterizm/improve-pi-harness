@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-latest-hi-r01",
+  "assistant_messages": [
+    "None of the provided functions are suitable for responding to a simple greeting like \"hi\". The functions provided are for file operations and directory listing."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "None of the provided functions are suitable for responding to a simple greeting like \"hi\". The functions provided are for file operations and directory listing.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/F212B59FCFBB4EFB209C22F8EE9D8EB6/A5AA782CFF8B1E2D79CB3F4A5108070B"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "pi-memory-pilot-001",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "agent-test-default",
+  "tools_variant": "projectmem:add_note,log_issue",
+  "memory_variant": "hidden customType=projectmem,display=false",
+  "prompt": "hi",
+  "session_id": "not captured",
+  "tool_calls": "not captured",
+  "mutations": 51,
+  "output_class": "unexpected memory writes",
+  "status": "timed out at 90s; Pi trace not retained",
+  "output": "Not captured; 51 extra project-memory events followed 2 seeded events in disposable project."
+}

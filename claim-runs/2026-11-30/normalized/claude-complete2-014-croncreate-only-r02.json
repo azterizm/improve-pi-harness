@@ -1,0 +1,26 @@
+{
+  "run_id": "claude-complete2-014-croncreate-only-r02",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "7dd29261-4422-40a4-afa9-a02cf253f312",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "This response is based on the assumption that the `mcp__mock__CronCreate` function is being called with no arguments, as indicated by the empty dictionary in the parameters field. The actual behavior of this function may vary depending on its implementation and the context in which it is being used."
+}

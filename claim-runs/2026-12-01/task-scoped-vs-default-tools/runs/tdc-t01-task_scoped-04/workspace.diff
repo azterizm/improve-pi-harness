@@ -1,0 +1,22 @@
+--- before/src/textops.py
++++ after/src/textops.py
+@@ -1,3 +1,16 @@
+-def slugify(text):
+-    # TODO: implement
+-    return text
++import re
++class TextOps:
++    @staticmethod
++    def slugify(text):
++        # Replace non-ASCII characters with a hyphen
++        text = ''.join(c if ord(c) < 128 else '-' for c in text)
++        # Convert to lowercase
++        text = text.lower()
++        # Replace non-word characters (excluding hyphens) with a hyphen
++        text = re.sub(r'[^
++\s\w-]', '-', text)
++        # Collapse whitespace and hyphen runs
++        text = re.sub(r'[-\s]+', '-', text)
++        # Trim edge hyphens
++        text = text.strip('-')
++        return text

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T07/evaluator.py", line 5, in <module>
+    from src.catalog import category_line
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-03-8161vpvi/workspace/src/catalog.py", line 4
+    def category_line(category, price):\n    return f'{category}: '
+                                        ^
+SyntaxError: unexpected character after line continuation character

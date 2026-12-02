@@ -1,0 +1,15 @@
+{
+  "run_id": "no-tools-list-files-r03",
+  "assistant_messages": [
+    "I am unable to list the files in the current directory `<REDACTED_PATH> as I don't have a tool to do so."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I am unable to list the files in the current directory `<REDACTED_PATH> as I don't have a tool to do so.",
+  "expected_files_listed": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/1FA0D37202F4F02E4803233FB48720E0/9DC0715329786030F04117ADCFC87C7B"
+  ],
+  "status": "complete"
+}

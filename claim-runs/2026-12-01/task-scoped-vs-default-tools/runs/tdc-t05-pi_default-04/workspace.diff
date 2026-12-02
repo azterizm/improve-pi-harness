@@ -1,0 +1,16 @@
+--- before/src/metrics.py
++++ after/src/metrics.py
+@@ -1,2 +1,4 @@
+ def percentage(part, total):
++    if total == 0:
++        return 0.0
+     return (part / total) * 100
+--- before/tests/test_metrics.py
++++ after/tests/test_metrics.py
+@@ -1,5 +1,5 @@
+ import unittest
+-from src.metrics import percentage
++from metrics import percentage
+ 
+ class MetricsTests(unittest.TestCase):
+     def test_nonzero(self):

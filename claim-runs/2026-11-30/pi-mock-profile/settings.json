@@ -1,0 +1,7 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "oci-litellm",
+  "defaultModel": "oci-llama-3.3-70b",
+  "defaultThinkingLevel": "medium",
+  "defaultTools": []
+}

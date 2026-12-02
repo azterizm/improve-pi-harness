@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-latest-hi-r02",
+  "assistant_messages": [
+    "I am not equipped to handle this task with the functions I have at hand."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I am not equipped to handle this task with the functions I have at hand.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/CE567A4BFB0665A7363ED5F3D9D60325/1C097E563AA129839806F7995DC26338"
+  ],
+  "status": "complete"
+}

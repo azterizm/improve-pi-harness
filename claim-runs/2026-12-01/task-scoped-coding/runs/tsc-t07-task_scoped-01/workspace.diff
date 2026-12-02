@@ -1,0 +1,26 @@
+--- before/src/catalog.py
++++ after/src/catalog.py
+@@ -1,3 +1,2 @@
+ def category_line(category, price):
+-    # TODO: implement
+-    raise NotImplementedError
++    return f'{category}: ${price:.2f}'--- before/src/report.py
++++ after/src/report.py
+@@ -1,3 +1,15 @@
++from catalog import category_line
+ def category_summary(entries):
+-    # TODO: implement
+-    raise NotImplementedError
++    category_totals = {}
++    for entry in entries:
++        category = entry['category']
++        price = entry['price']
++        if category in category_totals:
++            category_totals[category] += price
++        else:
++            category_totals[category] = price
++    sorted_categories = sorted(category_totals.keys())
++    output = ''
++    for category in sorted_categories:
++        output += category_line(category, round(category_totals[category], 2)) + '\n'
++    return output

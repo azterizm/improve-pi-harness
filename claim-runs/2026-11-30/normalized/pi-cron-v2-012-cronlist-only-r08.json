@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-012-cronlist-only-r08",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d2f-e6f4-734f-ad60-d111eb78800d",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The provided function call returns an empty result and does not read any real scheduler, as it is a test-only stand-in for listing scheduled tasks."
+}

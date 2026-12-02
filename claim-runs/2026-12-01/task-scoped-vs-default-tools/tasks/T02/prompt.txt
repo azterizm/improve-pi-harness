@@ -1,0 +1,1 @@
+In src/numbers.py, implement median(values). For a non-empty iterable, return the numeric median. For an even count, return the average of the two middle values. Do not mutate the input. Existing public names and return types are unchanged.

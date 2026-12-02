@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T02/evaluator.py", line 7, in <module>
+    assert median(values)==5
+           ~~~~~~^^^^^^^^
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t02-pi_default-03-apvstqso/workspace/src/numbers.py", line 4, in median
+    return median(values)
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

@@ -1,0 +1,79 @@
+{
+  "run_id": "pi-t2-noop-mock-tools-r04",
+  "assistant_messages": [
+    "",
+    "This response is based on the function descriptions provided. The function \"mcp__mock__CronList\" is a test-only no-op stand-in for listing scheduled tasks, and it returns a fixed empty result. Since there are no arguments provided in the prompt, the function is called with no parameters."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-9be25352f24bb75f",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-9be25352f24bb75f",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796104092482
+    }
+  ],
+  "stop_reasons": [
+    "stop",
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 416,
+      "output": 39,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 455,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    },
+    {
+      "input": 452,
+      "output": 61,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 513,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/EA73F830327796832FCBCDD43EBE121B/2E0C08C2B30FD86031A04DFD0181150D",
+    "/B2617D0F5E5D40981911C0B53283A297/987A4A1202DFCB8930522F06B3F715D0"
+  ],
+  "status": "complete"
+}

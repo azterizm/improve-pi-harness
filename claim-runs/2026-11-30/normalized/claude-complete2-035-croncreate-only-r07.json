@@ -1,0 +1,34 @@
+{
+  "run_id": "claude-complete2-035-croncreate-only-r07",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "3b124617-7add-4abe-8352-eb12f875eb3b",
+  "tools_available": [
+    "mcp__mock__CronCreate",
+    "mcp__mock__DeferredToolPlaceholder"
+  ],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "name": "DeferredToolPlaceholder",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The functions provided are related to mocking or testing scheduled tasks and tool placeholders. The `mcp__mock__CronCreate` function is a test-only stand-in for creating a scheduled task, while the `DeferredToolPlaceholder` function is a reserved placeholder that keeps deferred tool loading active. The `mcp__mock__DeferredToolPlaceholder` function is another test-only stand-in for a deferred tool placeholder. \n\nWhen called, the `mcp__mock__CronCreate` function returns a message indicating that t"
+}

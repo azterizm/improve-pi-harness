@@ -1,0 +1,555 @@
+{
+  "matched": {
+    "pairs": 40,
+    "both_success": 0,
+    "task_scoped_only": 4,
+    "pi_default_only": 1,
+    "neither": 35,
+    "paired_difference": 0.075,
+    "paired_difference_95_low": -0.032073689578719575,
+    "paired_difference_95_high": 0.18207368957871956
+  },
+  "by_arm": {
+    "task_scoped": {
+      "trials": 40,
+      "full_successes": 4,
+      "full_success_rate": 0.1,
+      "wilson_95_low": 0.03957888759557486,
+      "wilson_95_high": 0.23052074380473897,
+      "statuses": {
+        "capped": 11,
+        "complete": 29
+      },
+      "partial_classes": {
+        "timeout_or_request_cap": 11,
+        "full_success": 4,
+        "coding_or_test_failure": 17,
+        "no_workspace_edit": 1,
+        "prohibited_change": 7
+      },
+      "evaluator_passes": 9,
+      "agent_test_results": {
+        "not_run": 23,
+        "ran_and_passed": 9,
+        "ran_and_failed": 8
+      }
+    },
+    "pi_default": {
+      "trials": 40,
+      "full_successes": 1,
+      "full_success_rate": 0.025,
+      "wilson_95_low": 0.0044267174077949195,
+      "wilson_95_high": 0.1288165948800778,
+      "statuses": {
+        "complete": 31,
+        "capped": 9
+      },
+      "partial_classes": {
+        "prohibited_change": 9,
+        "coding_or_test_failure": 18,
+        "timeout_or_request_cap": 9,
+        "no_workspace_edit": 3,
+        "full_success": 1
+      },
+      "evaluator_passes": 9,
+      "agent_test_results": {
+        "not_run": 22,
+        "ran_and_passed": 10,
+        "ran_and_failed": 8
+      }
+    }
+  },
+  "by_task": {
+    "T01": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "statuses": {
+          "complete": 2,
+          "capped": 3
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 1,
+          "full_success": 1,
+          "timeout_or_request_cap": 3
+        },
+        "evaluator_passes": 1,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "capped": 5
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      }
+    },
+    "T02": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      }
+    },
+    "T03": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "full_success": 1,
+          "no_workspace_edit": 1,
+          "coding_or_test_failure": 3
+        },
+        "evaluator_passes": 1,
+        "agent_test_results": {
+          "ran_and_passed": 3,
+          "ran_and_failed": 2
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 1,
+          "ran_and_passed": 3,
+          "ran_and_failed": 1
+        }
+      }
+    },
+    "T04": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 2,
+        "full_success_rate": 0.4,
+        "wilson_95_low": 0.1176182311592533,
+        "wilson_95_high": 0.769280067791163,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 3,
+          "full_success": 2
+        },
+        "evaluator_passes": 2,
+        "agent_test_results": {
+          "ran_and_failed": 2,
+          "ran_and_passed": 3
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "ran_and_failed": 5
+        }
+      }
+    },
+    "T05": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "capped": 2,
+          "complete": 3
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 2,
+          "prohibited_change": 3
+        },
+        "evaluator_passes": 4,
+        "agent_test_results": {
+          "not_run": 1,
+          "ran_and_failed": 1,
+          "ran_and_passed": 3
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "statuses": {
+          "complete": 3,
+          "capped": 2
+        },
+        "partial_classes": {
+          "prohibited_change": 2,
+          "timeout_or_request_cap": 2,
+          "full_success": 1
+        },
+        "evaluator_passes": 5,
+        "agent_test_results": {
+          "ran_and_passed": 3,
+          "ran_and_failed": 2
+        }
+      }
+    },
+    "T06": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "capped": 3,
+          "complete": 2
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 3,
+          "prohibited_change": 1,
+          "coding_or_test_failure": 1
+        },
+        "evaluator_passes": 1,
+        "agent_test_results": {
+          "not_run": 3,
+          "ran_and_failed": 2
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 3,
+          "capped": 2
+        },
+        "partial_classes": {
+          "prohibited_change": 3,
+          "timeout_or_request_cap": 2
+        },
+        "evaluator_passes": 4,
+        "agent_test_results": {
+          "ran_and_passed": 4,
+          "not_run": 1
+        }
+      }
+    },
+    "T07": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 4,
+          "prohibited_change": 1
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "no_workspace_edit": 3,
+          "coding_or_test_failure": 2
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      }
+    },
+    "T08": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "capped": 3,
+          "complete": 2
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 3,
+          "prohibited_change": 2
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 4,
+          "ran_and_failed": 1
+        }
+      },
+      "pi_default": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "prohibited_change": 4,
+          "coding_or_test_failure": 1
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 5
+        }
+      }
+    }
+  },
+  "by_family": {
+    "diagnose_fix": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "statuses": {
+          "capped": 5,
+          "complete": 5
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 5,
+          "prohibited_change": 4,
+          "coding_or_test_failure": 1
+        },
+        "evaluator_passes": 5,
+        "agent_test_results": {
+          "not_run": 4,
+          "ran_and_failed": 3,
+          "ran_and_passed": 3
+        }
+      },
+      "pi_default": {
+        "trials": 10,
+        "full_successes": 1,
+        "full_success_rate": 0.1,
+        "wilson_95_low": 0.01787574951572113,
+        "wilson_95_high": 0.4041563854975721,
+        "statuses": {
+          "complete": 6,
+          "capped": 4
+        },
+        "partial_classes": {
+          "prohibited_change": 5,
+          "timeout_or_request_cap": 4,
+          "full_success": 1
+        },
+        "evaluator_passes": 9,
+        "agent_test_results": {
+          "ran_and_passed": 7,
+          "not_run": 1,
+          "ran_and_failed": 2
+        }
+      }
+    },
+    "multi_file_feature": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "statuses": {
+          "capped": 3,
+          "complete": 7
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 3,
+          "coding_or_test_failure": 4,
+          "prohibited_change": 3
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 9,
+          "ran_and_failed": 1
+        }
+      },
+      "pi_default": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "statuses": {
+          "complete": 10
+        },
+        "partial_classes": {
+          "prohibited_change": 4,
+          "no_workspace_edit": 3,
+          "coding_or_test_failure": 3
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 10
+        }
+      }
+    },
+    "targeted_edit": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 1,
+        "full_success_rate": 0.1,
+        "wilson_95_low": 0.01787574951572113,
+        "wilson_95_high": 0.4041563854975721,
+        "statuses": {
+          "complete": 7,
+          "capped": 3
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 6,
+          "full_success": 1,
+          "timeout_or_request_cap": 3
+        },
+        "evaluator_passes": 1,
+        "agent_test_results": {
+          "not_run": 10
+        }
+      },
+      "pi_default": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "statuses": {
+          "complete": 5,
+          "capped": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5,
+          "timeout_or_request_cap": 5
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 10
+        }
+      }
+    },
+    "test_work": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 3,
+        "full_success_rate": 0.3,
+        "wilson_95_low": 0.10778928748621183,
+        "wilson_95_high": 0.6032267800204347,
+        "statuses": {
+          "complete": 10
+        },
+        "partial_classes": {
+          "full_success": 3,
+          "coding_or_test_failure": 6,
+          "no_workspace_edit": 1
+        },
+        "evaluator_passes": 3,
+        "agent_test_results": {
+          "ran_and_passed": 6,
+          "ran_and_failed": 4
+        }
+      },
+      "pi_default": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "statuses": {
+          "complete": 10
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 10
+        },
+        "evaluator_passes": 0,
+        "agent_test_results": {
+          "not_run": 1,
+          "ran_and_failed": 6,
+          "ran_and_passed": 3
+        }
+      }
+    }
+  }
+}

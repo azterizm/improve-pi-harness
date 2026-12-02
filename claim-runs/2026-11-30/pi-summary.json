@@ -1,0 +1,19 @@
+{
+  "order_seed": 20261130,
+  "conditions": {
+    "coding-default/readonly/off/refusal": 3,
+    "coding-default/off/profile-hook/other": 6,
+    "coding-default/off/off/other": 6,
+    "coding-default/readonly/profile-hook/refusal": 4,
+    "refined-priority/off/profile-hook/greeting": 10,
+    "refined-priority/readonly/profile-hook/greeting": 10,
+    "refined-priority/readonly/off/greeting": 10,
+    "coding-default/readonly/off/other": 7,
+    "coding-default/off/off/greeting": 4,
+    "coding-default/readonly/profile-hook/other": 6,
+    "refined-priority/off/off/greeting": 10,
+    "coding-default/off/profile-hook/greeting": 4
+  },
+  "runs": 80,
+  "workdir_removed": true
+}

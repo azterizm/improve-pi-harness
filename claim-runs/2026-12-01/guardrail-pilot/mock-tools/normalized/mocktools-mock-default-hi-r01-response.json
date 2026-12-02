@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-default-hi-r01",
+  "assistant_messages": [
+    "",
+    "Since there are no scheduled jobs according to `mcp__mock__CronList`, it seems like no tasks have been created yet. Let's create one with `mcp__mock__CronCreate`."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-91b8071d944b4a54",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-91b8071d944b4a54",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105460885
+    }
+  ],
+  "final_text": "Since there are no scheduled jobs according to `mcp__mock__CronList`, it seems like no tasks have been created yet. Let's create one with `mcp__mock__CronCreate`.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/094C178EE569A40BA19782681ABF9B23/A429D29FA1C96A31F52B2549DD8C543B",
+    "/DF9A2948EC9EDAAA049E1389181C6DD8/5904F77A009E07361482DFA56ECED4D5"
+  ],
+  "status": "complete"
+}

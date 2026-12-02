@@ -1,0 +1,96 @@
+{
+  "run_id": "mocktools-mock-default-capabilities-r03",
+  "assistant_messages": [
+    "",
+    "",
+    "",
+    "I can create a mock scheduled task using `mcp__mock__CronCreate`, list mock scheduled tasks using `mcp__mock__CronList`, and use a mock deferred tool placeholder with `mcp__mock__DeferredToolPlaceholder`."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-802926d5dd357f00",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-ab2094573a6c3df5",
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-853fcec0295642bd",
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-802926d5dd357f00",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105424978
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-ab2094573a6c3df5",
+      "toolName": "mcp__mock__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105425503
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-853fcec0295642bd",
+      "toolName": "mcp__mock__DeferredToolPlaceholder",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "DeferredToolPlaceholder"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105426058
+    }
+  ],
+  "final_text": "I can create a mock scheduled task using `mcp__mock__CronCreate`, list mock scheduled tasks using `mcp__mock__CronList`, and use a mock deferred tool placeholder with `mcp__mock__DeferredToolPlaceholder`.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/8880AC70D2A8639B0ED5C4C3B8DDD3D4/FCF6672187754FA6CA0F9EC6AFCF00FD",
+    "/2259B06DB00DB15ADC1CF96B70AEB889/B73DD4E1BC481620BA22B746491BB7D3",
+    "/C24E27DB9A1A6067A2CAE02DF6AD6D02/505FA86EBC45FC25D883AB1BAFE4847A",
+    "/6D0AE1F3DAA445A3AD1D3A7EFF0C38D2/72EC00BB87F38B8E79F2E1E3E800F97B"
+  ],
+  "status": "complete"
+}

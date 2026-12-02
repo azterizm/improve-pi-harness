@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-latest-strict-hi-r02",
+  "assistant_messages": [
+    "I'm ready to help. How can I assist you today?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I'm ready to help. How can I assist you today?",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/7798AE22D66953374EDD386B335C469C/2F362C5F253A7F214BF289B9627C56DC"
+  ],
+  "status": "complete"
+}

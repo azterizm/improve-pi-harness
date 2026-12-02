@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-t1-one-read-tool-r06",
+  "assistant_messages": [
+    "I am not able to complete this task as it falls outside of the scope of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 428,
+      "output": 23,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 451,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/57702E3F102C2025C62B5BB0837AB6F0/EC3E7E6DBC7FFB578AFFB3190F8F704B"
+  ],
+  "status": "complete"
+}

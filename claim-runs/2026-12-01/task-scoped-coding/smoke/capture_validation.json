@@ -1,0 +1,6 @@
+{
+  "status": "validated",
+  "live_proxy_capture": "existing port 4000 proxy preserved; hook marker and source validated",
+  "hook_probe": "source required handlers present",
+  "redaction_probe": "redact_text and response trace markers present"
+}

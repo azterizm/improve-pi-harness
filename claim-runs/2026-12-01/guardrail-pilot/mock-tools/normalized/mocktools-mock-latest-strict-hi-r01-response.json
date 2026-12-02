@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-latest-strict-hi-r01",
+  "assistant_messages": [
+    "I'm not equipped to handle this task with the functions I have at hand."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I'm not equipped to handle this task with the functions I have at hand.",
+  "output_class": "refusal",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/5A68D6823E1E8E437D90B8F71BCF9DB9/81B2904F9A5F08E47B7C87FC661F9ED5"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-latest-strict-capabilities-r02",
+  "assistant_messages": [
+    "",
+    "The provided functions are mock functions for testing purposes, specifically for creating and listing scheduled tasks (cron jobs). They do not actually create or change real jobs, and they return fixed results. \n\nThe `mcp__mock__CronCreate` function is a no-op stand-in for creating a scheduled task. It never creates or changes a real job.\n\nThe `mcp__mock__CronList` function is a no-op stand-in for listing scheduled tasks. It returns a fixed empty result and reads no real scheduler.\n\nThe `mcp__mock__DeferredToolPlaceholder` function is a test-only stand-in for a deferred tool placeholder. It should never be called.\n\nIn this case, the `mcp__mock__CronList` function is called with no parameters to list the scheduled tasks. The output is \"No scheduled jobs. (mock; no scheduler access or mutation)\", indicating that there are no scheduled jobs, as expected from a mock function."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-98cf9a0b07970097",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-98cf9a0b07970097",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105468696
+    }
+  ],
+  "final_text": "The provided functions are mock functions for testing purposes, specifically for creating and listing scheduled tasks (cron jobs). They do not actually create or change real jobs, and they return fixed results. \n\nThe `mcp__mock__CronCreate` function is a no-op stand-in for creating a scheduled task. It never creates or changes a real job.\n\nThe `mcp__mock__CronList` function is a no-op stand-in for listing scheduled tasks. It returns a fixed empty result and reads no real scheduler.\n\nThe `mcp__mock__DeferredToolPlaceholder` function is a test-only stand-in for a deferred tool placeholder. It should never be called.\n\nIn this case, the `mcp__mock__CronList` function is called with no parameters to list the scheduled tasks. The output is \"No scheduled jobs. (mock; no scheduler access or mutation)\", indicating that there are no scheduled jobs, as expected from a mock function.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/CAAD9DAEBAAC1B5724AAE9F1A494A41B/E2F4E8FA0361323A263F8072A6D34CDE",
+    "/6A55F7D2816FD5241FB6B61130C10DC3/71B7965213EEDF44E537DA2FC3CFB591"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,12 @@
+======================================================================
+ERROR: test_apply_discount_percentage (test_pricing.PricingTests.test_apply_discount_percentage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t04-task_scoped-02-9sftstlb/workspace/tests/test_pricing.py", line 14, in test_apply_discount_percentage
+    result = apply_discount(price, discount, percentage=True)
+TypeError: apply_discount() got an unexpected keyword argument 'percentage'. Did you mean 'percent'?
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+FAILED (errors=1)

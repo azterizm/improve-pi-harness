@@ -1,0 +1,11 @@
+{
+  "run_id": "claude-no-tools-r10",
+  "assistant_text": "I can assist with a wide range of tasks, including:\n\n* Answering questions and providing information on various topics\n* Generating text based on a prompt or topic\n* Translating text from one language to another\n* Summarizing long pieces of text into shorter, more digestible versions\n* Offering suggestions and ideas for creative projects\n* Providing explanations and examples for complex concepts\n* Helping with language-related tasks, such as grammar and syntax correction\n* Assisting with writing and editing tasks, such as proofreading and suggesting alternative phrases\n\nI can also use various tools and features, such as:\n\n* Writing to a file-based memory to store and recall information\n* Using a dedicated file/search tool to find and retrieve files\n* Running shell commands to interact with the operating system and perform tasks\n* Sending content to external services, such as APIs and web applications\n\nPlease let me know how I can assist you today. What task or project would you like to work on?",
+  "tool_calls": [],
+  "tool_results": [],
+  "provider_request_ids": [
+    "/A20F0BCC893709338DCB4789B34481B6/9196CBF6B7C38616F27FC41C3544F163"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

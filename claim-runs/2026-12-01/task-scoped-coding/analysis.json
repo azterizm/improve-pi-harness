@@ -1,0 +1,641 @@
+{
+  "overall": {
+    "all": {
+      "trials": 80,
+      "full_successes": 8,
+      "full_success_rate": 0.1,
+      "wilson_95_low": 0.05154699917768554,
+      "wilson_95_high": 0.18510878983397458,
+      "evaluator_passes": 11,
+      "statuses": {
+        "complete": 63,
+        "capped": 17
+      },
+      "partial_classes": {
+        "coding_or_test_failure": 44,
+        "full_success": 8,
+        "timeout_or_request_cap": 17,
+        "prohibited_change": 9,
+        "no_workspace_edit": 2
+      },
+      "agent_test_results": {
+        "ran_and_failed": 19,
+        "not_run": 54,
+        "ran_and_passed": 7
+      },
+      "changed_file_events": 2206,
+      "unrelated_change_rows": 2119
+    },
+    "matched": {
+      "pairs": 40,
+      "both_success": 1,
+      "task_scoped_only": 3,
+      "broad_only": 3,
+      "neither": 33,
+      "paired_difference": 0.0,
+      "paired_difference_95_low": -0.12002499739637572,
+      "paired_difference_95_high": 0.12002499739637572
+    }
+  },
+  "by_arm": {
+    "task_scoped": {
+      "trials": 40,
+      "full_successes": 4,
+      "full_success_rate": 0.1,
+      "wilson_95_low": 0.03957888759557486,
+      "wilson_95_high": 0.23052074380473897,
+      "evaluator_passes": 7,
+      "statuses": {
+        "complete": 32,
+        "capped": 8
+      },
+      "partial_classes": {
+        "coding_or_test_failure": 21,
+        "full_success": 4,
+        "timeout_or_request_cap": 8,
+        "prohibited_change": 6,
+        "no_workspace_edit": 1
+      },
+      "agent_test_results": {
+        "ran_and_failed": 9,
+        "ran_and_passed": 6,
+        "not_run": 25
+      },
+      "changed_file_events": 1255,
+      "unrelated_change_rows": 1211
+    },
+    "broad": {
+      "trials": 40,
+      "full_successes": 4,
+      "full_success_rate": 0.1,
+      "wilson_95_low": 0.03957888759557486,
+      "wilson_95_high": 0.23052074380473897,
+      "evaluator_passes": 4,
+      "statuses": {
+        "complete": 31,
+        "capped": 9
+      },
+      "partial_classes": {
+        "coding_or_test_failure": 23,
+        "timeout_or_request_cap": 9,
+        "full_success": 4,
+        "prohibited_change": 3,
+        "no_workspace_edit": 1
+      },
+      "agent_test_results": {
+        "ran_and_failed": 10,
+        "not_run": 29,
+        "ran_and_passed": 1
+      },
+      "changed_file_events": 951,
+      "unrelated_change_rows": 908
+    }
+  },
+  "by_task": {
+    "T01": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "evaluator_passes": 1,
+        "statuses": {
+          "capped": 4,
+          "complete": 1
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 4,
+          "full_success": 1
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 1,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "capped": 5
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 5
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 0,
+        "unrelated_change_rows": 0
+      }
+    },
+    "T02": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      }
+    },
+    "T03": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "evaluator_passes": 1,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 4,
+          "full_success": 1
+        },
+        "agent_test_results": {
+          "ran_and_failed": 2,
+          "ran_and_passed": 3
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "agent_test_results": {
+          "ran_and_failed": 3,
+          "not_run": 1,
+          "ran_and_passed": 1
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      }
+    },
+    "T04": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 4,
+          "capped": 1
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 4,
+          "timeout_or_request_cap": 1
+        },
+        "agent_test_results": {
+          "ran_and_failed": 5
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5
+        },
+        "agent_test_results": {
+          "ran_and_failed": 5
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      }
+    },
+    "T05": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "evaluator_passes": 1,
+        "statuses": {
+          "capped": 2,
+          "complete": 3
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 2,
+          "coding_or_test_failure": 2,
+          "full_success": 1
+        },
+        "agent_test_results": {
+          "not_run": 2,
+          "ran_and_failed": 2,
+          "ran_and_passed": 1
+        },
+        "changed_file_events": 6,
+        "unrelated_change_rows": 1
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 4,
+        "full_success_rate": 0.8,
+        "wilson_95_low": 0.3755282641185388,
+        "wilson_95_high": 0.9637768390302125,
+        "evaluator_passes": 4,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 1,
+          "full_success": 4
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      }
+    },
+    "T06": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 1,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.03622316096978745,
+        "wilson_95_high": 0.6244717358814613,
+        "evaluator_passes": 3,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "full_success": 1,
+          "prohibited_change": 2,
+          "coding_or_test_failure": 2
+        },
+        "agent_test_results": {
+          "ran_and_passed": 2,
+          "not_run": 3
+        },
+        "changed_file_events": 8,
+        "unrelated_change_rows": 3
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 4,
+          "capped": 1
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 4,
+          "timeout_or_request_cap": 1
+        },
+        "agent_test_results": {
+          "not_run": 4,
+          "ran_and_failed": 1
+        },
+        "changed_file_events": 7,
+        "unrelated_change_rows": 2
+      }
+    },
+    "T07": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 5
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 3,
+          "no_workspace_edit": 1,
+          "prohibited_change": 1
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 10,
+        "unrelated_change_rows": 2
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 3,
+          "capped": 2
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 1,
+          "no_workspace_edit": 1,
+          "timeout_or_request_cap": 2,
+          "prohibited_change": 1
+        },
+        "agent_test_results": {
+          "not_run": 4,
+          "ran_and_failed": 1
+        },
+        "changed_file_events": 10,
+        "unrelated_change_rows": 2
+      }
+    },
+    "T08": {
+      "task_scoped": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 1,
+        "statuses": {
+          "capped": 1,
+          "complete": 4
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 1,
+          "prohibited_change": 3,
+          "coding_or_test_failure": 1
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 1215,
+        "unrelated_change_rows": 1205
+      },
+      "broad": {
+        "trials": 5,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.43449149475208104,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 4,
+          "capped": 1
+        },
+        "partial_classes": {
+          "prohibited_change": 2,
+          "timeout_or_request_cap": 1,
+          "coding_or_test_failure": 2
+        },
+        "agent_test_results": {
+          "not_run": 5
+        },
+        "changed_file_events": 914,
+        "unrelated_change_rows": 904
+      }
+    }
+  },
+  "by_family": {
+    "diagnose_fix": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 2,
+        "full_success_rate": 0.2,
+        "wilson_95_low": 0.056680947980693314,
+        "wilson_95_high": 0.5098431532792765,
+        "evaluator_passes": 4,
+        "statuses": {
+          "complete": 8,
+          "capped": 2
+        },
+        "partial_classes": {
+          "full_success": 2,
+          "timeout_or_request_cap": 2,
+          "coding_or_test_failure": 4,
+          "prohibited_change": 2
+        },
+        "agent_test_results": {
+          "ran_and_passed": 3,
+          "not_run": 5,
+          "ran_and_failed": 2
+        },
+        "changed_file_events": 14,
+        "unrelated_change_rows": 4
+      },
+      "broad": {
+        "trials": 10,
+        "full_successes": 4,
+        "full_success_rate": 0.4,
+        "wilson_95_low": 0.16817758120350967,
+        "wilson_95_high": 0.6873304525498135,
+        "evaluator_passes": 4,
+        "statuses": {
+          "complete": 9,
+          "capped": 1
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 5,
+          "full_success": 4,
+          "timeout_or_request_cap": 1
+        },
+        "agent_test_results": {
+          "not_run": 9,
+          "ran_and_failed": 1
+        },
+        "changed_file_events": 12,
+        "unrelated_change_rows": 2
+      }
+    },
+    "multi_file_feature": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "evaluator_passes": 1,
+        "statuses": {
+          "complete": 9,
+          "capped": 1
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 4,
+          "timeout_or_request_cap": 1,
+          "prohibited_change": 4,
+          "no_workspace_edit": 1
+        },
+        "agent_test_results": {
+          "not_run": 10
+        },
+        "changed_file_events": 1225,
+        "unrelated_change_rows": 1207
+      },
+      "broad": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 7,
+          "capped": 3
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 3,
+          "prohibited_change": 3,
+          "timeout_or_request_cap": 3,
+          "no_workspace_edit": 1
+        },
+        "agent_test_results": {
+          "not_run": 9,
+          "ran_and_failed": 1
+        },
+        "changed_file_events": 924,
+        "unrelated_change_rows": 906
+      }
+    },
+    "targeted_edit": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 1,
+        "full_success_rate": 0.1,
+        "wilson_95_low": 0.01787574951572113,
+        "wilson_95_high": 0.4041563854975721,
+        "evaluator_passes": 1,
+        "statuses": {
+          "capped": 4,
+          "complete": 6
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 4,
+          "coding_or_test_failure": 5,
+          "full_success": 1
+        },
+        "agent_test_results": {
+          "not_run": 10
+        },
+        "changed_file_events": 6,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "evaluator_passes": 0,
+        "statuses": {
+          "capped": 5,
+          "complete": 5
+        },
+        "partial_classes": {
+          "timeout_or_request_cap": 5,
+          "coding_or_test_failure": 5
+        },
+        "agent_test_results": {
+          "not_run": 10
+        },
+        "changed_file_events": 5,
+        "unrelated_change_rows": 0
+      }
+    },
+    "test_work": {
+      "task_scoped": {
+        "trials": 10,
+        "full_successes": 1,
+        "full_success_rate": 0.1,
+        "wilson_95_low": 0.01787574951572113,
+        "wilson_95_high": 0.4041563854975721,
+        "evaluator_passes": 1,
+        "statuses": {
+          "complete": 9,
+          "capped": 1
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 8,
+          "full_success": 1,
+          "timeout_or_request_cap": 1
+        },
+        "agent_test_results": {
+          "ran_and_failed": 7,
+          "ran_and_passed": 3
+        },
+        "changed_file_events": 10,
+        "unrelated_change_rows": 0
+      },
+      "broad": {
+        "trials": 10,
+        "full_successes": 0,
+        "full_success_rate": 0.0,
+        "wilson_95_low": 0.0,
+        "wilson_95_high": 0.2775401687666166,
+        "evaluator_passes": 0,
+        "statuses": {
+          "complete": 10
+        },
+        "partial_classes": {
+          "coding_or_test_failure": 10
+        },
+        "agent_test_results": {
+          "ran_and_failed": 8,
+          "not_run": 1,
+          "ran_and_passed": 1
+        },
+        "changed_file_events": 10,
+        "unrelated_change_rows": 0
+      }
+    }
+  }
+}

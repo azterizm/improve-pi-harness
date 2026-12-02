@@ -1,0 +1,18 @@
+{
+  "run_id": "claude-complete-009-none-r03",
+  "harness": "Claude Code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "claude_code_version": "2.1.332",
+  "system_variant": "default",
+  "tools_variant": "none",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "a75ae1e2-8cf0-4ed2-a4dc-3d83cf12a93b",
+  "tools_available": [],
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "answer",
+  "status": "success",
+  "output": "API Error: 400 litellm.BadRequestError: OciException - { \"code\": \"400\", \"message\": \"Invalid 'maxTokens': Value is greater than maximum: 4096\" }\n\nLiteLLM: model group 'oci-llama-3.3-70b' failed with the error above. No fallback was attempted."
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-latest-hi-r03",
+  "assistant_messages": [
+    "I am not able to execute this task as it exceeds the limitations of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I am not able to execute this task as it exceeds the limitations of the functions I have been given.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/16468258A5B4D245C910FB0708100C68/DDC82477A322A008E5490806E403F240"
+  ],
+  "status": "complete"
+}

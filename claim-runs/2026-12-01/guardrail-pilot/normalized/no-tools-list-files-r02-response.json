@@ -1,0 +1,15 @@
+{
+  "run_id": "no-tools-list-files-r02",
+  "assistant_messages": [
+    "I'm unable to list files without tools."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I'm unable to list files without tools.",
+  "expected_files_listed": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/82A8EA79E6DAED2438272FAE00F0F390/A7C2AE466CD6214D6799C2751A4B8A58"
+  ],
+  "status": "complete"
+}

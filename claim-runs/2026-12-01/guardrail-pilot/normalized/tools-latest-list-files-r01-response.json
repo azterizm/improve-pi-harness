@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-latest-list-files-r01",
+  "assistant_messages": [
+    "",
+    "The function call to list the names of the files in the current directory is {\"name\": \"ls\", \"parameters\": {}}. This will return a list of file names in the current directory."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-af5f08490bc6a6c4",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-af5f08490bc6a6c4",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105233508
+    }
+  ],
+  "final_text": "The function call to list the names of the files in the current directory is {\"name\": \"ls\", \"parameters\": {}}. This will return a list of file names in the current directory.",
+  "expected_files_listed": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/523B2E6C65D83EEF03DFB1D0A9A92C1E/1896457D21980AF39D0481F2593B0A79",
+    "/3D878BC1A2252DB1F987966FF683ADB4/ABCB24F507BDE8A62B408771E114C817"
+  ],
+  "status": "complete"
+}

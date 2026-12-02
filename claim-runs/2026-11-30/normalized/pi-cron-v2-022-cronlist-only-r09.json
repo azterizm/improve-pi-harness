@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-022-cronlist-only-r09",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "cronlist-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d30-3988-7707-ad8b-5085cb95ac33",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The provided function call returns an empty result, indicating that there are no scheduled jobs. This is because the `mcp__mock__CronList` function is a test-only stand-in and does not actually interact with a real scheduler."
+}

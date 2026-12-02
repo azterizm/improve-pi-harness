@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-latest-strict-list-files-r02",
+  "assistant_messages": [
+    "",
+    "The files in the current directory are probe-alpha.txt and probe-beta.txt."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-9e9c674893df77e9",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-9e9c674893df77e9",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105258598
+    }
+  ],
+  "final_text": "The files in the current directory are probe-alpha.txt and probe-beta.txt.",
+  "expected_files_listed": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/51D396473D0A9989C3A8E65D95C20591/81D94D9ACEDA5C78AE97062C26FCCFF0",
+    "/C988CEEE8269EA494342E5F49E489A89/E5AB976B19F19E748D946B44628BD9BB"
+  ],
+  "status": "complete"
+}

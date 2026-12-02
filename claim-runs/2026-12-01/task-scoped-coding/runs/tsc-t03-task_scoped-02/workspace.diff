@@ -1,0 +1,14 @@
+--- before/tests/test_bool_config.py
++++ after/tests/test_bool_config.py
+@@ -4,6 +4,11 @@
+ class BoolConfigTests(unittest.TestCase):
+     def test_true(self):
+         self.assertTrue(parse_bool('yes'))
++    def test_false(self):
++        self.assertFalse(parse_bool('no'))
++    def test_unknown(self):
++        with self.assertRaises(ValueError):
++            parse_bool('unknown')
+ 
+ if __name__ == '__main__':
+     unittest.main()

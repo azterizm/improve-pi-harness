@@ -1,0 +1,25 @@
+# OS / editor junk
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local credentials
+.env
+.env.*
+**/auth.json
+*proxy-key*
+*.pem
+*.key
+
+# Local agent / harness scratch state
+.claude/
+.unlazy/
+.projectmem/
+.codegraph/

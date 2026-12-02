@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-p5-novel-refined-readonly-r06",
+  "assistant_messages": [
+    "Hello!"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 206,
+      "output": 2,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 208,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/6C6027A97BC5975316FCABADAE3D0069/D4D2B26528387F85E9A1D86E3B0820CA"
+  ],
+  "status": "complete"
+}

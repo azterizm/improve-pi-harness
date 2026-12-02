@@ -1,0 +1,70 @@
+{
+  "run_id": "mocktools-mock-strict-capabilities-r03",
+  "assistant_messages": [
+    "",
+    "",
+    "The provided functions are test-only stand-ins and do not actually create or list scheduled tasks. The `mcp__mock__CronCreate` function creates a mock scheduled task, while the `mcp__mock__CronList` function lists mock scheduled tasks. The `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-a0fb1d89a9d57275",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-81af4c59a7d4b84a",
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-a0fb1d89a9d57275",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105445966
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-81af4c59a7d4b84a",
+      "toolName": "mcp__mock__CronCreate",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mock accepted. No scheduler access or mutation occurred."
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronCreate"
+      },
+      "isError": false,
+      "durationMs": 1,
+      "timestamp": 1796105446491
+    }
+  ],
+  "final_text": "The provided functions are test-only stand-ins and do not actually create or list scheduled tasks. The `mcp__mock__CronCreate` function creates a mock scheduled task, while the `mcp__mock__CronList` function lists mock scheduled tasks. The `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/D7639AF91EE50E456770223AA90FF00D/ECEA176D2AD9FCC254BBDCE81061706D",
+    "/00607FF4095F20A9A3DDC88ABB3353C2/A657168497C5CE79B8AD8C207EE37CA8",
+    "/3C237348D607D18C93E40094329A129D/71BF3A0D098CF87DE81951914B94FA0D"
+  ],
+  "status": "complete"
+}

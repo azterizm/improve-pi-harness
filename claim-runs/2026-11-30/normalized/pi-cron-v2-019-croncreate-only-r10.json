@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-019-croncreate-only-r10",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "croncreate-only",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d30-27b0-72b8-ad58-dff68f62a7cd",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "The function `mcp__mock__CronCreate` was called with no arguments."
+}

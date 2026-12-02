@@ -1,0 +1,14 @@
+--- before/src/catalog.py
++++ after/src/catalog.py
+@@ -1,3 +1,4 @@
+ def category_line(category, price):
+     # TODO: implement
+     raise NotImplementedError
++def category_line(category, price):\n    return f'{category}: '
+--- before/src/report.py
++++ after/src/report.py
+@@ -1,3 +1,4 @@
+ def category_summary(entries):
+     # TODO: implement
+     raise NotImplementedError
++from collections import defaultdict\ndef category_summary(entries):\n    totals = defaultdict(float)\n    for entry in entries:\n        totals[entry['category']] += entry['price']\n    return {category: round(total, 2) for category, total in sorted(totals.items())}

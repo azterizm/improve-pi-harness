@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-coding/tasks/T06/evaluator.py", line 8, in <module>
+    first=cache.get_or_create("a",lambda: calls.append(1) or object())
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t06-broad-04-zfgos1cy/workspace/src/cache.py", line 8, in get_or_create
+    return value
+           ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?

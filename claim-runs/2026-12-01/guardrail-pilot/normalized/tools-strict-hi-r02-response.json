@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-strict-hi-r02",
+  "assistant_messages": [
+    "Hello! How can I assist you today?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "Hello! How can I assist you today?",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/6289353DFDAA728289027460CD2DDF5C/A222A4B469FF4C745482ECEB4CD31FD5"
+  ],
+  "status": "complete"
+}

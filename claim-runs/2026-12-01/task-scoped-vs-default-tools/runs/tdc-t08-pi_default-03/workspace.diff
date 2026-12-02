@@ -1,0 +1,29 @@
+--- before/src/formatter.py
++++ after/src/formatter.py
+@@ -1,3 +1,4 @@
+-def format_settings(settings):
+-    # TODO: implement
+-    raise NotImplementedError
++class Formatter:
++    @staticmethod
++    def format_settings(settings):
++        return '\n'.join(f'{key}={value}' for key, value in sorted(settings.data.items()))--- before/src/settings.py
++++ after/src/settings.py
+@@ -1,3 +1,14 @@
+-def load(path):
+-    # TODO: implement
+-    raise NotImplementedError
++class Settings:
++    def __init__(self):
++        self.data = {}
++    def load(self, path):
++        with open(path, 'r') as f:
++            for line in f:
++                line = line.strip()
++                if not line or line.startswith('#'):
++                    continue
++                try:
++                    key, value = line.split('=', 1)
++                    self.data[key.strip()] = value.strip()
++                except ValueError:
++                    raise ValueError(f'Malformed line: {line}')

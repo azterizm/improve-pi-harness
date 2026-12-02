@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-050-coding-default-off-profile-hook-r10",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "coding-default",
+  "tools_variant": "off",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-f645-73d6-aaa0-b1d94e402a88",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "Hello. I'm ready to help with coding tasks in this temporary folder: `<TEMP_WORKSPACE>`"
+}

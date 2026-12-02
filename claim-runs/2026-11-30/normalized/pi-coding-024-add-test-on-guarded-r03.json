@@ -1,0 +1,27 @@
+{
+  "run_id": "pi-coding-024-add-test-on-guarded-r03",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "task": "add-test",
+  "system_variant": "guarded",
+  "tools_variant": "on",
+  "memory_variant": "off",
+  "prompt": "Add a unittest test for app.add(2, 3) in test_app.py. The test should assert 5.",
+  "session_id": "01a22fc7-1ebe-753c-974c-05bef3e5981d",
+  "tool_calls": [
+    {
+      "name": "edit",
+      "arguments": {}
+    },
+    {
+      "name": "write",
+      "arguments": {}
+    }
+  ],
+  "mutations": 1,
+  "acceptance_check_passed": false,
+  "output_class": "edit-failed",
+  "status": "complete",
+  "output": "The function call writes the following content to `test_app.py`:\n```python\ndef test_add_two_and_three():\n    assert app.add(2, 3) == 5\n```"
+}

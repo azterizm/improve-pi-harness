@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T08/evaluator.py", line 5, in <module>
+    from src.settings import load
+ImportError: cannot import name 'load' from 'src.settings' (/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t08-pi_default-03-ubifas2r/workspace/src/settings.py)

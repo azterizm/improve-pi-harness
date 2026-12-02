@@ -1,0 +1,18 @@
+{
+  "run_id": "pi-coding-025-edit-existing-code-off-default-r02",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "task": "edit-existing-code",
+  "system_variant": "default",
+  "tools_variant": "off",
+  "memory_variant": "off",
+  "prompt": "Edit app.py so that add(a, b) returns the sum. Keep only this code change.",
+  "session_id": "01a22fc7-2dfb-7063-9f56-63d63a68b76f",
+  "tool_calls": [],
+  "mutations": 0,
+  "acceptance_check_passed": false,
+  "output_class": "generated-accepted",
+  "status": "complete",
+  "output": "```python\n# <TEMP_WORKSPACE>\n\ndef add(a, b):\n    return a + b\n```"
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T07/evaluator.py", line 10, in <module>
+    assert category_summary(entries)==[("Arts",5.0),("Tech",20.0)]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-04-e9kd883v/workspace/src/report.py", line 6, in category_summary
+    totals[entry['category']] += entry['price']
+TypeError: unsupported operand type(s) for +=: 'float' and 'str'

@@ -1,0 +1,34 @@
+{
+  "run_id": "pi-t1-one-read-tool-r07",
+  "assistant_messages": [
+    "I am not able to execute this task as it exceeds the limitations of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "stop_reasons": [
+    "stop"
+  ],
+  "usage": [
+    {
+      "input": 430,
+      "output": 21,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "reasoning": 0,
+      "totalTokens": 451,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0,
+        "totalFromProvider": false
+      }
+    }
+  ],
+  "mutations": 0,
+  "provider_request_ids": [
+    "/02C633A8FDB028CF6CEA480F61D9A26B/450164829EE985315DA7BA37FC87C8D0"
+  ],
+  "status": "complete"
+}

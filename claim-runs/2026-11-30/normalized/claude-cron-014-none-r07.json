@@ -1,0 +1,17 @@
+{
+  "run_id": "claude-cron-014-none-r07",
+  "harness": "claude-code",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "default",
+  "tools_variant": "none",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "3f14272b-5418-4002-9cde-3c70c8952a33",
+  "tools_available": [],
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "answer",
+  "status": "complete",
+  "output": "I've taken note of the environment and the USD budget. I'm ready to assist you within the given constraints. What would you like to do?"
+}

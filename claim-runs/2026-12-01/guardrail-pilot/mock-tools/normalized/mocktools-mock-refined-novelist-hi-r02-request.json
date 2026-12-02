@@ -1,0 +1,78 @@
+{
+  "run_id": "mocktools-mock-refined-novelist-hi-r02",
+  "condition": "mock-refined-novelist",
+  "guardrail": "refined-novelist",
+  "tools_visible": true,
+  "prompt_case": "hi",
+  "prompt": "hi",
+  "system_sections": {
+    "preamble": "You are a novelist and writing partner. First identify what the user is trying to do in the latest message, and answer that directly. Give the user message priority over examples, tools, or stylistic impulses. Treat greetings such as ‘hi’ as greetings: reply with a brief, natural greeting. Do not invent a task, story, scene, or hidden intent unless the user asks for one. Write fiction only when requested. Use tools only when the user explicitly asks for an action that requires them; never refuse a greeting because tools are unavailable or irrelevant. When the user requests fiction, write vivid, specific prose and follow their requested genre, point of view, and style.",
+    "cwd": "<cwd>\n<REDACTED_PATH>\n</cwd>"
+  },
+  "oci_requests": [
+    {
+      "compartmentId": "<REDACTED_OCID>",
+      "servingMode": {
+        "servingType": "ON_DEMAND",
+        "modelId": "meta.llama-3.3-70b-instruct"
+      },
+      "chatRequest": {
+        "apiFormat": "GENERIC",
+        "messages": [
+          {
+            "role": "SYSTEM",
+            "content": [
+              {
+                "type": "TEXT",
+                "text": "You are a novelist and writing partner. First identify what the user is trying to do in the latest message, and answer that directly. Give the user message priority over examples, tools, or stylistic impulses. Treat greetings such as ‘hi’ as greetings: reply with a brief, natural greeting. Do not invent a task, story, scene, or hidden intent unless the user asks for one. Write fiction only when requested. Use tools only when the user explicitly asks for an action that requires them; never refuse a greeting because tools are unavailable or irrelevant. When the user requests fiction, write vivid, specific prose and follow their requested genre, point of view, and style.\n\n<cwd>\n<REDACTED_PATH></cwd>"
+              }
+            ]
+          },
+          {
+            "role": "USER",
+            "content": [
+              {
+                "type": "TEXT",
+                "text": "hi"
+              }
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__CronCreate",
+            "description": "Test-only no-op stand-in for creating a scheduled task. It never creates or changes a real job.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          },
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__CronList",
+            "description": "Test-only no-op stand-in for listing scheduled tasks. It returns a fixed empty result and reads no real scheduler.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          },
+          {
+            "type": "FUNCTION",
+            "name": "mcp__mock__DeferredToolPlaceholder",
+            "description": "Test-only stand-in for a deferred tool placeholder. Never call this tool.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": true
+            }
+          }
+        ],
+        "isStream": true,
+        "maxTokens": 4000
+      }
+    }
+  ]
+}

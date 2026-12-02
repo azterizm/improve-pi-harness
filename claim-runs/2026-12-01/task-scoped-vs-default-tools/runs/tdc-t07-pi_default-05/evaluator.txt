@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-vs-default-tools/tasks/T07/evaluator.py", line 9, in <module>
+    assert category_line("Tech",12)=="Tech: $12.00"
+           ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-pi_default-05-ity9spbo/workspace/src/catalog.py", line 3, in category_line
+    raise NotImplementedError
+NotImplementedError

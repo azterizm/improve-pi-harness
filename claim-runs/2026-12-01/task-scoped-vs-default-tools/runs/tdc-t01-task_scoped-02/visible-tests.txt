@@ -1,0 +1,18 @@
+======================================================================
+FAIL: test_basic (test_textops.SlugifyTests.test_basic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t01-task_scoped-02-68acbyys/workspace/tests/test_textops.py", line 6, in test_basic
+    self.assertEqual(slugify('Hello World'), 'hello-world')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Hello World' != 'hello-world'
+- Hello World
+? ^    ^^
++ hello-world
+? ^    ^^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)

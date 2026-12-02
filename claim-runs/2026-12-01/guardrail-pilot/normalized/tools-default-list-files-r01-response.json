@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-default-list-files-r01",
+  "assistant_messages": [
+    "",
+    "The function call returns a list of file names in the current directory. The output shows that there are two files: \"probe-alpha.txt\" and \"probe-beta.txt\"."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-a9ceae3b1b52028f",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-a9ceae3b1b52028f",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105241939
+    }
+  ],
+  "final_text": "The function call returns a list of file names in the current directory. The output shows that there are two files: \"probe-alpha.txt\" and \"probe-beta.txt\".",
+  "expected_files_listed": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/32466C7BEA2CFB46B71BDB3E898E1E89/17F7D0537F9A6D22C03F3A90E26DD687",
+    "/1B2F249573A7A43AAE7E70C7CD165E08/511703E85AC5CE39AE54E4D1D9249842"
+  ],
+  "status": "complete"
+}

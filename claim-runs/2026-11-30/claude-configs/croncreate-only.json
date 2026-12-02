@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mock": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "claim-runs/2026-11-30/mock-cron-mcp.py",
+        "CronCreate",
+        "DeferredToolPlaceholder"
+      ]
+    }
+  }
+}

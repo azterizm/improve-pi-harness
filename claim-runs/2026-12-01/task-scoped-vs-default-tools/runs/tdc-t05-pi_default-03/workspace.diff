@@ -1,0 +1,20 @@
+--- before/src/metrics.py
++++ after/src/metrics.py
+@@ -1,2 +1,4 @@
+ def percentage(part, total):
+-    return (part / total) * 100
++    if total == 0:
++        return 0.0
++    return min(100.0, max(0.0, (part / total) * 100))
+--- before/tests/test_metrics.py
++++ after/tests/test_metrics.py
+@@ -8,4 +8,8 @@
+         self.assertEqual(percentage(0, 0), 0.0)
+ 
+ if __name__ == '__main__':
+-    unittest.main()
++    import os
++import sys
++sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
++from unittest import main
++main()}

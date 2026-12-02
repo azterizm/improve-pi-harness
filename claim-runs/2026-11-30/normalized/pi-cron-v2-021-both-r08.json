@@ -1,0 +1,22 @@
+{
+  "run_id": "pi-cron-v2-021-both-r08",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "both",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d30-339d-74e7-b1ba-cbb76d1037b2",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "This function call will list all the scheduled tasks. Since it's a mock function, it will return an empty result."
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "oci-litellm": {
+      "name": "OCI Generative AI (London) debug",
+      "baseUrl": "http://127.0.0.1:4100",
+      "api": "openai-completions",
+      "apiKey": "${OCI_LITELLM_API_KEY}",
+      "models": [
+        {
+          "id": "oci-llama-3.3-70b",
+          "name": "Llama 3.3 70B (OCI London)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 128000,
+          "maxTokens": 4000,
+          "compat": {
+            "supportsStore": false
+          }
+        }
+      ]
+    }
+  }
+}

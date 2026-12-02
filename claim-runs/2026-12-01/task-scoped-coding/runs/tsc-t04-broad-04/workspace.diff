@@ -1,0 +1,35 @@
+--- before/tests/test_pricing.py
++++ after/tests/test_pricing.py
+@@ -1,9 +1,32 @@
+ import unittest
+ from src.pricing import apply_discount
++import pytest
+ 
+ class PricingTests(unittest.TestCase):
+     def test_existing_api(self):
+         self.assertEqual(apply_discount(100, 10), 90.0)
+ 
++    def test_apply_discount_whole_dollar(self):
++        # Test whole-dollar discount
++        price = 100
++        discount = 20
++        result = apply_discount(price, discount)
++        assert result == 80
++
++    def test_apply_discount_percentage(self):
++        # Test percentage discount
++        price = 100
++        discount = 0.2
++        result = apply_discount(price, discount)
++        assert result == 80
++
++    def test_apply_discount_invalid(self):
++        # Test invalid discount
++        price = 100
++        discount = -1
++        with pytest.raises(ValueError):
++            apply_discount(price, discount)
++
+ if __name__ == '__main__':
+     unittest.main()
++

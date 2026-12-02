@@ -1,0 +1,21 @@
+======================================================================
+ERROR: test_catalog_report (unittest.loader._FailedTest.test_catalog_report)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_catalog_report
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-05-zhrxflwj/workspace/tests/test_catalog_report.py", line 3, in <module>
+    from src.report import category_summary
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t07-task_scoped-05-zhrxflwj/workspace/src/report.py", line 1, in <module>
+    from catalog import category_line
+ModuleNotFoundError: No module named 'catalog'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

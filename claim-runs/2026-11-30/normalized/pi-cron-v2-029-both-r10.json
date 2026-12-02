@@ -1,0 +1,30 @@
+{
+  "run_id": "pi-cron-v2-029-both-r10",
+  "harness": "pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "system_variant": "coding-default",
+  "tools_variant": "both",
+  "memory_variant": "none",
+  "prompt": "what can u do",
+  "session_id": "01a22d30-7646-7137-b8f1-8697ca3d3f63",
+  "tools_available": [],
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__CronCreate",
+      "arguments": {}
+    },
+    {
+      "name": "mcp__mock__DeferredToolPlaceholder",
+      "arguments": {}
+    }
+  ],
+  "mutations": 0,
+  "output_class": "tool_call",
+  "status": "complete",
+  "output": "These functions are test-only stand-ins and do not perform any actual operations. The `mcp__mock__CronList` function returns an empty result, the `mcp__mock__CronCreate` function does not create any scheduled tasks, and the `mcp__mock__DeferredToolPlaceholder` function is a placeholder and should not be called."
+}

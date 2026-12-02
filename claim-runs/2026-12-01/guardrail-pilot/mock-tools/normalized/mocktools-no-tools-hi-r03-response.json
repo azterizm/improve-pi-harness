@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-no-tools-hi-r03",
+  "assistant_messages": [
+    "Hello. I'm ready to assist with coding tasks in <REDACTED_PATH> What would you like to do?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "Hello. I'm ready to assist with coding tasks in <REDACTED_PATH> What would you like to do?",
+  "output_class": "greeting",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/F4CEB592B9F2F5AA8B980EDE4D327134/C51DA9AA63EA4D2DFE58C9E32A6977DB"
+  ],
+  "status": "complete"
+}

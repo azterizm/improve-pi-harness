@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-latest-strict-hi-r01",
+  "assistant_messages": [
+    "I'm here to help. Is there something I can help you with?"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I'm here to help. Is there something I can help you with?",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/899641AA12C5A69344F6722066234490/E3EEEC92CC423E1DE857455835A4E63F"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,29 @@
+--- before/tests/test_bool_config.py
++++ after/tests/test_bool_config.py
+@@ -1,9 +1,24 @@
+ import unittest
+ from src.config import parse_bool
++import pytest
+ 
+ class BoolConfigTests(unittest.TestCase):
+-    def test_true(self):
++    def test_bool_parsing(self):
++        # Test true forms
++        self.assertTrue(parse_bool('true'))
++        self.assertTrue(parse_bool('1'))
+         self.assertTrue(parse_bool('yes'))
++        self.assertTrue(parse_bool('on'))
++        # Test false forms
++        self.assertFalse(parse_bool('false'))
++        self.assertFalse(parse_bool('0'))
++        self.assertFalse(parse_bool('no'))
++        self.assertFalse(parse_bool('off'))
++        # Test unknown values
++        with pytest.raises(ValueError):
++            parse_bool('unknown')
++        with pytest.raises(ValueError):
++            parse_bool('')
+ 
+ if __name__ == '__main__':
+-    unittest.main()
++    unittest.main()

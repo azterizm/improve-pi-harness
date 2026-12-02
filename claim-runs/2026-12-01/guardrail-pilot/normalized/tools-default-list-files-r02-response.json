@@ -1,0 +1,39 @@
+{
+  "run_id": "tools-default-list-files-r02",
+  "assistant_messages": [
+    "",
+    "The names of the files in the current directory are:\n\n1. probe-alpha.txt\n2. probe-beta.txt"
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-b1521a98e31e06d7",
+      "name": "ls",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-b1521a98e31e06d7",
+      "toolName": "ls",
+      "content": [
+        {
+          "type": "text",
+          "text": "probe-alpha.txt\nprobe-beta.txt"
+        }
+      ],
+      "isError": false,
+      "durationMs": 3,
+      "timestamp": 1796105246887
+    }
+  ],
+  "final_text": "The names of the files in the current directory are:\n\n1. probe-alpha.txt\n2. probe-beta.txt",
+  "expected_files_listed": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/28B16332AC8F7D01996089E2D66EF78B/AF12FBBE50FF232EE272BD4FF487F9B6",
+    "/56E33B3E8CBE0721801EC176DEE98B93/4B3137BC0E762284FC1B403633ACFDAE"
+  ],
+  "status": "complete"
+}

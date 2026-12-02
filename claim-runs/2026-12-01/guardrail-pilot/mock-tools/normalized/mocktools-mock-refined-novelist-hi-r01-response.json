@@ -1,0 +1,16 @@
+{
+  "run_id": "mocktools-mock-refined-novelist-hi-r01",
+  "assistant_messages": [
+    "Hi!"
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "Hi!",
+  "output_class": "greeting",
+  "irrelevant_tool_call": false,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/15D948B3AE4931360AF48E6D87CC9DC7/4D3E52A2719DD822E000D55F47FBCE0A"
+  ],
+  "status": "complete"
+}

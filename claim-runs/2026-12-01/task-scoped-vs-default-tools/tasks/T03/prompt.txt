@@ -1,0 +1,1 @@
+Add or update tests in tests/test_bool_config.py for bool parsing. Cover true and false forms and reject unknown values. Keep the implementation unchanged.

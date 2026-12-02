@@ -1,0 +1,22 @@
+======================================================================
+FAIL: test_apply_discount_invalid (test_pricing.PricingTests.test_apply_discount_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-task_scoped-03-kszcjdkj/workspace/tests/test_pricing.py", line 21, in test_apply_discount_invalid
+    self.fail("Expected ValueError for discount > 100%")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected ValueError for discount > 100%
+
+======================================================================
+FAIL: test_apply_discount_percentage (test_pricing.PricingTests.test_apply_discount_percentage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t04-task_scoped-03-kszcjdkj/workspace/tests/test_pricing.py", line 11, in test_apply_discount_percentage
+    self.assertEqual(apply_discount(100, 0.1), 90.0)  # Test 10% discount on $100 price
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 99.9 != 90.0
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+FAILED (failures=2)

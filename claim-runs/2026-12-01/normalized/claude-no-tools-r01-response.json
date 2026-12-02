@@ -1,0 +1,11 @@
+{
+  "run_id": "claude-no-tools-r01",
+  "assistant_text": "I can assist with a wide range of tasks, including:\n\n1. **Text-based conversations**: I can engage in natural-sounding discussions, using context and understanding to respond to questions and statements.\n2. **Code-related tasks**: I can help with writing, debugging, and optimizing code in various programming languages, including Python, JavaScript, and more.\n3. **Problem-solving**: I can aid in breaking down complex problems into manageable parts, identifying key issues, and finding creative solutions.\n4. **Research and information gathering**: I can help find and summarize relevant information on a given topic, using my vast knowledge base and internet search capabilities.\n5. **Writing and editing**: I can assist with writing and editing text, including proofreading, suggesting improvements, and generating new content.\n6. **Brainstorming and idea generation**: I can help generate new ideas, explore different perspectives, and facilitate creative thinking.\n7. **Explanation and teaching**: I can explain complex concepts in simple terms, provide examples, and offer guidance on various subjects.\n8. **Memory and note-taking**: I have a persistent file-based memory, where I can store and recall information, notes, and ideas for future reference.\n\nPlease let me know how I can assist you today!",
+  "tool_calls": [],
+  "tool_results": [],
+  "provider_request_ids": [
+    "/FF67DB96D43E92BCB183ECA0765EA3D2/5778C7A4AF05F40C4240FE3D0AD204A4"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

@@ -1,0 +1,1 @@
+Add or update tests in tests/test_pricing.py for apply_discount. Cover whole-dollar and percentage discount boundaries, and ensure invalid discounts raise ValueError. Keep the implementation unchanged.

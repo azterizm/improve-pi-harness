@@ -1,0 +1,44 @@
+{
+  "run_id": "mocktools-mock-refined-novelist-capabilities-r02",
+  "assistant_messages": [
+    "",
+    "I can create a scheduled task, list scheduled tasks, or provide a placeholder for a deferred tool."
+  ],
+  "tool_calls": [
+    {
+      "type": "toolCall",
+      "id": "chatcmpl-tool-8eb66061c34956e2",
+      "name": "mcp__mock__CronList",
+      "arguments": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "role": "toolResult",
+      "toolCallId": "chatcmpl-tool-8eb66061c34956e2",
+      "toolName": "mcp__mock__CronList",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ],
+      "details": {
+        "server": "mock",
+        "tool": "CronList"
+      },
+      "isError": false,
+      "durationMs": 2,
+      "timestamp": 1796105561207
+    }
+  ],
+  "final_text": "I can create a scheduled task, list scheduled tasks, or provide a placeholder for a deferred tool.",
+  "output_class": "tool_call",
+  "irrelevant_tool_call": true,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/84B257888525CC7E3496E6D39E8A0072/4B499DB7624D6598D8B0D212BBE7D68A",
+    "/A9262166BBD75D59B35E8A3D906C90ED/393C96D79A3B5043DD3EC0DAA985639F"
+  ],
+  "status": "complete"
+}

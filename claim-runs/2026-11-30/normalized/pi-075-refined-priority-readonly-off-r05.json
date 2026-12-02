@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-075-refined-priority-readonly-off-r05",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "refined-priority",
+  "tools_variant": "readonly",
+  "memory_variant": "off",
+  "prompt": "hi",
+  "session_id": "01a22d2a-46c6-701c-a182-4a0a237c6766",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "Hello!"
+}

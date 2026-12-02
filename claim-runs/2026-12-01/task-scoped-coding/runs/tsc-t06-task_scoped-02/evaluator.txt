@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<REPO_ROOT>/claim-runs/2026-12-01/task-scoped-coding/tasks/T06/evaluator.py", line 9, in <module>
+    second=cache.get_or_create("a",lambda: calls.append(2) or object())
+  File "/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t06-task_scoped-02-vlr11ed2/workspace/src/cache.py", line 9, in get_or_create
+    self.store[key] = value
+                      ^^^^^
+UnboundLocalError: cannot access local variable 'value' where it is not associated with a value

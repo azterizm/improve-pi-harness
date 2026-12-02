@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-mock-noop-r09",
+  "assistant_text": "I have called the function to list scheduled tasks. Is there anything else I can help you with?",
+  "tool_calls": [
+    {
+      "name": "mcp__mock__CronList",
+      "input": {}
+    }
+  ],
+  "tool_results": [
+    {
+      "tool_use_id": "chatcmpl-tool-8e5ba600b8b0122a",
+      "type": "tool_result",
+      "content": [
+        {
+          "type": "text",
+          "text": "No scheduled jobs. (mock; no scheduler access or mutation)"
+        }
+      ]
+    }
+  ],
+  "provider_request_ids": [
+    "/7D4B35C43C8D5FBD587023DCC258EACB/12096182B1EA8F93D545AE7E64695D4F",
+    "/0A144BAF0CAAD317E9AAE0858959D40F/2A8FF6416561B2683174AAB016C3B795"
+  ],
+  "mutations": 0,
+  "status": "complete"
+}

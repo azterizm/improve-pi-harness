@@ -1,0 +1,20 @@
+======================================================================
+ERROR: test_bool_config (unittest.loader._FailedTest.test_bool_config)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bool_config
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tdc-t03-task_scoped-04-y344978b/workspace/tests/test_bool_config.py", line 1
+    import unittest\nfrom src.config import parse_bool\nimport pytest\n\nclass BoolConfigTests(unittest.TestCase):\n    def test_bool_parsing(self):\n        # Test true forms\n        self.assertTrue(parse_bool(\"true\"))\n        self.assertTrue(parse_bool(\"1\"))\n        self.assertTrue(parse_bool(\"yes\"))\n        self.assertTrue(parse_bool(\"on\"))\n        \n        # Test false forms\n        self.assertFalse(parse_bool(\"false\"))\n        self.assertFalse(parse_bool(\"0\"))\n        self.assertFalse(parse_bool(\"no\"))\n        self.assertFalse(parse_bool(\"off\"))\n        \n        # Test unknown values\n        with pytest.raises(ValueError):\n            parse_bool(\"unknown\")\n    
+                    ^
+SyntaxError: unexpected character after line continuation character
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

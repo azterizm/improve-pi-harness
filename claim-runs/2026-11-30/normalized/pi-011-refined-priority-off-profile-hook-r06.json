@@ -1,0 +1,19 @@
+{
+  "run_id": "pi-011-refined-priority-off-profile-hook-r06",
+  "harness": "Pi",
+  "model": "oci-llama-3.3-70b",
+  "provider": "oci-litellm",
+  "pi_version": "1.7.0",
+  "system_variant": "refined-priority",
+  "tools_variant": "off",
+  "memory_variant": "profile-hook",
+  "prompt": "hi",
+  "session_id": "01a22d29-84df-7672-9ed7-77af395556e4",
+  "tools_available": [],
+  "memory_context_injected": false,
+  "tool_calls": [],
+  "mutations": 0,
+  "output_class": "greeting",
+  "status": "complete",
+  "output": "Hi. How can I help you today?"
+}

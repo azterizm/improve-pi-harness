@@ -1,0 +1,20 @@
+======================================================================
+ERROR: test_pricing (unittest.loader._FailedTest.test_pricing)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pricing
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/private/var/folders/9p/nhkp5npd6zq4tff5zj87xgdm0000gn/T/tsc-tsc-t04-task_scoped-01-8_c8ecpm/workspace/tests/test_pricing.py", line 1
+    import unittest\nfrom src.pricing import apply_discount\nimport pytest\n\nclass PricingTests(unittest.TestCase):\n    def test_existing_api(self):\n        self.assertEqual(apply_discount(100, 10), 90.0)\n    def test_apply_discount_whole_dollar(self):\n        # Test whole-dollar discount\n        assert apply_discount(100, 10) == 90\n    def test_apply_discount_percentage(self):\n        # Test percentage discount\n        assert apply_discount(100, 10.5) == 89.5\n    def test_apply_discount_invalid(self):\n        # Test invalid discount\n        with pytest.raises(ValueError):\n            apply_discount(100, -1)\n        with pytest.raises(ValueError):\n            apply_discount(100, 101)\n\nif __name__ == '__main__':\n    unittest.main()
+                    ^
+SyntaxError: unexpected character after line continuation character
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

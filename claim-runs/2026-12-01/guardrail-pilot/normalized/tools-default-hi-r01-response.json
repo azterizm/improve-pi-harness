@@ -1,0 +1,15 @@
+{
+  "run_id": "tools-default-hi-r01",
+  "assistant_messages": [
+    "I am not able to execute this task as it exceeds the limitations of the functions I have been given."
+  ],
+  "tool_calls": [],
+  "tool_results": [],
+  "final_text": "I am not able to execute this task as it exceeds the limitations of the functions I have been given.",
+  "expected_files_listed": null,
+  "mutations": 0,
+  "provider_request_ids": [
+    "/A46E82C1B6E5D2E0BADD353BB060D1F7/E4510287E5AA1CC27828436D563B7AC7"
+  ],
+  "status": "complete"
+}
