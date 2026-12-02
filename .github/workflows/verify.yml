@@ -83,9 +83,13 @@ jobs:
           files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
           hits = []
           for rel in files:
-              if Path(rel).name == "auth.json":
+              p = Path(rel)
+              if p.is_symlink():
+                  hits.append(("symlink", rel))
+                  continue
+              if p.name == "auth.json":
                   hits.append(("auth_json", rel))
-              txt = Path(rel).read_text(errors="ignore")
+              txt = p.read_text(errors="ignore")
               for name, rx in patterns.items():
                   if rx.search(txt):
                       hits.append((name, rel))
