@@ -1,0 +1,96 @@
+name: Verify Benchmarks and Hygiene
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile Python scripts
+        run: |
+          python3 -m py_compile \
+            claim-runs/2026-11-30/mock-cron-mcp.py \
+            claim-runs/2026-12-01/start-debug-proxy.py \
+            claim-runs/2026-12-01/run-pi-checks.py \
+            claim-runs/2026-12-01/run-claude-checks.py \
+            claim-runs/2026-12-01/guardrail-pilot/run-pilot.py \
+            claim-runs/2026-12-01/guardrail-pilot/run-mock-pilot.py \
+            claim-runs/2026-12-01/guardrail-pilot/run-refined-prompt.py \
+            claim-runs/2026-12-01/relevant-cron-pilot/mock-cron-create.py \
+            claim-runs/2026-12-01/relevant-cron-pilot/denied-cron-mcp.py \
+            claim-runs/2026-12-01/relevant-cron-pilot/run-pilot.py \
+            claim-runs/2026-12-01/relevant-cron-pilot/run-denial-pilot.py \
+            claim-runs/2026-12-01/relevant-cron-pilot/run-native-denial-pilot.py \
+            claim-runs/2026-12-01/task-scoped-coding/scripts/analysis.py \
+            claim-runs/2026-12-01/task-scoped-coding/scripts/build_tasks.py \
+            claim-runs/2026-12-01/task-scoped-coding/scripts/make_schedule.py \
+            claim-runs/2026-12-01/task-scoped-coding/scripts/run_trials.py \
+            claim-runs/2026-12-01/task-scoped-coding/scripts/verify-gates.py \
+            claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/analysis.py \
+            claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/make_schedule.py \
+            claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/run_trials.py \
+            claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/verify-gates.py
+
+      - name: Verify task-scoped-coding gates (G1-G7)
+        run: |
+          for g in g1 g2 g3 g4 g5 g6 g7; do
+            python3 claim-runs/2026-12-01/task-scoped-coding/scripts/verify-gates.py "$g"
+          done
+
+      - name: Verify task-scoped-vs-default-tools gates (G1-G7)
+        run: |
+          for g in g1 g2 g3 g4 g5 g6 g7; do
+            python3 claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/verify-gates.py "$g"
+          done
+
+      - name: Recompute and verify analysis outputs
+        run: |
+          python3 claim-runs/2026-12-01/task-scoped-coding/scripts/analysis.py >/dev/null
+          python3 claim-runs/2026-12-01/task-scoped-vs-default-tools/scripts/analysis.py >/dev/null
+          git diff --exit-code
+
+      - name: Verify no credentials or OCIDs in tracked files
+        run: |
+          python3 - <<'EOF'
+          import re
+          import subprocess
+          from pathlib import Path
+
+          patterns = {
+              "ocid": re.compile(r"ocid1\.[A-Za-z0-9._-]+"),
+              "private_key": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
+              "bearer": re.compile(r"Bearer\s+(?!<REDACTED|\[REDACTED)[A-Za-z0-9._-]{12,}", re.I),
+              "anthropic_key": re.compile(r"sk-ant-[A-Za-z0-9_-]{12,}"),
+              "openai_key": re.compile(r"sk-proj-[A-Za-z0-9_-]{12,}"),
+              "ghp_key": re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),
+              "aws_key": re.compile(r"AKIA[0-9A-Z]{16}"),
+          }
+          files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+          hits = []
+          for rel in files:
+              if Path(rel).name == "auth.json":
+                  hits.append(("auth_json", rel))
+              txt = Path(rel).read_text(errors="ignore")
+              for name, rx in patterns.items():
+                  if rx.search(txt):
+                      hits.append((name, rel))
+          if hits:
+              print("Hygiene check failed:", hits)
+              raise SystemExit(1)
+          print(f"Hygiene OK across {len(files)} tracked files")
+          EOF

@@ -1,5 +1,8 @@
 # Pi Harness Experiments with Llama 3.3 70B
 
+[![Verify Benchmarks and Hygiene](https://github.com/azterizm/improve-pi-harness/actions/workflows/verify.yml/badge.svg)](https://github.com/azterizm/improve-pi-harness/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Empirical experiments, raw/normalized traces, frozen coding benchmarks, and claim audits examining how **Meta Llama 3.3 70B Instruct** (`oci/meta.llama-3.3-70b-instruct` via LiteLLM + OCI Generative AI) behaves across the **Pi** (`1.7.0`) and **Claude Code** (`2.1.332`) agent harnesses.
 
 Every experiment directory retains its protocol, runner scripts, raw/redacted logs, ledgers, and bounded findings. See [`CLAIM_AUDIT.md`](CLAIM_AUDIT.md) for claim-by-claim verdicts and [`REPRODUCTION.md`](REPRODUCTION.md) for step-by-step third-party reproduction instructions.
@@ -64,3 +67,7 @@ For live model runs (Pi, Claude Code, raw HTTPX capture, and coding benchmarks),
 - **No-op mocks only:** All `CronCreate`, `CronList`, and `DeferredToolPlaceholder` runs used local stdio MCP no-op servers that record calls without touching any real scheduler.
 - **Tool allowlists are not a sandbox:** In coding benchmarks, `bash` can act outside workspace boundaries; all trials ran in disposable `TemporaryDirectory` copies with Python stdlib-only tasks.
 - **Bounded scope:** Results describe the tested OCI Llama 3.3 70B Instruct endpoint, Pi `1.7.0`, Claude Code `2.1.332`, and the specific synthetic prompts/tasks; they do not generalize to all models or software engineering workloads.
+
+## License
+
+Released under the [MIT License](LICENSE).
